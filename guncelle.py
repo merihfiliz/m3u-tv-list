@@ -26,6 +26,7 @@ if os.path.exists("avatars.json"):
 epg_kanallar = []
 epg_programlar = []
 kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml"']
+yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
 start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
@@ -70,23 +71,41 @@ def kick_yayin_cek(url):
     except Exception:
         return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
 
-# 1. YOUTUBE KANALLARI
+# 1. YOUTUBE KANALLARI (Cerez destekli + dogrudan tr-tv.m3u icine gomulu)
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
             if "|" not in line:
                 continue
-            name, url = [x.strip() for x in line.split("|", 1)]
+            parcalar = [x.strip() for x in line.split("|")]
+            if len(parcalar) == 4:
+                gorunen_ad, logo_url, epg_id, url = parcalar
+                kisa_ad = epg_id.replace(".", "_").lower()
+            else:
+                kisa_ad, url = parcalar[0], parcalar[1]
+                gorunen_ad = kisa_ad
+                logo_url = ""
+                epg_id = ""
+            
+            komut = ["yt-dlp"]
+            if os.path.exists("cookies.txt"):
+                komut.extend(["--cookies", "cookies.txt"])
+            komut.extend(["-g", "-f", "best[height<=720]/best", url])
+            
             try:
-                m3u8_url = subprocess.check_output(
-                    ["yt-dlp", "--extractor-args", "youtube:player_client=tv_downgraded,web,android_vr", "-g", "-f", "best[height<=720]/best", url],
-                    text=True
-                ).strip().splitlines()[0]
-                yazdir(name, m3u8_url if m3u8_url.startswith("http") else OFFLINE_VIDEO)
-            except Exception:
-                yazdir(name, OFFLINE_VIDEO)
+                m3u8_url = subprocess.check_output(komut, text=True).strip().splitlines()[0]
+                aktif_yt = m3u8_url if m3u8_url.startswith("http") else OFFLINE_VIDEO
+            except Exception as e:
+                print(f"YouTube Hata ({gorunen_ad}): {e}")
+                aktif_yt = OFFLINE_VIDEO
+                
+            yazdir(kisa_ad, aktif_yt)
+            yt_m3u_satirlar.append(
+                f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
+                f'{aktif_yt}'
+            )
 
-# 2. KICK KANALLARI (DOGRUDAN CANLI LINK ILE)
+# 2. KICK KANALLARI
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -101,7 +120,6 @@ if os.path.exists("kick_kanallar.txt"):
             stream_url, oyun, baslik = kick_yayin_cek(url)
             aktif_link = stream_url if stream_url else OFFLINE_VIDEO
             
-            # kick.m3u icine ara dosya olmadan dogrudan yayin linkini yazar
             kick_m3u_satirlar.append(
                 f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
                 f'{aktif_link}'
@@ -126,7 +144,7 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_kanallar) + "\n")
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
-# TV Kanallari + Kick Yayincilarini tek bir tr-tv.m3u dosyasinda birlestir
+# TV + YouTube + Kick hepsini tek bir tr-tv.m3u dosyasinda birlestir
 tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://www.open-epg.com/files/turkey.xml"']
 if os.path.exists("tv-kanallar.m3u"):
     with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
@@ -134,7 +152,7 @@ if os.path.exists("tv-kanallar.m3u"):
             if not line.startswith("#EXTM3U"):
                 tum_liste.append(line.rstrip("\n"))
 
-# kick.m3u icindeki baslik haric tum yayincilari ekle
+tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
 
 with open("tr-tv.m3u", "w", encoding="utf-8") as full_m3u:
