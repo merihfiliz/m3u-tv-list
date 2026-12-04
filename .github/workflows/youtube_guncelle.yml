@@ -3,6 +3,10 @@ name: YouTube ve Kick Yayinlarini Guncelle
 on:
   schedule:
     - cron: '0 */3 * * *' # Her 3 saatte bir otomatik çalışır
+  push:
+    paths:
+      - 'kick_kanallar.txt'
+      - 'youtube_kanallar.txt'
   workflow_dispatch: # İstediğinde manuel çalıştırmanı sağlar
 
 permissions:
