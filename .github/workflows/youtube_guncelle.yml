@@ -1,4 +1,4 @@
-name: YouTube Yayinlarini Guncelle
+name: YouTube ve Kick Yayinlarini Guncelle
 
 on:
   schedule:
@@ -13,9 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Python ve yt-dlp kur
+      - name: Python, yt-dlp ve streamlink kur
         run: |
-          python -m pip install --upgrade pip yt-dlp
+          python -m pip install --upgrade pip yt-dlp streamlink
       - name: M3U8 linklerini cek
         run: python guncelle.py
       - name: Degisiklikleri kaydet
@@ -23,5 +23,5 @@ jobs:
           git config user.name "actions-user"
           git config user.email "actions@github.com"
           git add streams/
-          git commit -m "updated youtube streams" || exit 0
+          git commit -m "updated streams" || exit 0
           git push
