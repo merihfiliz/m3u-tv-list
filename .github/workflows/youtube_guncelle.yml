@@ -18,9 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Python ve gerekli kutuphaneleri kur
+      - name: Python, Deno ve gerekli kutuphaneleri kur
         run: |
-          python -m pip install --upgrade pip yt-dlp streamlink bgutil-ytdlp-pot-provider KickISO
+          curl -fsSL https://deno.land | sh
+          echo "$HOME/.deno/bin" >> $GITHUB_PATH
+          python -m pip install --upgrade pip "yt-dlp[default]" streamlink KickISO
       - name: Offline videosunu HLS (ExoPlayer uyumlu) yap
         run: |
           mkdir -p streams
