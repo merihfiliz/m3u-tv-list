@@ -11,8 +11,8 @@ except Exception:
     kick_api = None
 
 os.makedirs("streams", exist_ok=True)
-REPO_RAW = "https://raw[NOKTA]githubusercontent[NOKTA]com/merihfiliz/m3u-tv-list/main"
-OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline[NOKTA]m3u8"
+REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
+OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
 
 # Avatar hafizasini yukle (Bir kez bulunan logo bir daha asla kaybolmaz)
@@ -26,7 +26,7 @@ if os.path.exists("avatars.json"):
 
 epg_kanallar = []
 epg_programlar = []
-kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg[NOKTA]xml"']
+kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml"']
 
 now = datetime.now(timezone.utc)
 start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
@@ -104,7 +104,7 @@ if os.path.exists("kick_kanallar.txt"):
             
             kick_m3u_satirlar.append(
                 f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
-                f'{REPO_RAW}/streams/{name}[NOKTA]m3u8'
+                f'{REPO_RAW}/streams/{name}.m3u8'
             )
             
             epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
