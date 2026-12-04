@@ -20,6 +20,12 @@ jobs:
       - name: Python, yt-dlp ve streamlink kur
         run: |
           python -m pip install --upgrade pip yt-dlp streamlink bgutil-ytdlp-pot-provider
+      - name: Offline videosunu HLS (ExoPlayer uyumlu) yap
+        run: |
+          mkdir -p streams
+          if [ ! -f streams/offline.m3u8 ]; then
+            ffmpeg -i offline.mp4 -c copy -bsf:v h264_mp4toannexb -f hls -hls_time 10 -hls_list_size 0 streams/offline.m3u8
+          fi
       - name: M3U8 linklerini cek
         run: python guncelle.py
       - name: Degisiklikleri kaydet
