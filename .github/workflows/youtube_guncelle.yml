@@ -7,6 +7,7 @@ on:
     paths:
       - 'kick_kanallar.txt'
       - 'youtube_kanallar.txt'
+      - 'tv-kanallar.m3u'
   workflow_dispatch:
 
 permissions:
@@ -33,7 +34,7 @@ jobs:
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add streams/ kick-epg.xml kick.m3u avatars.json
+          git add streams/ kick-epg.xml kick.m3u avatars.json tr-tv.m3u
           git commit -m "auto-update streams, logos and epg" || exit 0
           git pull --rebase origin main
           git push
