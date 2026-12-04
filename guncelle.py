@@ -15,15 +15,20 @@ def yazdir(name, stream_url):
 
 def kick_bilgi_cek(url, slug):
     try:
-        # streamlink --json ile Cloudflare'i asip yayin ve profil bilgilerini tek seferde ceker
         raw = subprocess.check_output(
             ["streamlink", "--json", url, "best"],
             text=True
         )
         data = json.loads(raw)
-        stream_url = data.get("url")
         
-        # Eger logo henuz yoksa yayinin metadata'sindan profil resmini indir
+        # Eger streamlink hata mesaji dondurduyse yayin yoktur
+        if "error" in data or not data.get("url"):
+            return None
+            
+        stream_url = data["url"].strip()
+        if not stream_url.startswith("http"):
+            return None
+
         logo_path = f"logos/{slug}.webp"
         if not os.path.exists(logo_path):
             pic_url = data.get("metadata", {}).get("thumbnail")
@@ -33,7 +38,7 @@ def kick_bilgi_cek(url, slug):
                     f.write(r.read())
         return stream_url
     except Exception as e:
-        print(f"Kick Hata ({slug}): {e}")
+        print(f"Kick Offline/Hata ({slug}): {e}")
         return None
 
 # 1. YOUTUBE KANALLARI
@@ -48,9 +53,12 @@ if os.path.exists("youtube_kanallar.txt"):
                     ["yt-dlp", "--extractor-args", "youtube:player_client=tv_downgraded,web,android_vr", "-g", "-f", "best", url],
                     text=True
                 ).strip().splitlines()[0]
-                yazdir(name, m3u8_url)
+                if m3u8_url.startswith("http"):
+                    yazdir(name, m3u8_url)
+                else:
+                    yazdir(name, OFFLINE_VIDEO)
             except Exception as e:
-                print(f"YouTube Hata ({name}): {e}")
+                print(f"YouTube Offline/Hata ({name}): {e}")
                 yazdir(name, OFFLINE_VIDEO)
 
 # 2. KICK KANALLARI VE OTOMATIK LOGO
