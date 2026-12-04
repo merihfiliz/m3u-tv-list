@@ -29,7 +29,14 @@ jobs:
             ffmpeg -i offline.mp4 -c copy -bsf:v h264_mp4toannexb -f hls -hls_time 10 -hls_list_size 0 streams/offline.m3u8
           fi
       - name: Yayinlari, Logolari ve EPG verisini cek
-        run: python guncelle.py
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            printf "%s\n" "$YT_COOKIES" > cookies.txt
+          fi
+          python guncelle.py
+          rm -f cookies.txt
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "actions-user"
