@@ -3,7 +3,7 @@ import subprocess
 import json
 
 os.makedirs("streams", exist_ok=True)
-OFFLINE_VIDEO = "https://raw[NOKTA]githubusercontent[NOKTA]com/merihfiliz/m3u-tv-list/main/offline[NOKTA]mp4"
+OFFLINE_VIDEO = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/offline.mp4"
 
 def yazdir(name, stream_url, is_master=False):
     with open(f"streams/{name}.m3u8", "w", encoding="utf-8") as out:
