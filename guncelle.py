@@ -90,13 +90,16 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = ["yt-dlp"]
             if os.path.exists("cookies.txt"):
                 komut.extend(["--cookies", "cookies.txt"])
-            komut.extend(["--remote-components", "ejs:github", "-g", "-f", "best[height<=720]/best", url])
+            komut.extend(["-g", url])
             
             try:
-                m3u8_url = subprocess.check_output(komut, text=True).strip().splitlines()[0]
+                m3u8_url = subprocess.check_output(komut, stderr=subprocess.STDOUT, text=True).strip().splitlines()[-1]
                 aktif_yt = m3u8_url if m3u8_url.startswith("http") else OFFLINE_VIDEO
+            except subprocess.CalledProcessError as e:
+                print(f"YouTube Hata ({gorunen_ad}): {e.output}")
+                aktif_yt = OFFLINE_VIDEO
             except Exception as e:
-                print(f"YouTube Hata ({gorunen_ad}): {e}")
+                print(f"YouTube Genel Hata ({gorunen_ad}): {e}")
                 aktif_yt = OFFLINE_VIDEO
                 
             yazdir(kisa_ad, aktif_yt)
