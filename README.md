@@ -30,11 +30,11 @@ https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u
 ### 2. Manuel EPG Kaynakları (Otomatik Çekmeyen Oynatıcılar İçin)
 Kullandığınız oynatıcı M3U içindeki gömülü EPG adreslerini otomatik tanımazsa, **EPG Kaynağı (XMLTV)** bölümüne aşağıdaki iki adresi manuel olarak ekleyebilirsiniz:
 
-* **Türkiye TV Yayın Akışı:**
+**Türkiye TV Yayın Akışı:**
   ```text
   https://www.open-epg.com/files/turkey.xml
   ```
-* **Kick Canlı Oyun & Yayın Başlığı Rehberi:**
+**Kick Canlı Oyun & Yayın Başlığı Rehberi:**
   ```text
   https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml
   ```
