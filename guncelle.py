@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 import html
 
 os.makedirs("streams", exist_ok=True)
-OFFLINE_VIDEO = "https://raw[NOKTA]githubusercontent[NOKTA]com/merihfiliz/m3u-tv-list/main/streams/offline[NOKTA]m3u8"
+OFFLINE_VIDEO = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8"
 
 epg_kanallar = []
 epg_programlar = []
