@@ -2,12 +2,12 @@ name: YouTube ve Kick Yayinlarini Guncelle
 
 on:
   schedule:
-    - cron: '0 */3 * * *' # Her 3 saatte bir otomatik çalışır
+    - cron: '0 */2 * * *' # Her 2 saatte bir otomatik çalışır
   push:
     paths:
       - 'kick_kanallar.txt'
       - 'youtube_kanallar.txt'
-  workflow_dispatch: # İstediğinde manuel çalıştırmanı sağlar
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Python, yt-dlp ve streamlink kur
+      - name: Python ve gerekli kutuphaneleri kur
         run: |
-          python -m pip install --upgrade pip yt-dlp streamlink bgutil-ytdlp-pot-provider
+          python -m pip install --upgrade pip yt-dlp streamlink bgutil-ytdlp-pot-provider KickISO
       - name: Offline videosunu HLS (ExoPlayer uyumlu) yap
         run: |
           mkdir -p streams
@@ -27,13 +27,13 @@ jobs:
             sudo apt-get update && sudo apt-get install -y ffmpeg
             ffmpeg -i offline.mp4 -c copy -bsf:v h264_mp4toannexb -f hls -hls_time 10 -hls_list_size 0 streams/offline.m3u8
           fi
-      - name: M3U8 linklerini ve EPG cek
+      - name: Yayinlari, Logolari ve EPG verisini cek
         run: python guncelle.py
       - name: Degisiklikleri kaydet
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add streams/ kick-epg.xml
-          git commit -m "updated streams and epg" || exit 0
+          git add streams/ kick-epg.xml kick.m3u avatars.json
+          git commit -m "auto-update streams, logos and epg" || exit 0
           git pull --rebase origin main
           git push
