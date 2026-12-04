@@ -12,7 +12,7 @@ Listedeki kanalların ve EPG rehberinin **OwnTV** üzerindeki canlı görünüm�
 
 | Kanal & Arayüz Görünümü 1 | Kanal & Arayüz Görünümü 2 |
 | :---: | :---: |
-| ![TV Ekran Görüntüsü 1](tv-check-20261204-175905.png) | ![TV Ekran Görüntüsü 2](tv-check-20261204-175755.png) |
+| ![TV Ekran Görüntüsü 1](screenshots/tv-check-20261204-175905.png) | ![TV Ekran Görüntüsü 2](screenshots/tv-check-20261204-175755.png) |
 
 ---
 
