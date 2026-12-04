@@ -125,3 +125,17 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="merihfiliz-kick-epg">\n')
     xml_out.write("\n".join(epg_kanallar) + "\n")
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
+
+# TV Kanallari + Kick Yayincilarini tek bir tr-tv.m3u dosyasinda birlestir
+tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://www.open-epg.com/files/turkey.xml"']
+if os.path.exists("tv-kanallar.m3u"):
+    with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
+        for line in tvf:
+            if not line.startswith("#EXTM3U"):
+                tum_liste.append(line.rstrip("\n"))
+
+# kick.m3u icindeki baslik haric tum yayincilari ekle
+tum_liste.extend(kick_m3u_satirlar[1:])
+
+with open("tr-tv.m3u", "w", encoding="utf-8") as full_m3u:
+    full_m3u.write("\n".join(tum_liste) + "\n")
