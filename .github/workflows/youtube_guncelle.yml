@@ -22,6 +22,6 @@ jobs:
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add streams/ logos/
-          git commit -m "updated streams and logos" || exit 0
+          git add streams/
+          git commit -m "updated streams" || exit 0
           git push
