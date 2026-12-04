@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Python, yt-dlp ve streamlink kur
         run: |
-          python -m pip install --upgrade pip yt-dlp streamlink
+          python -m pip install --upgrade pip yt-dlp streamlink bgutil-ytdlp-pot-provider
       - name: M3U8 linklerini cek
         run: python guncelle.py
       - name: Degisiklikleri kaydet
