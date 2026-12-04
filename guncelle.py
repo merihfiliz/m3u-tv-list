@@ -1,7 +1,7 @@
 import os
 import subprocess
-import urllib.request
 import json
+import urllib.request
 
 os.makedirs("streams", exist_ok=True)
 os.makedirs("logos", exist_ok=True)
@@ -13,22 +13,28 @@ def yazdir(name, stream_url):
         out.write("#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1920x1080\n")
         out.write(stream_url + "\n")
 
-def kick_logo_indir(slug):
-    logo_path = f"logos/{slug}.webp"
-    if os.path.exists(logo_path):
-        return
+def kick_bilgi_cek(url, slug):
     try:
-        req = urllib.request.Request(
-            f"https://kick.com{slug}",
-            headers={"User-Agent": "Mozilla/5.0"}
+        # streamlink --json ile Cloudflare'i asip yayin ve profil bilgilerini tek seferde ceker
+        raw = subprocess.check_output(
+            ["streamlink", "--json", url, "best"],
+            text=True
         )
-        with urllib.request.urlopen(req, timeout=10) as res:
-            data = json.loads(res.read().decode("utf-8"))
-            pic_url = data.get("user", {}).get("profile_pic")
+        data = json.loads(raw)
+        stream_url = data.get("url")
+        
+        # Eger logo henuz yoksa yayinin metadata'sindan profil resmini indir
+        logo_path = f"logos/{slug}.webp"
+        if not os.path.exists(logo_path):
+            pic_url = data.get("metadata", {}).get("thumbnail")
             if pic_url:
-                urllib.request.urlretrieve(pic_url, logo_path)
+                req = urllib.request.Request(pic_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=10) as r, open(logo_path, "wb") as f:
+                    f.write(r.read())
+        return stream_url
     except Exception as e:
-        print(f"Logo Hata ({slug}): {e}")
+        print(f"Kick Hata ({slug}): {e}")
+        return None
 
 # 1. YOUTUBE KANALLARI
 if os.path.exists("youtube_kanallar.txt"):
@@ -47,7 +53,7 @@ if os.path.exists("youtube_kanallar.txt"):
                 print(f"YouTube Hata ({name}): {e}")
                 yazdir(name, OFFLINE_VIDEO)
 
-# 2. KICK KANALLARI VE LOGOLARI
+# 2. KICK KANALLARI VE OTOMATIK LOGO
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -55,13 +61,8 @@ if os.path.exists("kick_kanallar.txt"):
                 continue
             name, url = [x.strip() for x in line.split("|", 1)]
             slug = url.rstrip("/").split("/")[-1]
-            kick_logo_indir(slug)
-            try:
-                m3u8_url = subprocess.check_output(
-                    ["streamlink", "--stream-url", url, "best"],
-                    text=True
-                ).strip()
+            m3u8_url = kick_bilgi_cek(url, slug)
+            if m3u8_url:
                 yazdir(name, m3u8_url)
-            except Exception as e:
-                print(f"Kick Hata ({name}): {e}")
+            else:
                 yazdir(name, OFFLINE_VIDEO)
