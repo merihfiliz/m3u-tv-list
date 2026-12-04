@@ -90,7 +90,7 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = ["yt-dlp"]
             if os.path.exists("cookies.txt"):
                 komut.extend(["--cookies", "cookies.txt"])
-            komut.extend(["-g", url])
+            komut.extend(["-f", "95/94/93/b", "-g", url])
             
             try:
                 m3u8_url = subprocess.check_output(komut, stderr=subprocess.STDOUT, text=True).strip().splitlines()[-1]
