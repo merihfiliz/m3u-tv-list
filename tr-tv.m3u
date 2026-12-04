@@ -169,21 +169,21 @@ https://saran-live.ercdn.net/disneyjunior/index.m3u8
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-id="KozaTV.tr" tvg-name="Koza TV" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/koza-tv-tr.png" group-title="Haber",Koza TV
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/kozatv_yt.m3u8
-#EXTINF:-1 tvg-id="kick.jahrein" tvg-name="Jahrein" tvg-logo="https://kick.com" group-title="Kick",Jahrein
+#EXTINF:-1 tvg-id="kick.jahrein" tvg-name="Jahrein" tvg-logo="https://files.kick.com/images/user/26616760/profile_image/conversion/97866306-2c85-4e3b-8c36-d96188451489-fullsize.webp" group-title="Kick",Jahrein
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_jahrein.m3u8
-#EXTINF:-1 tvg-id="kick.rraenee" tvg-name="RRaenee" tvg-logo="https://kick.com" group-title="Kick",RRaenee
+#EXTINF:-1 tvg-id="kick.rraenee" tvg-name="RRaenee" tvg-logo="https://files.kick.com/images/user/27259381/profile_image/conversion/b2f4bde9-a1e6-48d4-934d-d9d7c6e39a09-fullsize.webp" group-title="Kick",RRaenee
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rraenee.m3u8
-#EXTINF:-1 tvg-id="kick.eray" tvg-name="Eray" tvg-logo="https://kick.com" group-title="Kick",Eray
+#EXTINF:-1 tvg-id="kick.eray" tvg-name="Eray" tvg-logo="https://files.kick.com/images/user/11096104/profile_image/conversion/a2df9fbe-2a1d-4fe9-a7a6-e8689b9e947c-fullsize.webp" group-title="Kick",Eray
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_eray.m3u8
-#EXTINF:-1 tvg-id="kick.wtcn" tvg-name="wtcN" tvg-logo="https://kick.com" group-title="Kick",wtcN
+#EXTINF:-1 tvg-id="kick.wtcn" tvg-name="wtcN" tvg-logo="https://files.kick.com/images/user/1045493/profile_image/conversion/0fb7819f-5927-4353-aa50-da918b6f6aae-fullsize.webp" group-title="Kick",wtcN
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_wtcn.m3u8
-#EXTINF:-1 tvg-id="kick.hype" tvg-name="Hype" tvg-logo="https://kick.com" group-title="Kick",Hype
+#EXTINF:-1 tvg-id="kick.hype" tvg-name="Hype" tvg-logo="https://files.kick.com/images/user/25790533/profile_image/conversion/251e66c6-1070-4dad-bfbe-e130653c8930-fullsize.webp" group-title="Kick",Hype
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_hype.m3u8
-#EXTINF:-1 tvg-id="kick.ebonivon" tvg-name="Ebonivon" tvg-logo="https://kick.com" group-title="Kick",Ebonivon
+#EXTINF:-1 tvg-id="kick.ebonivon" tvg-name="Ebonivon" tvg-logo="https://files.kick.com/images/user/27120330/profile_image/conversion/a627ec1c-e650-4dbf-b294-812b07884b2f-fullsize.webp" group-title="Kick",Ebonivon
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_ebonivon.m3u8
-#EXTINF:-1 tvg-id="kick.rammus53" tvg-name="Rammus53" tvg-logo="https://kick.com" group-title="Kick",Rammus53
+#EXTINF:-1 tvg-id="kick.rammus53" tvg-name="Rammus53" tvg-logo="https://files.kick.com/images/user/1342416/profile_image/ad746ed8-d22e-49eb-9177-9afae6873373.webp" group-title="Kick",Rammus53
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rammus53.m3u8
-#EXTINF:-1 tvg-id="kick.purplebixi" tvg-name="PurpleBixi" tvg-logo="https://kick.com" group-title="Kick",PurpleBixi
+#EXTINF:-1 tvg-id="kick.purplebixi" tvg-name="PurpleBixi" tvg-logo="https://files.kick.com/images/user/26899007/profile_image/3d14206c-bdff-422a-9900-a386466dbb45" group-title="Kick",PurpleBixi
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_purplebixi.m3u8
 #EXTINF:-1 tvg-id="kick.elwind" tvg-name="Elwind" tvg-logo="https://kick.com" group-title="Kick",Elwind
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_elwind.m3u8
