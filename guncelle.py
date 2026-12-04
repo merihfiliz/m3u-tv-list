@@ -2,7 +2,7 @@ import os
 import subprocess
 
 os.makedirs("streams", exist_ok=True)
-OFFLINE_VIDEO = "https://githubusercontent.com"
+OFFLINE_VIDEO = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/offline.mp4"
 
 def yazdir(name, stream_url):
     with open(f"streams/{name}.m3u8", "w", encoding="utf-8") as out:
