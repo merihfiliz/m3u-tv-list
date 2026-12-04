@@ -4,11 +4,29 @@ import json
 from datetime import datetime, timedelta, timezone
 import html
 
+try:
+    from kickapi import KickAPI
+    kick_api = KickAPI()
+except Exception:
+    kick_api = None
+
 os.makedirs("streams", exist_ok=True)
-OFFLINE_VIDEO = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8"
+REPO_RAW = "https://raw[NOKTA]githubusercontent[NOKTA]com/merihfiliz/m3u-tv-list/main"
+OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline[NOKTA]m3u8"
+DEFAULT_LOGO = "https://kick.com"
+
+# Avatar hafizasini yukle (Bir kez bulunan logo bir daha asla kaybolmaz)
+avatars = {}
+if os.path.exists("avatars.json"):
+    try:
+        with open("avatars.json", "r", encoding="utf-8") as af:
+            avatars = json.load(af)
+    except Exception:
+        avatars = {}
 
 epg_kanallar = []
 epg_programlar = []
+kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg[NOKTA]xml"']
 
 now = datetime.now(timezone.utc)
 start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
@@ -19,6 +37,19 @@ def yazdir(name, stream_url):
         out.write("#EXTM3U\n")
         out.write("#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720\n")
         out.write(stream_url + "\n")
+
+def avatar_bul(slug):
+    if slug in avatars and avatars[slug].startswith("http"):
+        return avatars[slug]
+    if kick_api:
+        try:
+            ch = kick_api.channel(slug)
+            if ch and getattr(ch, "avatar", None) and str(ch.avatar).startswith("http"):
+                avatars[slug] = str(ch.avatar)
+                return avatars[slug]
+        except Exception:
+            pass
+    return DEFAULT_LOGO
 
 def kick_yayin_cek(url):
     try:
@@ -56,7 +87,7 @@ if os.path.exists("youtube_kanallar.txt"):
             except Exception:
                 yazdir(name, OFFLINE_VIDEO)
 
-# 2. KICK KANALLARI VE EPG VERISI
+# 2. KICK KANALLARI (YAYIN + LOGO + EPG + KICK.M3U)
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -65,11 +96,18 @@ if os.path.exists("kick_kanallar.txt"):
             name, url = [x.strip() for x in line.split("|", 1)]
             slug = url.rstrip("/").split("/")[-1].lower()
             tvg_id = f"kick.{slug}"
+            gorunen_ad = slug.capitalize()
             
+            logo_url = avatar_bul(slug)
             stream_url, oyun, baslik = kick_yayin_cek(url)
             yazdir(name, stream_url if stream_url else OFFLINE_VIDEO)
             
-            epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(slug.capitalize())}</display-name>\n  </channel>')
+            kick_m3u_satirlar.append(
+                f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
+                f'{REPO_RAW}/streams/{name}[NOKTA]m3u8'
+            )
+            
+            epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
             epg_programlar.append(
                 f'  <programme start="{start_str}" stop="{stop_str}" channel="{tvg_id}">\n'
                 f'    <title lang="tr">{html.escape(oyun)}</title>\n'
@@ -77,7 +115,13 @@ if os.path.exists("kick_kanallar.txt"):
                 f'  </programme>'
             )
 
-# 3. KICK-EPG.XML OLUSTUR
+# Dosyalari kaydet
+with open("avatars.json", "w", encoding="utf-8") as af:
+    json.dump(avatars, af, ensure_ascii=False, indent=2)
+
+with open("kick.m3u", "w", encoding="utf-8") as km:
+    km.write("\n".join(kick_m3u_satirlar) + "\n")
+
 with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="merihfiliz-kick-epg">\n')
     xml_out.write("\n".join(epg_kanallar) + "\n")
