@@ -3,6 +3,7 @@ import subprocess
 import json
 from datetime import datetime, timedelta, timezone
 import html
+import urllib.parse
 
 try:
     from kickapi import KickAPI
@@ -14,6 +15,7 @@ os.makedirs("streams", exist_ok=True)
 REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
+YT_PROXY = "https://yt-proxy.merihfiliz.workers.dev/?url="
 
 avatars = {}
 if os.path.exists("avatars.json"):
@@ -71,7 +73,7 @@ def kick_yayin_cek(url):
     except Exception:
         return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
 
-# 1. YOUTUBE KANALLARI
+# 1. YOUTUBE KANALLARI (Cloudflare Proxy + 720p/480p Akici Kalite)
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -94,12 +96,12 @@ if os.path.exists("youtube_kanallar.txt"):
             
             try:
                 m3u8_url = subprocess.check_output(komut, stderr=subprocess.STDOUT, text=True).strip().splitlines()[-1]
-                aktif_yt = m3u8_url if m3u8_url.startswith("http") else OFFLINE_VIDEO
-            except subprocess.CalledProcessError as e:
-                print(f"YouTube Hata ({gorunen_ad}): {e.output}")
-                aktif_yt = OFFLINE_VIDEO
+                if m3u8_url.startswith("http"):
+                    aktif_yt = YT_PROXY + urllib.parse.quote(m3u8_url, safe="")
+                else:
+                    aktif_yt = OFFLINE_VIDEO
             except Exception as e:
-                print(f"YouTube Genel Hata ({gorunen_ad}): {e}")
+                print(f"YouTube Hata ({gorunen_ad}): {e}")
                 aktif_yt = OFFLINE_VIDEO
                 
             yazdir(kisa_ad, aktif_yt)
