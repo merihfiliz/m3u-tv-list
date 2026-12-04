@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="merihfiliz-kick-epg">
+  <channel id="kick.jahrein">
+    <display-name>Jahrein</display-name>
+  </channel>
+  <channel id="kick.elraenn">
+    <display-name>Elraenn</display-name>
+  </channel>
+  <channel id="kick.rraenee">
+    <display-name>Rraenee</display-name>
+  </channel>
+  <channel id="kick.eray">
+    <display-name>Eray</display-name>
+  </channel>
+  <channel id="kick.hype">
+    <display-name>Hype</display-name>
+  </channel>
+  <channel id="kick.wtcn">
+    <display-name>Wtcn</display-name>
+  </channel>
+  <channel id="kick.ebonivon">
+    <display-name>Ebonivon</display-name>
+  </channel>
+  <channel id="kick.rammus53">
+    <display-name>Rammus53</display-name>
+  </channel>
+  <channel id="kick.purplebixi">
+    <display-name>Purplebixi</display-name>
+  </channel>
+  <channel id="kick.elwind">
+    <display-name>Elwind</display-name>
+  </channel>
+  <channel id="kick.zeon">
+    <display-name>Zeon</display-name>
+  </channel>
+  <channel id="kick.chips">
+    <display-name>Chips</display-name>
+  </channel>
+  <channel id="kick.nemesis">
+    <display-name>Nemesis</display-name>
+  </channel>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.jahrein">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">kafama göre cırcır | !5000 !bushido !pindirim</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.elraenn">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.rraenee">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.eray">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">bıcı bıcı !wraith</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.hype">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Cuma keyfisi</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.wtcn">
+    <title lang="tr">Hunger</title>
+    <desc lang="tr">YARMA YA | !pindirim !okxtr !wraith</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.ebonivon">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.rammus53">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.purplebixi">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">ŞEYHİM BENİ YAYINA IŞINLA | GÜNDEM - HABERLER !wraith</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.elwind">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.zeon">
+    <title lang="tr">Rob Run</title>
+    <desc lang="tr">1 GÜNDE SUNUCU BİTİREN KLAN | 474 YIL HAPİS | SUNUCUNUN 3. GÜNÜ</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.chips">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261204194234 +0000" stop="20261205024234 +0000" channel="kick.nemesis">
+    <title lang="tr">Grand Theft Auto V (GTA)</title>
+    <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
+  </programme>
+</tv>
