@@ -90,7 +90,7 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = ["yt-dlp"]
             if os.path.exists("cookies.txt"):
                 komut.extend(["--cookies", "cookies.txt"])
-            komut.extend(["--extractor-args", "youtube:player_client=web_creator,mweb", "-g", "-f", "best[height<=720]/best", url])
+            komut.extend(["--remote-components", "ejs:github", "-g", "-f", "best[height<=720]/best", url])
             
             try:
                 m3u8_url = subprocess.check_output(komut, text=True).strip().splitlines()[0]
