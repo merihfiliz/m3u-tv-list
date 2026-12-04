@@ -171,12 +171,10 @@ https://saran-live.ercdn.net/babytv/index.m3u8
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/kozatv_yt.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Jahrein" tvg-logo="https://files.kick.com/images/user/26616760/profile_image/conversion/97866306-2c85-4e3b-8c36-d96188451489-fullsize.webp" group-title="Kick",Jahrein
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_jahrein.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jahrein" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/jahrein.webp" group-title="Kick",Jahrein
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_jahrein.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Elraenn" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/elraenn.webp" group-title="Kick",Elraenn
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_elraenn.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RRaenee" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/rraenee.webp" group-title="Kick",RRaenee
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rraenee.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nemesis" tvg-logo="https://files.kick.com/images/user/15970244/profile_image/conversion/ec3c9ca9-9cac-4c29-9a4f-5af1d0e2770b-fullsize.webp" group-title="Kick",Nemesis
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_nemesis.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Eray" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/eray.webp" group-title="Kick",Eray
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_eray.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hype" tvg-logo="https://files.kick.com/images/user/25790533/profile_image/conversion/251e66c6-1070-4dad-bfbe-e130653c8930-fullsize.webp" group-title="Kick",Hype
