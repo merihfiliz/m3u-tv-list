@@ -19,24 +19,24 @@ Listedeki kanalların ve EPG rehberinin **OwnTV** üzerindeki canlı görünüm�
 ## 🚀 Nasıl Kullanılır?
 
 ### 1. Oynatma Listesi (M3U)
-1. Depo içerisindeki `.m3u` dosyasına tıklayın.
-2. Sağ üst köşede bulunan **Raw** butonuna basın.
-3. Açılan sayfanın adres çubuğundaki bağlantıyı (`https://githubusercontent.com...`) kopyalayın.
-4. Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL)** bölümüne yapıştırın.
+Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL)** bölümüne aşağıdaki bağlantıyı doğrudan yapıştırın:
+```text
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u
+```
 
 ### 2. Yayın Akışı Rehberi (EPG)
-Program bilgilerini ve yayın akışını görebilmek için oynatıcınızın **EPG Kaynağı (XMLTV)** bölümüne aşağıdaki adresi ekleyin:
+Program bilgilerini ve yayın akışını görebilmek için oynatıcınızın **EPG Kaynağı (XMLTV)** bölümüne aşağıdaki adresi ekleyebilirsiniz:
 ```text
-https://open-epg.com
+https://www.open-epg.com/files/turkey.xml
 ```
 
 ---
 
 ## 📱 Önerilen Oynatıcı: OwnTV (Android TV / Google TV)
 
-Bu listeyi en verimli ve reklamsız şekilde deneyimlemek için açık kaynaklı **[OwnTV](https://github.com/ahXN00/OwnTV)** uygulamasını tercih edebilirsiniz. Çift oynatıcı motoru (ExoPlayer + libmpv), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG ekleme özelliğiyle tam uyumludur.
+Bu listeyi en verimli ve reklamsız şekilde deneyimlemek için açık kaynaklı **[OwnTV]([https://github.com](https://github.com/ahXN00/OwnTV))** uygulamasını tercih edebilirsiniz. Çift oynatıcı motoru (ExoPlayer + libmpv), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG ekleme özelliğiyle tam uyumludur.
 
-* **Doğrudan Son Sürüm APK İndirme:** [OwnTV.apk İndir](https://github.com)
+* **Doğrudan Son Sürüm APK İndirme:** [OwnTV.apk İndir](sha256:9b57f77798eaf9248f61a268cde627b6ccfc4a46ad4c226a9545a56b57cadd60)
 * **Downloader Uygulaması Kodu (Android TV / Fire TV):** `4308278`
 
 ---
