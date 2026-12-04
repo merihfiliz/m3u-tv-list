@@ -11,8 +11,8 @@ except Exception:
     kick_api = None
 
 os.makedirs("streams", exist_ok=True)
-REPO_RAW = "https://raw[NOKTA]githubusercontent[NOKTA]com/merihfiliz/m3u-tv-list/main"
-OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline[NOKTA]m3u8"
+REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
+OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
 
 avatars = {}
@@ -25,7 +25,7 @@ if os.path.exists("avatars.json"):
 
 epg_kanallar = []
 epg_programlar = []
-kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg[NOKTA]xml"']
+kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml"']
 yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
@@ -145,7 +145,7 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
 # TV + YouTube + Kick hepsini tek bir tr-tv.m3u dosyasinda birlestir
-tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg[NOKTA]xml,https://www[NOKTA]open-epg[NOKTA]com/files/turkey[NOKTA]xml"']
+tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://www.open-epg.com/files/turkey.xml"']
 if os.path.exists("tv-kanallar.m3u"):
     with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
         for line in tvf:
