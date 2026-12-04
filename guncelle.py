@@ -15,7 +15,6 @@ REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
 
-# Avatar hafizasini yukle (Bir kez bulunan logo bir daha asla kaybolmaz)
 avatars = {}
 if os.path.exists("avatars.json"):
     try:
@@ -87,7 +86,7 @@ if os.path.exists("youtube_kanallar.txt"):
             except Exception:
                 yazdir(name, OFFLINE_VIDEO)
 
-# 2. KICK KANALLARI (YAYIN + LOGO + EPG + KICK.M3U)
+# 2. KICK KANALLARI (DOGRUDAN CANLI LINK ILE)
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -100,11 +99,12 @@ if os.path.exists("kick_kanallar.txt"):
             
             logo_url = avatar_bul(slug)
             stream_url, oyun, baslik = kick_yayin_cek(url)
-            yazdir(name, stream_url if stream_url else OFFLINE_VIDEO)
+            aktif_link = stream_url if stream_url else OFFLINE_VIDEO
             
+            # kick.m3u icine ara dosya olmadan dogrudan yayin linkini yazar
             kick_m3u_satirlar.append(
                 f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
-                f'{REPO_RAW}/streams/{name}.m3u8'
+                f'{aktif_link}'
             )
             
             epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
@@ -115,7 +115,6 @@ if os.path.exists("kick_kanallar.txt"):
                 f'  </programme>'
             )
 
-# Dosyalari kaydet
 with open("avatars.json", "w", encoding="utf-8") as af:
     json.dump(avatars, af, ensure_ascii=False, indent=2)
 
