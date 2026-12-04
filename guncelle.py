@@ -18,11 +18,12 @@ if os.path.exists("youtube_kanallar.txt"):
             name, url = [x.strip() for x in line.split("|", 1)]
             try:
                 m3u8_url = subprocess.check_output(
-                    ["yt-dlp", "--extractor-args", "youtube:player_client=android", "-g", "-f", "best", url],
+                    ["yt-dlp", "--extractor-args", "youtube:player_client=tv_downgraded,web,android_vr", "-g", "-f", "best", url],
                     text=True
                 ).strip().splitlines()[0]
                 yazdir(name, m3u8_url)
-            except Exception:
+            except Exception as e:
+                print(f"YouTube Hata ({name}): {e}")
                 yazdir(name, OFFLINE_VIDEO)
 
 if os.path.exists("kick_kanallar.txt"):
@@ -37,5 +38,6 @@ if os.path.exists("kick_kanallar.txt"):
                     text=True
                 ).strip()
                 yazdir(name, m3u8_url)
-            except Exception:
+            except Exception as e:
+                print(f"Kick Hata ({name}): {e}")
                 yazdir(name, OFFLINE_VIDEO)
