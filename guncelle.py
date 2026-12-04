@@ -10,7 +10,6 @@ def yazdir(name, stream_url):
         out.write("#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1920x1080\n")
         out.write(stream_url + "\n")
 
-# 1. YOUTUBE KANALLARI
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -19,14 +18,13 @@ if os.path.exists("youtube_kanallar.txt"):
             name, url = [x.strip() for x in line.split("|", 1)]
             try:
                 m3u8_url = subprocess.check_output(
-                    ["yt-dlp", "-g", "-f", "best", url],
+                    ["yt-dlp", "--extractor-args", "youtube:player_client=android", "-g", "-f", "best", url],
                     text=True
                 ).strip().splitlines()[0]
                 yazdir(name, m3u8_url)
             except Exception:
                 yazdir(name, OFFLINE_VIDEO)
 
-# 2. KICK KANALLARI
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
