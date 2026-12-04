@@ -141,471 +141,198 @@
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
   </channel>
-  <channel id="kick.elraenn">
-    <display-name>Elraenn</display-name>
-  </channel>
-  <channel id="kick.zencipenguen">
-    <display-name>Zencipenguen</display-name>
-  </channel>
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
-  <channel id="kick.maj3r">
-    <display-name>Maj3r</display-name>
-  </channel>
-  <channel id="kick.flomore">
-    <display-name>Flomore</display-name>
-  </channel>
-  <channel id="kick.falconn2k">
-    <display-name>Falconn2k</display-name>
-  </channel>
-  <channel id="kick.16arbey">
-    <display-name>16arbey</display-name>
-  </channel>
-  <channel id="kick.husamviyuyuvi">
-    <display-name>Husamviyuyuvi</display-name>
-  </channel>
-  <channel id="kick.ali_0999">
-    <display-name>Ali_0999</display-name>
-  </channel>
-  <channel id="kick.cyrmancer">
-    <display-name>Cyrmancer</display-name>
-  </channel>
-  <channel id="kick.theturkone">
-    <display-name>Theturkone</display-name>
-  </channel>
-  <channel id="kick.choupa0">
-    <display-name>Choupa0</display-name>
-  </channel>
-  <channel id="kick.yuk1ra">
-    <display-name>Yuk1ra</display-name>
-  </channel>
-  <channel id="kick.rrabonas">
-    <display-name>Rrabonas</display-name>
-  </channel>
-  <channel id="kick.boragoktas">
-    <display-name>Boragoktas</display-name>
-  </channel>
-  <channel id="kick.akbeyy34">
-    <display-name>Akbeyy34</display-name>
-  </channel>
-  <channel id="kick.rainov">
-    <display-name>Rainov</display-name>
-  </channel>
-  <channel id="kick.maxdeus">
-    <display-name>Maxdeus</display-name>
-  </channel>
-  <channel id="kick.furkangelerli">
-    <display-name>Furkangelerli</display-name>
-  </channel>
-  <channel id="kick.duhankoylu">
-    <display-name>Duhankoylu</display-name>
-  </channel>
-  <channel id="kick.lilxye">
-    <display-name>Lilxye</display-name>
-  </channel>
-  <channel id="kick.stasyurek">
-    <display-name>Stasyurek</display-name>
-  </channel>
-  <channel id="kick.edwinvancleff">
-    <display-name>Edwinvancleff</display-name>
-  </channel>
-  <channel id="kick.unkrestv">
-    <display-name>Unkrestv</display-name>
-  </channel>
-  <channel id="kick.momovie">
-    <display-name>Momovie</display-name>
-  </channel>
-  <channel id="kick.w0ndeks">
-    <display-name>W0ndeks</display-name>
-  </channel>
-  <channel id="kick.eliyosa">
-    <display-name>Eliyosa</display-name>
-  </channel>
-  <channel id="kick.toden">
-    <display-name>Toden</display-name>
-  </channel>
-  <channel id="kick.sirmeco">
-    <display-name>Sirmeco</display-name>
-  </channel>
-  <channel id="kick.s2ggame">
-    <display-name>S2ggame</display-name>
-  </channel>
-  <channel id="kick.meanilovic">
-    <display-name>Meanilovic</display-name>
-  </channel>
-  <channel id="kick.bepisemre">
-    <display-name>Bepisemre</display-name>
-  </channel>
-  <channel id="kick.lakinias">
-    <display-name>Lakinias</display-name>
-  </channel>
-  <channel id="kick.xvaultic">
-    <display-name>Xvaultic</display-name>
-  </channel>
-  <channel id="kick.stimrodes">
-    <display-name>Stimrodes</display-name>
-  </channel>
-  <channel id="kick.mamiorhn">
-    <display-name>Mamiorhn</display-name>
-  </channel>
-  <channel id="kick.murowp">
-    <display-name>Murowp</display-name>
-  </channel>
-  <channel id="kick.profesoremmi">
-    <display-name>Profesoremmi</display-name>
-  </channel>
-  <channel id="kick.hakanww">
-    <display-name>Hakanww</display-name>
-  </channel>
-  <channel id="kick.noiiss">
-    <display-name>Noiiss</display-name>
-  </channel>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.jahrein">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.jahrein">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">KRİPTO PİYASASINI TAKİP EDERKEN 01 İZLİYOZ | !5000 !bushido !pindirim</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.rraenee">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.rraenee">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.eray">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.eray">
     <title lang="tr">Games + Demos</title>
     <desc lang="tr">bıcı bıcı !wraith</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.wtcn">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.wtcn">
     <title lang="tr">Hunger</title>
     <desc lang="tr">YARMA YA | !pindirim !okxtr !wraith</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.hype">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.hype">
     <title lang="tr">Sonic Pico Park</title>
     <desc lang="tr">Cuma keyfisi</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.ebonivon">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.ebonivon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.rammus53">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.rammus53">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.purplebixi">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.purplebixi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.elwind">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.elwind">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.kendinemuzisyen">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.kendinemuzisyen">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.mithrain">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.mithrain">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.zeon">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.zeon">
     <title lang="tr">Rob Run</title>
     <desc lang="tr">1 GÜNDE SUNUCU BİTİREN KLAN | 474 YIL HAPİS | SUNUCUNUN 3. GÜNÜ</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.chips">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.chips">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.nemesis">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.nemesis">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.cordiseps">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.cordiseps">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">okuttum bro</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.tolunayoren">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.tolunayoren">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">GTA 6 %80 !blerp !kazan</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.omeredic">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.omeredic">
     <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">İVEDİ BİR ŞEKİLDE GELİNİZ! !YT !Blerp</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.limon">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.limon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.pqueen">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.pqueen">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.annadeniz">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.annadeniz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.miafitz">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.miafitz">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.mirac">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.mirac">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.atadogann">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.atadogann">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.kemalcanparlak">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.kemalcanparlak">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.grimnax">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.grimnax">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.togi">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.togi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.holmes">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.holmes">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.kafalar">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.kafalar">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.orkunisitmak">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.orkunisitmak">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.pintipanda">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.pintipanda">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.eastergamers">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.eastergamers">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.tenekekafalar">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.tenekekafalar">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.levo">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.levo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.naruto">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.naruto">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.holyphoenix">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.holyphoenix">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">GTA VI FİNAL | BUGÜN BİTİRİYORUZ | !oyuneks !incehesap</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.closer">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.closer">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.armut">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.armut">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.thaldrin">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.thaldrin">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.nyx">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.nyx">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.berkriptepe">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.berkriptepe">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.unlost">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.unlost">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.enesbatur">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.enesbatur">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.reynmen">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.reynmen">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.testotaylan">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.testotaylan">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.tunatavus">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.tunatavus">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.barisg">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.barisg">
     <title lang="tr">BIGFOOT</title>
     <desc lang="tr">YILBAŞI AĞACI SÜSLÜYORUZ ARKASINA OYUNLARSS</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.mezarci">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.mezarci">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.elraenn">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.zencipenguen">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">nöroplastik sinaptik iletim ve epigenetik metilasyon dinamikleri</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.cansupadre">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.maj3r">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.flomore">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.falconn2k">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.16arbey">
-    <title lang="tr">League of Legends</title>
-    <desc lang="tr">CHAT NE DERSE O | !helixsun !insta !mobil !donate !yaş !rank !dc</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.husamviyuyuvi">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.ali_0999">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.cyrmancer">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.theturkone">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.choupa0">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.yuk1ra">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.rrabonas">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.boragoktas">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.akbeyy34">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.rainov">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.maxdeus">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.furkangelerli">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.duhankoylu">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.lilxye">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.stasyurek">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.edwinvancleff">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.unkrestv">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.momovie">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.w0ndeks">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.eliyosa">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.toden">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.sirmeco">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.s2ggame">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.meanilovic">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.bepisemre">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.lakinias">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.xvaultic">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.stimrodes">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.mamiorhn">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.murowp">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.profesoremmi">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.hakanww">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261204225058 +0000" stop="20261205055058 +0000" channel="kick.noiiss">
+  <programme start="20261204225455 +0000" stop="20261205055455 +0000" channel="kick.cansupadre">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
