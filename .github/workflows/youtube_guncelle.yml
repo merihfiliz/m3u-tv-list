@@ -18,10 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Python, Deno ve gerekli kutuphaneleri kur
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Python ve gerekli kutuphaneleri kur
         run: |
-          curl -fsSL https://deno.land | sh
-          echo "$HOME/.deno/bin" >> $GITHUB_PATH
           python -m pip install --upgrade pip "yt-dlp[default]" streamlink KickISO
       - name: Offline videosunu HLS (ExoPlayer uyumlu) yap
         run: |
