@@ -179,7 +179,7 @@ https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_el
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rraenee.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Eray" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/eray.webp" group-title="Kick",Eray
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_eray.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Hype" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/hype.webp" group-title="Kick",Hype
+#EXTINF:-1 tvg-id="" tvg-name="Hype" tvg-logo="https://files.kick.com/images/user/25790533/profile_image/conversion/251e66c6-1070-4dad-bfbe-e130653c8930-fullsize.webp" group-title="Kick",Hype
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_hype.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="wtcN" tvg-logo="https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/logos/wtcn.webp" group-title="Kick",wtcN
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_wtcn.m3u8
