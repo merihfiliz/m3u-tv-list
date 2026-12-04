@@ -71,7 +71,7 @@ def kick_yayin_cek(url):
     except Exception:
         return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
 
-# 1. YOUTUBE KANALLARI (Cerez destekli + dogrudan tr-tv.m3u icine gomulu)
+# 1. YOUTUBE KANALLARI
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -90,7 +90,7 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = ["yt-dlp"]
             if os.path.exists("cookies.txt"):
                 komut.extend(["--cookies", "cookies.txt"])
-            komut.extend(["-g", "-f", "best[height<=720]/best", url])
+            komut.extend(["--extractor-args", "youtube:player_client=web_creator,mweb", "-g", "-f", "best[height<=720]/best", url])
             
             try:
                 m3u8_url = subprocess.check_output(komut, text=True).strip().splitlines()[0]
