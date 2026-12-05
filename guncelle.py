@@ -157,7 +157,8 @@ if os.path.exists("youtube_kanallar.txt"):
                 f'{aktif_yt}'
             )
 
-# 2. KICK KANALLARI
+# 2. KICK KANALLARI (Canli olanlar uste siralanir)
+kick_veriler = []
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -166,26 +167,42 @@ if os.path.exists("kick_kanallar.txt"):
             name, url = [x.strip() for x in line.split("|", 1)]
             slug = url.rstrip("/").split("/")[-1].lower()
             tvg_id = f"kick.{slug}"
-            gorunen_ad = slug.capitalize()
+            temel_ad = slug.capitalize()
             
             logo_url = avatar_bul(slug)
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
-            aktif_link = stream_url if stream_url else OFFLINE_VIDEO
+            canli_mi = bool(stream_url)
+            aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
+            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else temel_ad
             
-            kick_m3u_satirlar.append(
-                f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
-                f'{aktif_link}'
-            )
-            
-            epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
-            epg_programlar.append(
-                f'  <programme start="{start_str}" stop="{stop_str}" channel="{tvg_id}">\n'
-                f'    <title lang="tr">{html.escape(oyun)}</title>\n'
-                f'    <desc lang="tr">{html.escape(baslik)}</desc>\n'
-                f'  </programme>'
-            )
+            kick_veriler.append({
+                "canli": canli_mi,
+                "tvg_id": tvg_id,
+                "temel_ad": temel_ad,
+                "gorunen_ad": gorunen_ad,
+                "logo_url": logo_url,
+                "aktif_link": aktif_link,
+                "oyun": oyun,
+                "baslik": baslik
+            })
 
-# 3. TWITCH KANALLARI (Varsa dogrudan streamlink ile ceker)
+kick_veriler.sort(key=lambda x: x["canli"], reverse=True)
+
+for k in kick_veriler:
+    kick_m3u_satirlar.append(
+        f'#EXTINF:-1 tvg-id="{k["tvg_id"]}" tvg-name="{k["gorunen_ad"]}" tvg-logo="{k["logo_url"]}" group-title="Kick",{k["gorunen_ad"]}\n'
+        f'{k["aktif_link"]}'
+    )
+    epg_kanallar.append(f'  <channel id="{k["tvg_id"]}">\n    <display-name>{html.escape(k["temel_ad"])}</display-name>\n  </channel>')
+    epg_programlar.append(
+        f'  <programme start="{start_str}" stop="{stop_str}" channel="{k["tvg_id"]}">\n'
+        f'    <title lang="tr">{html.escape(k["oyun"])}</title>\n'
+        f'    <desc lang="tr">{html.escape(k["baslik"])}</desc>\n'
+        f'  </programme>'
+    )
+
+# 3. TWITCH KANALLARI (Canli olanlar uste siralanir)
+twitch_veriler = []
 if os.path.exists("twitch_kanallar.txt"):
     with open("twitch_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -194,23 +211,37 @@ if os.path.exists("twitch_kanallar.txt"):
             name, url = [x.strip() for x in line.split("|", 1)]
             slug = url.rstrip("/").split("/")[-1].lower()
             tvg_id = f"twitch.{slug}"
-            gorunen_ad = slug.capitalize()
+            temel_ad = slug.capitalize()
             
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
-            aktif_link = stream_url if stream_url else OFFLINE_VIDEO
+            canli_mi = bool(stream_url)
+            aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
+            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else temel_ad
             
-            twitch_m3u_satirlar.append(
-                f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{TWITCH_LOGO}" group-title="Twitch",{gorunen_ad}\n'
-                f'{aktif_link}'
-            )
-            
-            epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
-            epg_programlar.append(
-                f'  <programme start="{start_str}" stop="{stop_str}" channel="{tvg_id}">\n'
-                f'    <title lang="tr">{html.escape(oyun)}</title>\n'
-                f'    <desc lang="tr">{html.escape(baslik)}</desc>\n'
-                f'  </programme>'
-            )
+            twitch_veriler.append({
+                "canli": canli_mi,
+                "tvg_id": tvg_id,
+                "temel_ad": temel_ad,
+                "gorunen_ad": gorunen_ad,
+                "aktif_link": aktif_link,
+                "oyun": oyun,
+                "baslik": baslik
+            })
+
+twitch_veriler.sort(key=lambda x: x["canli"], reverse=True)
+
+for t in twitch_veriler:
+    twitch_m3u_satirlar.append(
+        f'#EXTINF:-1 tvg-id="{t["tvg_id"]}" tvg-name="{t["gorunen_ad"]}" tvg-logo="{TWITCH_LOGO}" group-title="Twitch",{t["gorunen_ad"]}\n'
+        f'{t["aktif_link"]}'
+    )
+    epg_kanallar.append(f'  <channel id="{t["tvg_id"]}">\n    <display-name>{html.escape(t["temel_ad"])}</display-name>\n  </channel>')
+    epg_programlar.append(
+        f'  <programme start="{start_str}" stop="{stop_str}" channel="{t["tvg_id"]}">\n'
+        f'    <title lang="tr">{html.escape(t["oyun"])}</title>\n'
+        f'    <desc lang="tr">{html.escape(t["baslik"])}</desc>\n'
+        f'  </programme>'
+    )
 
 with open("avatars.json", "w", encoding="utf-8") as af:
     json.dump(avatars, af, ensure_ascii=False, indent=2)
