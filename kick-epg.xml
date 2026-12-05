@@ -144,14 +144,14 @@
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
   </channel>
+  <channel id="twitch.poinemaia">
+    <display-name>Poinemaia</display-name>
+  </channel>
   <channel id="twitch.se7en">
     <display-name>Se7en</display-name>
   </channel>
   <channel id="twitch.wootvl">
     <display-name>Wootvl</display-name>
-  </channel>
-  <channel id="twitch.nobk">
-    <display-name>Nobk</display-name>
   </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
@@ -207,9 +207,6 @@
   <channel id="twitch.domenicowaccoo">
     <display-name>Domenicowaccoo</display-name>
   </channel>
-  <channel id="twitch.poinemaia">
-    <display-name>Poinemaia</display-name>
-  </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
   </channel>
@@ -218,6 +215,9 @@
   </channel>
   <channel id="twitch.zeitzquin">
     <display-name>Zeitzquin</display-name>
+  </channel>
+  <channel id="twitch.nobk">
+    <display-name>Nobk</display-name>
   </channel>
   <channel id="twitch.canko">
     <display-name>Canko</display-name>
@@ -269,11 +269,11 @@
     <desc lang="tr">Özel yayın</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.eray">
-    <title lang="tr">Fortnite</title>
-    <desc lang="tr">DRAKE KONSERİ ÖZEL VIP YAYIN !wraith</desc>
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">olay yok !wraith</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.wtcn">
-    <title lang="tr">Fortnite</title>
+    <title lang="tr">Hunger</title>
     <desc lang="tr">Mental | !pindirim !okxtr !wraith</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.hype">
@@ -281,11 +281,11 @@
     <desc lang="tr">Cumartesi neşesi pozitivite</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.ebonivon">
-    <title lang="tr">Fortnite</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">İstediği saate start veren adam</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.rammus53">
-    <title lang="tr">Fortnite</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">FOLLOW ME DRAKE
  !Top15 !Market</desc>
   </programme>
@@ -298,7 +298,7 @@
     <desc lang="tr">PREMIUM SUNUCU?</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">SON 2 GTA 6 YAYINI BEYLER OYUN BİTMEK ÜZERE !blerp !kazan</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.miafitz">
@@ -458,6 +458,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.poinemaia">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">ITEM SIZDEN TRINA SONTEKLİFTEN! YIRTICI PK!  LUNA !  🔥 !sonteklif</desc>
+  </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.se7en">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">YILBAŞI ÖZEL 180.000₺ ÇEKİLİŞ İÇİN !ödül🔥mage kasıyoruz (asas duracak!)🔥!knightpin !cagey !atom !pazar !ucuzagb [#627]</desc>
@@ -465,10 +469,6 @@
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.wootvl">
     <title lang="tr">VALORANT</title>
     <desc lang="tr">FUT Wo0t 971RR start w/aspas | RADIANT TOP #12  ranked gameplay</desc>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.nobk">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">yayın842</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
@@ -542,10 +542,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.poinemaia">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.pwnage">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -555,6 +551,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.zeitzquin">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="twitch.nobk">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
