@@ -1,6 +1,9 @@
 import os
 import subprocess
 import json
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 import html
 
@@ -14,6 +17,7 @@ os.makedirs("streams", exist_ok=True)
 REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
+TURKEY_EPG_URL = "https://www.open-epg.com/files/turkey.xml"
 
 avatars = {}
 if os.path.exists("avatars.json"):
@@ -70,6 +74,38 @@ def kick_yayin_cek(url):
         return stream_url, str(oyun), str(baslik)
     except Exception:
         return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
+
+def yerel_tv_epg_suz(hedef_idler):
+    try:
+        req = urllib.request.Request(TURKEY_EPG_URL, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+        yeni_root = ET.Element("tv", {"generator-info-name": "merihfiliz-tv-epg"})
+        
+        # Eslesme kolayligi icin kucuk harf ve bosluksuz harita
+        norm_hedefler = {i.lower().replace(" ", ""): i for i in hedef_idler if i}
+        eslesen_kaynak_id = {}
+        
+        for ch in root.findall("channel"):
+            cid = ch.get("id", "")
+            norm_cid = cid.lower().replace(" ", "")
+            if norm_cid in norm_hedefler:
+                eslesen_kaynak_id[cid] = norm_hedefler[norm_cid]
+                ch.set("id", norm_hedefler[norm_cid])
+                yeni_root.append(ch)
+                
+        for prog in root.findall("programme"):
+            p_cid = prog.get("channel", "")
+            if p_cid in eslesen_kaynak_id:
+                prog.set("channel", eslesen_kaynak_id[p_cid])
+                yeni_root.append(prog)
+                
+        tree = ET.ElementTree(yeni_root)
+        tree.write("tv-epg.xml", encoding="utf-8", xml_declaration=True)
+        print(f"Filtrelenen TV EPG kanal sayisi: {len(eslesen_kaynak_id)}")
+    except Exception as e:
+        print(f"TV EPG Filtreleme Hatasi: {e}")
 
 # 1. YOUTUBE KANALLARI
 if os.path.exists("youtube_kanallar.txt"):
@@ -144,14 +180,25 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_kanallar) + "\n")
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
-# TV + YouTube + Kick hepsini tek bir tr-tv.m3u dosyasinda birlestir
-tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://www.open-epg.com/files/turkey.xml"']
+# 3. SADECE SENIN TV KANALLARIN ICIN HAFIF TV-EPG.XML OLUSTUR
+tv_satirlar = []
+hedef_tv_idler = set()
 if os.path.exists("tv-kanallar.m3u"):
     with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
         for line in tvf:
             if not line.startswith("#EXTM3U"):
-                tum_liste.append(line.rstrip("\n"))
+                temiz = line.rstrip("\n")
+                tv_satirlar.append(temiz)
+                m = re.search(r'tvg-id="([^"]+)"', temiz)
+                if m:
+                    hedef_tv_idler.add(m.group(1).strip())
 
+if hedef_tv_idler:
+    yerel_tv_epg_suz(hedef_tv_idler)
+
+# 4. TV + YOUTUBE + KICK BIRLESTIR (ARTIK SADECE KENDI HAFIF EPG DOSYALARINI KULLANIR)
+tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,{REPO_RAW}/tv-epg.xml"']
+tum_liste.extend(tv_satirlar)
 tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
 
