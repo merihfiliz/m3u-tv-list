@@ -242,14 +242,15 @@ for yt_satir in yt_m3u_satirlar:
         hedef_tv_idler.add(m.group(1).strip())
 
 if hedef_tv_idler:
-epg_tasarruf_suz(hedef_tv_idler)
+    epg_tasarruf_suz(hedef_tv_idler)
 
-5. BIRLESIK TR-TV.M3U DOSYASI
-
+# 5. BIRLESIK TR-TV.M3U DOSYASI
 tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,{REPO_RAW}/tv-epg.xml.gz"']
 tum_liste.extend(tv_satirlar)
 tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
 tum_liste.extend(twitch_m3u_satirlar)
+
 with open("tr-tv.m3u", "w", encoding="utf-8") as full_m3u:
-full_m3u.write("\n".join(tum_liste) + "\n")
+    full_m3u.write("\n".join(tum_liste) + "\n")
+
