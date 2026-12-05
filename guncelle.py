@@ -40,8 +40,9 @@ twitch_m3u_satirlar = []
 yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
-start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
-stop_str = (now + timedelta(hours=2)).strftime("%Y%m%d%H%M%S +0000")
+saat_basi = now.replace(minute=0, second=0, microsecond=0)
+start_str = saat_basi.strftime("%Y%m%d%H%M%S +0000")
+stop_str = (saat_basi + timedelta(hours=2)).strftime("%Y%m%d%H%M%S +0000")
 
 def yazdir(name, stream_url):
     with open(f"streams/{name}.m3u8", "w", encoding="utf-8") as out:
