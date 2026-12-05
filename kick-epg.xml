@@ -33,9 +33,6 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.levo">
-    <display-name>Levo</display-name>
-  </channel>
   <channel id="kick.closer">
     <display-name>Closer</display-name>
   </channel>
@@ -101,6 +98,9 @@
   </channel>
   <channel id="kick.tenekekafalar">
     <display-name>Tenekekafalar</display-name>
+  </channel>
+  <channel id="kick.levo">
+    <display-name>Levo</display-name>
   </channel>
   <channel id="kick.naruto">
     <display-name>Naruto</display-name>
@@ -309,10 +309,6 @@
     <title lang="tr">League of Legends</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.levo">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">FELANKOR KESİP PELERİN UZATIYORUZ SONRA PK !Klasgame</desc>
-  </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.closer">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">GTA VI - Chapter 1 %0 - !pinpirik</desc>
@@ -398,6 +394,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.tenekekafalar">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.levo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
