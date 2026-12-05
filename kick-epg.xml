@@ -9,6 +9,9 @@
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
+  <channel id="kick.hype">
+    <display-name>Hype</display-name>
+  </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
   </channel>
@@ -38,9 +41,6 @@
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
-  </channel>
-  <channel id="kick.hype">
-    <display-name>Hype</display-name>
   </channel>
   <channel id="kick.purplebixi">
     <display-name>Purplebixi</display-name>
@@ -276,6 +276,10 @@
     <title lang="tr">Fortnite</title>
     <desc lang="tr">Mental | !pindirim !okxtr !wraith</desc>
   </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.hype">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Cumartesi neşesi pozitivite</desc>
+  </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.ebonivon">
     <title lang="tr">Fortnite</title>
     <desc lang="tr">İstediği saate start veren adam</desc>
@@ -315,10 +319,6 @@
 | 🧁 !dc !insta !mobil</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.jahrein">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.hype">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
