@@ -18,6 +18,7 @@ os.makedirs("streams", exist_ok=True)
 REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
+WORKER_URL = "https://canli-tv.merihfiliz.workers.dev"
 
 EPG_KAYNAKLAR = [
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -36,6 +37,7 @@ if os.path.exists("avatars.json"):
 epg_kanallar = []
 epg_programlar = []
 kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml"']
+twitch_m3u_satirlar = []
 yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
@@ -61,7 +63,7 @@ def avatar_bul(slug):
             pass
     return DEFAULT_LOGO
 
-def kick_yayin_cek(url):
+def kick_epg_bilgi_cek(url):
     try:
         raw = subprocess.check_output(
             ["streamlink", "--json", url, "720p60,720p,480p,best"],
@@ -69,17 +71,13 @@ def kick_yayin_cek(url):
         )
         data = json.loads(raw)
         if "error" in data or not data.get("url"):
-            return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
-        stream_url = data["url"].strip()
-        if not stream_url.startswith("http"):
-            return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
-        
+            return "Çevrimdışı", "Yayıncı şu an yayında değil."
         meta = data.get("metadata") or {}
         oyun = meta.get("category") or meta.get("game") or "Canlı Yayın"
         baslik = meta.get("title") or "Kick Canlı Yayını"
-        return stream_url, str(oyun), str(baslik)
+        return str(oyun), str(baslik)
     except Exception:
-        return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
+        return "Çevrimdışı", "Yayıncı şu an yayında değil."
 
 def epg_tasarruf_suz(hedef_idler):
     yeni_root = ET.Element("tv", {"generator-info-name": "merihfiliz-tv-epg"})
@@ -104,6 +102,8 @@ def epg_tasarruf_suz(hedef_idler):
                     if gercek_id not in bulunan_kanallar:
                         bulunan_kanallar.add(gercek_id)
                         ch.set("id", gercek_id)
+                        for icon in ch.findall("icon"):
+                            ch.remove(icon)
                         yeni_root.append(ch)
                         
             for prog in root.findall("programme"):
@@ -153,7 +153,7 @@ if os.path.exists("youtube_kanallar.txt"):
                 f'{aktif_yt}'
             )
 
-# 2. KICK KANALLARI
+# 2. KICK KANALLARI (ANLIK CLOUDFLARE WORKER YONLENDIRMELI)
 if os.path.exists("kick_kanallar.txt"):
     with open("kick_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -165,12 +165,12 @@ if os.path.exists("kick_kanallar.txt"):
             gorunen_ad = slug.capitalize()
             
             logo_url = avatar_bul(slug)
-            stream_url, oyun, baslik = kick_yayin_cek(url)
-            aktif_link = stream_url if stream_url else OFFLINE_VIDEO
+            oyun, baslik = kick_epg_bilgi_cek(url)
+            anlik_link = f"{WORKER_URL}/kick/{slug}"
             
             kick_m3u_satirlar.append(
                 f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="Kick",{gorunen_ad}\n'
-                f'{aktif_link}'
+                f'{anlik_link}'
             )
             
             epg_kanallar.append(f'  <channel id="{tvg_id}">\n    <display-name>{html.escape(gorunen_ad)}</display-name>\n  </channel>')
@@ -179,6 +179,22 @@ if os.path.exists("kick_kanallar.txt"):
                 f'    <title lang="tr">{html.escape(oyun)}</title>\n'
                 f'    <desc lang="tr">{html.escape(baslik)}</desc>\n'
                 f'  </programme>'
+            )
+
+# 3. TWITCH KANALLARI (ANLIK CLOUDFLARE WORKER YONLENDIRMELI)
+if os.path.exists("twitch_kanallar.txt"):
+    with open("twitch_kanallar.txt", "r", encoding="utf-8") as f:
+        for line in f:
+            if "|" not in line:
+                continue
+            name, url = [x.strip() for x in line.split("|", 1)]
+            slug = url.rstrip("/").split("/")[-1].lower()
+            gorunen_ad = slug.capitalize()
+            anlik_link = f"{WORKER_URL}/twitch/{slug}"
+            
+            twitch_m3u_satirlar.append(
+                f'#EXTINF:-1 tvg-id="twitch.{slug}" tvg-name="{gorunen_ad}" tvg-logo="https://twitchcdn.net" group-title="Twitch",{gorunen_ad}\n'
+                f'{anlik_link}'
             )
 
 with open("avatars.json", "w", encoding="utf-8") as af:
@@ -192,7 +208,7 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_kanallar) + "\n")
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
-# 3. SADECE SENIN KANALLARIN ICIN SIKISTIRILMIS TV-EPG.XML.GZ OLUSTUR
+# 4. TASARRUFLU TV-EPG.XML.GZ OLUSTUR
 tv_satirlar = []
 hedef_tv_idler = set()
 if os.path.exists("tv-kanallar.m3u"):
@@ -205,7 +221,6 @@ if os.path.exists("tv-kanallar.m3u"):
                 if m:
                     hedef_tv_idler.add(m.group(1).strip())
 
-# YouTube kanallarinin ID'lerini de EPG taramasina ekle
 for yt_satir in yt_m3u_satirlar:
     m = re.search(r'tvg-id="([^"]+)"', yt_satir)
     if m and m.group(1).strip():
@@ -214,11 +229,12 @@ for yt_satir in yt_m3u_satirlar:
 if hedef_tv_idler:
     epg_tasarruf_suz(hedef_tv_idler)
 
-# 4. BIRLESIK TR-TV.M3U DOSYASI
+# 5. BIRLESIK TR-TV.M3U DOSYASI (TV + YOUTUBE + KICK + TWITCH)
 tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,{REPO_RAW}/tv-epg.xml.gz"']
 tum_liste.extend(tv_satirlar)
 tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
+tum_liste.extend(twitch_m3u_satirlar)
 
 with open("tr-tv.m3u", "w", encoding="utf-8") as full_m3u:
     full_m3u.write("\n".join(tum_liste) + "\n")
