@@ -158,14 +158,18 @@ if os.path.exists("youtube_kanallar.txt"):
                 logo_url = ""
                 epg_id = ""
             
-            komut = ["yt-dlp"]
+            komut = ["streamlink", "--stream-url"]
             if os.path.exists("cookies.txt"):
-                komut.extend(["--cookies", "cookies.txt"])
-            komut.extend(["-f", "94/93/b", "-g", url])
+                komut.extend(["--http-cookie-file", "cookies.txt"])
+            komut.extend([url, "720p,480p,best"])
             
             try:
-                m3u8_url = subprocess.check_output(komut, stderr=subprocess.STDOUT, text=True).strip().splitlines()[-1]
-                aktif_yt = m3u8_url if m3u8_url.startswith("http") else OFFLINE_VIDEO
+                raw = subprocess.check_output(
+                    komut,
+                    stderr=subprocess.DEVNULL,
+                    text=True
+                ).strip()
+                aktif_yt = raw if raw.startswith("http") else OFFLINE_VIDEO
             except Exception as e:
                 print(f"YouTube Hata ({gorunen_ad}): {e}")
                 aktif_yt = OFFLINE_VIDEO
