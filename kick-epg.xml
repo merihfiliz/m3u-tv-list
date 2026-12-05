@@ -147,9 +147,6 @@
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
   </channel>
-  <channel id="twitch.wootvl">
-    <display-name>Wootvl</display-name>
-  </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
   </channel>
@@ -215,6 +212,9 @@
   </channel>
   <channel id="twitch.zeitzquin">
     <display-name>Zeitzquin</display-name>
+  </channel>
+  <channel id="twitch.wootvl">
+    <display-name>Wootvl</display-name>
   </channel>
   <channel id="twitch.nobk">
     <display-name>Nobk</display-name>
@@ -461,10 +461,6 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">ITEM SIZDEN TRINA SONTEKLİFTEN! YIRTICI PK!  LUNA !  🔥 !sonteklif</desc>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.wootvl">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">FUT Wo0t 971RR start w/aspas | RADIANT TOP #12  ranked gameplay</desc>
-  </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -550,6 +546,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.zeitzquin">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.wootvl">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
