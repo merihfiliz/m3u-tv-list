@@ -1,6 +1,10 @@
 import os
 import subprocess
 import json
+import re
+import gzip
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 import html
 
@@ -14,6 +18,11 @@ os.makedirs("streams", exist_ok=True)
 REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
+
+EPG_KAYNAKLAR = [
+    "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz"
+]
 
 avatars = {}
 if os.path.exists("avatars.json"):
@@ -70,6 +79,44 @@ def kick_yayin_cek(url):
         return stream_url, str(oyun), str(baslik)
     except Exception:
         return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
+
+def epg_tasarruf_suz(hedef_idler):
+    yeni_root = ET.Element("tv", {"generator-info-name": "merihfiliz-tv-epg"})
+    norm_hedefler = {i.lower().replace(" ", ""): i for i in hedef_idler if i}
+    bulunan_kanallar = set()
+
+    for kaynak_url in EPG_KAYNAKLAR:
+        try:
+            req = urllib.request.Request(kaynak_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                ham_veri = resp.read()
+            xml_veri = gzip.decompress(ham_veri) if kaynak_url.endswith(".gz") else ham_veri
+            root = ET.fromstring(xml_veri)
+            
+            eslesen_bu_dosya = {}
+            for ch in root.findall("channel"):
+                cid = ch.get("id", "")
+                norm_cid = cid.lower().replace(" ", "")
+                if norm_cid in norm_hedefler:
+                    gercek_id = norm_hedefler[norm_cid]
+                    eslesen_bu_dosya[cid] = gercek_id
+                    if gercek_id not in bulunan_kanallar:
+                        bulunan_kanallar.add(gercek_id)
+                        ch.set("id", gercek_id)
+                        yeni_root.append(ch)
+                        
+            for prog in root.findall("programme"):
+                p_cid = prog.get("channel", "")
+                if p_cid in eslesen_bu_dosya:
+                    prog.set("channel", eslesen_bu_dosya[p_cid])
+                    yeni_root.append(prog)
+        except Exception as e:
+            print(f"EPG Kaynak Hatasi ({kaynak_url}): {e}")
+
+    xml_bytes = ET.tostring(yeni_root, encoding="utf-8", xml_declaration=True)
+    with gzip.open("tv-epg.xml.gz", "wb") as gz_out:
+        gz_out.write(xml_bytes)
+    print(f"Tasarruflu TV EPG olusturuldu! Eslesen kanal sayisi: {len(bulunan_kanallar)}")
 
 # 1. YOUTUBE KANALLARI
 if os.path.exists("youtube_kanallar.txt"):
@@ -144,14 +191,31 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_kanallar) + "\n")
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
-# TV + YouTube + Kick hepsini tek bir tr-tv.m3u dosyasinda birlestir
-tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz"']
+# 3. SADECE SENIN KANALLARIN ICIN SIKISTIRILMIS TV-EPG.XML.GZ OLUSTUR
+tv_satirlar = []
+hedef_tv_idler = set()
 if os.path.exists("tv-kanallar.m3u"):
     with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
         for line in tvf:
             if not line.startswith("#EXTM3U"):
-                tum_liste.append(line.rstrip("\n"))
+                temiz = line.rstrip("\n")
+                tv_satirlar.append(temiz)
+                m = re.search(r'tvg-id="([^"]+)"', temiz)
+                if m:
+                    hedef_tv_idler.add(m.group(1).strip())
 
+# YouTube kanallarinin ID'lerini de EPG taramasina ekle
+for yt_satir in yt_m3u_satirlar:
+    m = re.search(r'tvg-id="([^"]+)"', yt_satir)
+    if m and m.group(1).strip():
+        hedef_tv_idler.add(m.group(1).strip())
+
+if hedef_tv_idler:
+    epg_tasarruf_suz(hedef_tv_idler)
+
+# 4. BIRLESIK TR-TV.M3U DOSYASI
+tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,{REPO_RAW}/tv-epg.xml.gz"']
+tum_liste.extend(tv_satirlar)
 tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
 
