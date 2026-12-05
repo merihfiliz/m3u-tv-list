@@ -41,7 +41,7 @@ yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
 start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
-stop_str = (now + timedelta(minutes=35)).strftime("%Y%m%d%H%M%S +0000")
+stop_str = (now + timedelta(minutes=25)).strftime("%Y%m%d%H%M%S +0000")
 
 def yazdir(name, stream_url):
     with open(f"streams/{name}.m3u8", "w", encoding="utf-8") as out:
