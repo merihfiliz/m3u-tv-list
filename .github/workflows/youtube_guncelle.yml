@@ -2,10 +2,11 @@ name: YouTube ve Kick Yayinlarini Guncelle
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/30 * * * *' # Her 30 dakikada bir otomatik calisir
   push:
     paths:
       - 'kick_kanallar.txt'
+      - 'twitch_kanallar.txt'
       - 'youtube_kanallar.txt'
       - 'tv-kanallar.m3u'
   workflow_dispatch:
