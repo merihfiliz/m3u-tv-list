@@ -3,9 +3,6 @@
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
-  <channel id="kick.wtcn">
-    <display-name>Wtcn</display-name>
-  </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
   </channel>
@@ -38,6 +35,9 @@
   </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
+  </channel>
+  <channel id="kick.wtcn">
+    <display-name>Wtcn</display-name>
   </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
@@ -144,6 +144,9 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
+  <channel id="twitch.domenicowaccoo">
+    <display-name>Domenicowaccoo</display-name>
+  </channel>
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
   </channel>
@@ -197,9 +200,6 @@
   </channel>
   <channel id="twitch.yaheljr">
     <display-name>Yaheljr</display-name>
-  </channel>
-  <channel id="twitch.domenicowaccoo">
-    <display-name>Domenicowaccoo</display-name>
   </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
@@ -268,10 +268,6 @@
     <title lang="tr">Lost Bitcoin</title>
     <desc lang="tr">olay yok !wraith</desc>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="kick.wtcn">
-    <title lang="tr">Hunger</title>
-    <desc lang="tr">Mental | !pindirim !okxtr !wraith</desc>
-  </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="kick.hype">
     <title lang="tr">Goose Goose Duck</title>
     <desc lang="tr">Cumartesi guz guzu</desc>
@@ -314,6 +310,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="kick.rraenee">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="kick.wtcn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
@@ -457,6 +457,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.domenicowaccoo">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">DomenicoWacco 80 GB UPGRADE DADİ DADİ POLİS GELDİ K0XPER BOLUM 3</desc>
+  </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.poinemaia">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">ITEM SIZDEN TRINA SONTEKLİFTEN! YIRTICI PK!  LUNA !  🔥 !sonteklif</desc>
@@ -526,10 +530,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.yaheljr">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="twitch.domenicowaccoo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
