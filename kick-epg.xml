@@ -147,9 +147,6 @@
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
   </channel>
-  <channel id="twitch.se7en">
-    <display-name>Se7en</display-name>
-  </channel>
   <channel id="twitch.wootvl">
     <display-name>Wootvl</display-name>
   </channel>
@@ -212,6 +209,9 @@
   </channel>
   <channel id="twitch.serboz">
     <display-name>Serboz</display-name>
+  </channel>
+  <channel id="twitch.se7en">
+    <display-name>Se7en</display-name>
   </channel>
   <channel id="twitch.zeitzquin">
     <display-name>Zeitzquin</display-name>
@@ -281,7 +281,7 @@
     <desc lang="tr">Cumartesi neşesi pozitivite</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.rammus53">
-    <title lang="tr">PUBG: Battlegrounds</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">gelme tamam mı
  !Top15 !Market</desc>
   </programme>
@@ -302,11 +302,11 @@
     <desc lang="tr">SON 2 GTA 6 YAYINI BEYLER OYUN BİTMEK ÜZERE !blerp !kazan</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.omeredic">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">İVEDİ BİR ŞEKİLDE GELİNİZ! !YT !Blerp</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.miafitz">
-    <title lang="tr">League of Legends</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="kick.closer">
@@ -461,10 +461,6 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">ITEM SIZDEN TRINA SONTEKLİFTEN! YIRTICI PK!  LUNA !  🔥 !sonteklif</desc>
   </programme>
-  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="twitch.se7en">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">YILBAŞI ÖZEL 180.000₺ ÇEKİLİŞ İÇİN !ödül🔥mage kasıyoruz (asas duracak!)🔥!knightpin !cagey !atom !pazar !ucuzagb [#627]</desc>
-  </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="twitch.wootvl">
     <title lang="tr">VALORANT</title>
     <desc lang="tr">FUT Wo0t 971RR start w/aspas | RADIANT TOP #12  ranked gameplay</desc>
@@ -546,6 +542,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="twitch.serboz">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="twitch.se7en">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
