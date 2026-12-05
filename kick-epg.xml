@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.rraenee">
-    <display-name>Rraenee</display-name>
-  </channel>
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
@@ -38,6 +35,9 @@
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
+  </channel>
+  <channel id="kick.rraenee">
+    <display-name>Rraenee</display-name>
   </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
@@ -264,10 +264,6 @@
   <channel id="twitch.dostkayaoglu">
     <display-name>Dostkayaoglu</display-name>
   </channel>
-  <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="kick.rraenee">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Özel yayın</desc>
-  </programme>
   <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="kick.eray">
     <title lang="tr">Lost Bitcoin</title>
     <desc lang="tr">olay yok !wraith</desc>
@@ -314,6 +310,10 @@
     <desc lang="tr">gece lolü</desc>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="kick.jahrein">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="kick.rraenee">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
