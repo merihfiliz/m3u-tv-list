@@ -33,9 +33,6 @@
   <channel id="kick.closer">
     <display-name>Closer</display-name>
   </channel>
-  <channel id="kick.cansupadre">
-    <display-name>Cansupadre</display-name>
-  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -143,6 +140,9 @@
   </channel>
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
+  </channel>
+  <channel id="kick.cansupadre">
+    <display-name>Cansupadre</display-name>
   </channel>
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
@@ -309,11 +309,6 @@
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">GTA VI - Chapter 1 %0 - !pinpirik</desc>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="kick.cansupadre">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">senden kaçamadım iyi ki bırakmadın peşimiiii
-| 🧁 !dc !insta !mobil</desc>
-  </programme>
   <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -455,6 +450,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="kick.mezarci">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="kick.cansupadre">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
