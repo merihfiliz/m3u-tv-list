@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Logo_of_the_TCL_Corporation.svg/1920px-Logo_of_the_TCL_Corporation.svg.png" group-title="Favoriler",TLC
 http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
-#EXTINF:-1 tvg-id="DMAX.HD.tr" tvg-name="DMAX" tvg-logo=https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/DMAX_-_Logo_2016.svg/3840px-DMAX_-_Logo_2016.svg.png" group-title="Favoriler",DMAX
+#EXTINF:-1 tvg-id="DMAX.HD.tr" tvg-name="DMAX" tvg-logo=https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/DMAX_-_Logo_2016.svg/500px-DMAX_-_Logo_2016.svg.png" group-title="Favoriler",DMAX
 http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
 #EXTINF:-1 tvg-id="SÖZCÜ.TV.tr" tvg-name="Sözcü TV" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Favoriler",Sözcü TV
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
