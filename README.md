@@ -1,72 +1,81 @@
-# 📺 Türkçe Canlı TV, Kick & Twitch Yayıncıları M3U Listesi
+# 📺 Ücretsiz Türkçe Canlı TV, Kick & Twitch Yayıncıları IPTV M3U Listesi (2026 Güncel)
 
-Bu depo, Türkiye'deki ulusal, haber, spor, belgesel, müzik ve çocuk kanallarının yanı sıra **YouTube canlı yayınlarını**, **48 popüler Kick yayıncısını** ve **40 popüler Twitch yayıncısını** tek bir çatı altında toplayan tam otomatik **M3U & Çift EPG** sistemini barındırır.
+Bu açık kaynaklı depo; **Türkiye ulusal TV kanalları, haber, spor, sinema, belgesel, müzik ve çocuk kanallarının** yanı sıra **YouTube canlı yayınlarını**, **48 popüler Türk Kick yayıncısını** ve **40 popüler Türk Twitch yayıncısını** tek bir oynatma listesinde birleştiren, **10 dakikada bir otomatik güncellenen ücretsiz IPTV M3U ve EPG** sistemidir.
 
-> 🤖 **Tam Otonom Sistem (15 Dakikada Bir Güncel):** GitHub Actions altyapısı sayesinde YouTube, Kick ve Twitch yayın akışları **her 15 dakikada bir** otomatik olarak taranır. O an canlı yayında olan yayıncılar **`🟢` ikonuyla kategorinin en üstüne** sıralanırken, çevrimdışı olanlar **`🔴` ikonuyla** alta alınır ve özel **Stream Offline** yayını devreye girer.
+> 🤖 **Tam Otonom & Kesintisiz Sistem (Her 10 Dakikada Bir Güncel):** GitHub Actions ve otomatik zamanlayıcı altyapısı sayesinde YouTube, Kick ve Twitch yayın akışları **her 10 dakikada bir** taranır. O an canlı yayında olan yayıncılar **`🟢` ikonuyla kategorinin en üstüne** sıralanırken, çevrimdışı olanlar **`🔴` ikonuyla** alta alınır ve siyah ekran yerine özel **Stream Offline** yayını devreye girer.
 
 ---
 
-## 📸 TV Ekranından Görüntüler
+## 📸 Android TV & Google TV Ekran Görüntüleri
 
-Listedeki kanalların ve EPG rehberinin **OwnTV** üzerindeki canlı görünümü:
+Listedeki canlı TV kanallarının, Kick/Twitch yayıncı avatarlarının ve çift EPG yayın rehberinin **OwnTV** üzerindeki canlı görünümü:
 
 | Kanal & Arayüz Görünümü 1 | Kanal & Arayüz Görünümü 2 |
 | :---: | :---: |
-| ![TV Ekran Görüntüsü 1](screenshots/tv-check-20261204-175905.png) | ![TV Ekran Görüntüsü 2](screenshots/tv-check-20261204-175755.png) |
+| ![Türkçe IPTV M3U OwnTV Görünümü 1](screenshots/tv-check-20261204-175905.png) | ![Türkçe IPTV M3U OwnTV Görünümü 2](screenshots/tv-check-20261204-175755.png) |
 
 ---
 
-## 🚀 Nasıl Kullanılır?
+## 🚀 Nasıl Kullanılır? (Ücretsiz IPTV M3U & EPG Kurulumu)
 
-### 1. Tek Link ile Tam Kurulum (M3U + Otomatik Çift EPG)
-Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL)** bölümüne aşağıdaki bağlantıyı yapıştırmanız yeterlidir. **Tasarruflu TV EPG rehberi ve Kick/Twitch canlı oyun rehberi M3U dosyasının içine gömülü olduğu için ayrıca EPG linki girmenize gerek yoktur:**
+### 1. Tek Link ile Otomatik Kurulum (M3U + Çift EPG Gömülü)
+Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL / Uzaktan Liste)** bölümüne aşağıdaki bağlantıyı yapıştırmanız yeterlidir. **Türkiye TV yayın akışı (XMLTV) ve Kick/Twitch canlı oyun rehberi M3U dosyasının içine gömülü olduğu için ayrıca EPG adresi girmenize gerek yoktur:**
 
     https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u
 
 *(İsteğe Bağlı: Sadece Kick yayıncılarını ayrı bir liste olarak eklemek isterseniz `kick.m3u` dosyasını da kullanabilirsiniz.)*
 
-### 2. Manuel EPG Kaynakları (Otomatik Çekmeyen Oynatıcılar İçin)
-Kullandığınız oynatıcı M3U içindeki gömülü EPG adreslerini otomatik tanımazsa, **EPG Kaynağı (XMLTV)** bölümüne aşağıdaki iki adresi manuel olarak ekleyebilirsiniz:
+### 2. Manuel XMLTV EPG Kaynakları (Otomatik Tanımayan Oynatıcılar İçin)
+Kullandığınız uygulama M3U içindeki gömülü EPG etiketini (`x-tvg-url`) otomatik okumazsa, **EPG Kaynağı (XMLTV URL)** bölümüne aşağıdaki iki bağlantıyı manuel olarak ekleyebilirsiniz:
 
-**Tasarruflu Türkiye TV Yayın Akışı (Sıkıştırılmış):**
-    https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tv-epg.xml.gz
-
-**Kick & Twitch Canlı Oyun & Yayın Başlığı Rehberi:**
-    https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml
+* **Tasarruflu Türkiye TV Yayın Akışı Rehberi (Gzip Sıkıştırmalı XMLTV):**
+  ```text
+  https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tv-epg.xml.gz
+  ```
+* **Kick & Twitch Canlı Oyun Kategorisi ve Yayın Başlığı EPG Rehberi:**
+  ```text
+  https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml
+  ```
 
 ---
 
-## 📱 Önerilen Oynatıcı: OwnTV (Android TV / Google TV)
+## 📱 Önerilen Reklamsız IPTV Oynatıcı: OwnTV (Android TV / Google TV / Fire TV)
 
-Bu listeyi en verimli ve reklamsız şekilde deneyimlemek için açık kaynaklı **[OwnTV](https://github.com/ahXN00/OwnTV)** uygulamasını tercih edebilirsiniz. Çift oynatıcı motoru (ExoPlayer + libmpv), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG ekleme özelliğiyle tam uyumludur.
+Bu ücretsiz M3U listesini en akıcı, reklamsız ve tam uyumlu şekilde izlemek için açık kaynaklı **[OwnTV](https://github.com/ahXN00/OwnTV)** uygulamasını öneririz. Çift oynatıcı motoru (**ExoPlayer + libmpv**), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG yükleme özellikleriyle sorunsuz çalışır.
 
 * **Doğrudan Son Sürüm APK İndirme:** [OwnTV GitHub Releases](https://github.com/ahXN00/OwnTV/releases)
-* **Downloader Uygulaması Kodu (Android TV / Fire TV):** `4308278`
+* **Downloader Uygulaması Kodu (Android TV / Google TV):** `4308278`
+* **Önerilen Oynatıcı Ayarları:** Uygulama ayarlarından *"Uygulama başlangıcında yayın listesini güncelle"* seçeneğini aktif etmeniz ve EPG yenileme süresini **1 saat** yapmanız önerilir. Canlı yayınlarda anlık sıralama değişimlerini görmek için menüden **"Yayın Listesini Yenile"** butonunu kullanabilirsiniz.
 
 ---
 
-## 📋 Kanal ve Yayıncı Listesi
+## 📋 Güncel Kanal ve Canlı Yayıncı Listesi
 
-| Kategori | İçerik |
+| Kategori | Kanallar & Yayıncılar |
 | :--- | :--- |
-| ⭐ **Favoriler & Ulusal** | TRT 1, ATV, Kanal D, Show TV, Star TV, NOW TV, TV8, TV8.5, Beyaz TV, Teve2, 360 TV, TLC, DMAX, CNBC-e, Tabii TV, FX, Film Screen, Sinema 1, Cine 1 TV, Life TV, WPT Prime, Poker Night |
-| 🟢 **Kick (48 Yayıncı)** | Jahrein, RRaenee, Eray, wtcN, Hype, Ebonivon, Rammus53, PurpleBixi, Elwind, Kendine Müzisyen, Mithrain, Zeon, Chips, Nemesis, Cordiseps, Tolunay Ören, OMEREDIC, Limon, Pqueen, Anna Deniz, Miafitz, Miraç, Ata Doğan, Kemal Can Parlak, Grimnax, Togi, Holmes, Kafalar, Orkun Işıtmak, PintiPanda, EasterGamers, Teneke Kafalar, Levo, Naruto, HolyPhoenix, Closer, Armut, Thaldrin, Nyx, Berk Rip Tepe, Unlost, Enes Batur, Reynmen, Testo Taylan, Tuna Tavus, Barış G, Mezarcı, Cansu Padre |
-| 🟣 **Twitch (40 Yayıncı)** | Elraenn, Toqtir, Videoyun, Zade, Swaggybark, Güven, Panky, Fedupsamania, Alper Biçen, BBT, Bilal Hancı, Atakan Özyurt, Fatih Yasin, Turgut Uç, NoobStar, Kabus, YahelJr, DomenicoWaccoo, Poinemaia, Pwnage, Serboz, Se7en, Zeitzquin, Wootvl, NoBK, Canko, Saniye, Hugola, Porçay, Kaansflix, Oğuz Sasi, Burak Oyunda, Tamer Yeşildağ, AgunZagun, Lehamam, CarryPotter, Roket Adam, CSNaber, Tunca Arslan, Dost Kayaoğlu |
-| ▶️ **YouTube Canlı** | Koza TV |
-| 📰 **Haber** | NTV, CNN Türk, Habertürk TV, A Haber, TRT Haber, Sözcü TV, Halk TV, TGRT Haber, Ülke TV, 24 TV, Ekotürk, DHA, İlke TV, Kanal 3, TİVİ6 |
-| ⚽ **Spor** | TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, Eurosport 1 Türkiye, FB TV, TJK TV, Briç ve Satranç TV |
+| ⭐ **Favoriler & Ulusal TV** | TRT 1, ATV, Kanal D, Show TV, Star TV, NOW TV, TV8, TV8.5, Beyaz TV, Teve2, 360 TV, TLC, DMAX, CNBC-e, Tabii TV, FX, Film Screen, Sinema 1, Cine 1 TV, Life TV, WPT Prime, Poker Night |
+| 🟢 **Kick Türkiye (48 Yayıncı)** | RRaenee, Eray, wtcN, Ebonivon, Rammus53, Mithrain, Zeon, Tolunay Ören, Miafitz, Levo, Closer, Cansu Padre, Jahrein, Hype, PurpleBixi, Elwind, Kendine Müzisyen, Chips, Nemesis, Cordiseps, OMEREDIC, Limon, Pqueen, Anna Deniz, Miraç, Ata Doğan, Kemal Can Parlak, Grimnax, Togi, Holmes, Kafalar, Orkun Işıtmak, PintiPanda, EasterGamers, Teneke Kafalar, Naruto, HolyPhoenix, Armut, Thaldrin, Nyx, Berk Rip Tepe, Unlost, Enes Batur, Reynmen, Testo Taylan, Tuna Tavus, Barış G, Mezarcı |
+| 🟣 **Twitch Türkiye (40 Yayıncı)** | Elraenn, Toqtir, Videoyun, Zade, Swaggybark, Güven, Panky, Fedupsamania, Alper Biçen, BBT, Bilal Hancı, Atakan Özyurt, Fatih Yasin, Turgut Uç, NoobStar, Kabus, YahelJr, DomenicoWaccoo, Poinemaia, Pwnage, Serboz, Se7en, Zeitzquin, Wootvl, NoBK, Canko, Saniye, Hugola, Porçay, Kaansflix, Oğuz Sasi, Burak Oyunda, Tamer Yeşildağ, AgunZagun, Lehamam, CarryPotter, Roket Adam, CSNaber, Tunca Arslan, Dost Kayaoğlu |
+| ▶️ **YouTube Canlı Yayınlar** | Koza TV |
+| 📰 **Haber Kanalları** | NTV, CNN Türk, Habertürk TV, A Haber, TRT Haber, Sözcü TV, Halk TV, TGRT Haber, Ülke TV, 24 TV, Ekotürk, DHA, İlke TV, Kanal 3, TİVİ6 |
+| ⚽ **Spor Kanalları** | TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, Eurosport 1 Türkiye, FB TV, TJK TV, Briç ve Satranç TV |
 | 🌍 **Belgesel & Yaşam** | TRT Belgesel, Çiftçi TV, Edessa TV, Kanal 15, Kay TV, Mercan TV, Tempo TV, Vuslat TV, Sat 7 Türk |
-| 🎵 **Müzik** | TRT Müzik, Power TV, PowerTürk TV, PowerTürk Akustik, PowerTürk Slow, PowerTürk Taptaze, Power Dance, Power Love, Dream Türk, Kral Pop, NR1, NR1 Aşk, NR1 Damar, NR1 Dance, NR1 Fashion One, KN Music TV |
-| 🧸 **Çocuk** | TRT Çocuk, Cartoon Network, Minika Çocuk, Minika Go, Spacetoon Türkiye, Disney Jr, BabyTV Türkiye |
+| 🎵 **Müzik Kanalları** | TRT Müzik, Power TV, PowerTürk TV, PowerTürk Akustik, PowerTürk Slow, PowerTürk Taptaze, Power Dance, Power Love, Dream Türk, Kral Pop, NR1, NR1 Aşk, NR1 Damar, NR1 Dance, NR1 Fashion One, KN Music TV |
+| 🧸 **Çocuk Kanalları** | TRT Çocuk, Cartoon Network, Minika Çocuk, Minika Go, Spacetoon Türkiye, Disney Jr, BabyTV Türkiye |
 
 ---
 
 ## ✨ Öne Çıkan Teknik Özellikler
-- **Akıllı Canlı Sıralama (`🟢` / `🔴`):** O an yayında olan Kick ve Twitch yayıncıları otomatik olarak kategorilerinin en üst sırasına taşınır; çevrimdışı kanallar alta dizilir.
-- **Canlı Oyun EPG Rehberi (`kick-epg.xml`):** Hem Kick hem Twitch yayıncılarının o an hangi oyunu oynadığını (örn. *Grand Theft Auto VI*, *Knight Online*, *Just Chatting*) ve yayın başlığını tıpkı TV programı gibi ekranda gösterir.
-- **Tasarruflu TV EPG (`tv-epg.xml.gz`):** Birden fazla EPG kaynağından yalnızca listedeki TV kanallarına ait program verilerini süzerek sıkıştırır; yüksek hızda yüklenir ve M3U içindeki özel kanal logolarını ezmez.
-- **Otomatik Profil Avatarları:** Tüm Kick ve Twitch yayıncılarının güncel profil fotoğrafları otomatik olarak çekilir ve önbelleğe (`avatars.json`) kaydedilir.
-- **Akıllı Offline Ekranı:** Yayında olmayan yayıncılar için siyah ekran veya hata mesajı yerine ExoPlayer uyumlu özel **Stream Offline** (`offline.m3u8`) yayını devreye girer.
-- **Geniş Uyumluluk:** OwnTV başta olmak üzere VLC, TiviMate, IPTV Smarters, Televizo ve Kodi gibi tüm M3U destekli oynatıcılarla çalışır.
+- **Canlı Yayın Öncelikli Sıralama (`🟢` / `🔴`):** Her 10 dakikada bir yapılan otomatik kontrollerde yayını açık olan Kick ve Twitch yayıncıları **`🟢`** işaretiyle kategorilerinin en üstüne taşınır; çevrimdışı kanallar **`🔴`** işaretiyle alta sıralanır.
+- **Gerçek Zamanlı Oyun & Yayın Başlığı EPG (`kick-epg.xml`):** Kick ve Twitch yayıncılarının o an oynadıkları oyunu (örn. *Grand Theft Auto VI*, *Fortnite*, *Knight Online*, *VALORANT*, *Just Chatting*) ve yayın başlığını saat başı yuvarlanmış TV rehberi formatında gösterir.
+- **Hızlı & Tasarruflu TV EPG (`tv-epg.xml.gz`):** Çoklu XMLTV kaynaklarından yalnızca listedeki kanallara ait program akışını süzüp Gzip ile sıkıştırır; düşük bellekli Android TV cihazlarda bile saniyeler içinde yüklenir ve özel M3U kanal logolarını ezmez.
+- **Otomatik Profil Avatarları (`avatars.json`):** Tüm Kick ve Twitch yayıncılarının güncel profil resimleri otomatik olarak çekilir ve önbelleğe alınır.
+- **ExoPlayer Uyumlu Offline Yayını (`offline.m3u8`):** Yayını kapalı olan yayıncılara tıklandığında hata vermek yerine özel **Stream Offline** HLS yayını oynatılır.
+- **Geniş Cihaz & Uygulama Desteği:** OwnTV, TiviMate, IPTV Smarters Pro, Televizo, OTT Navigator, VLC Media Player ve Kodi ile %100 uyumludur.
 
-> **Not:** Bu listedeki yayın akışları yalnızca internet üzerinden halka açık olarak sunulan ücretsiz kaynaklardan derlenmiştir.
+---
+
+### 🔍 Etiketler / Anahtar Kelimeler
+`türkçe iptv m3u` · `ücretsiz iptv listesi 2026` · `türk tv kanalları m3u` · `kick canlı yayın m3u` · `twitch türk yayıncılar m3u` · `türkiye epg xmltv` · `owntv m3u listesi` · `android tv ücretsiz canlı tv` · `ulusal kanallar m3u8` · `canlı yayın m3u playlist`
+
+> **Yasal Uyarı / Not:** Bu depodaki oynatma listeleri yalnızca internet üzerinde herkesin erişimine açık olarak sunulan ücretsiz ve yasal yayın akışlarını indekslemektedir; sunucularımızda herhangi bir video içeriği barındırılmamaktadır.
