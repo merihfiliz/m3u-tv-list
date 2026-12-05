@@ -21,9 +21,7 @@ Listedeki kanalların ve EPG rehberinin **OwnTV** üzerindeki canlı görünüm�
 ### 1. Tek Link ile Tam Kurulum (M3U + Otomatik Çift EPG)
 Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL)** bölümüne aşağıdaki bağlantıyı yapıştırmanız yeterlidir. **Tasarruflu TV EPG rehberi ve Kick/Twitch canlı oyun rehberi M3U dosyasının içine gömülü olduğu için ayrıca EPG linki girmenize gerek yoktur:**
 
-```text
-https://githubusercontent.com
-```
+    https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u
 
 *(İsteğe Bağlı: Sadece Kick yayıncılarını ayrı bir liste olarak eklemek isterseniz `kick.m3u` dosyasını da kullanabilirsiniz.)*
 
@@ -31,21 +29,18 @@ https://githubusercontent.com
 Kullandığınız oynatıcı M3U içindeki gömülü EPG adreslerini otomatik tanımazsa, **EPG Kaynağı (XMLTV)** bölümüne aşağıdaki iki adresi manuel olarak ekleyebilirsiniz:
 
 **Tasarruflu Türkiye TV Yayın Akışı (Sıkıştırılmış):**
-```text
-https://githubusercontent.com
-```
+    https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tv-epg.xml.gz
+
 **Kick & Twitch Canlı Oyun & Yayın Başlığı Rehberi:**
-```text
-https://githubusercontent.com
-```
+    https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml
 
 ---
 
 ## 📱 Önerilen Oynatıcı: OwnTV (Android TV / Google TV)
 
-Bu listeyi en verimli ve reklamsız şekilde deneyimlemek için açık kaynaklı **[OwnTV](https://github.com)** uygulamasını tercih edebilirsiniz. Çift oynatıcı motoru (ExoPlayer + libmpv), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG ekleme özelliğiyle tam uyumludur.
+Bu listeyi en verimli ve reklamsız şekilde deneyimlemek için açık kaynaklı **[OwnTV](https://github.com/ahXN00/OwnTV)** uygulamasını tercih edebilirsiniz. Çift oynatıcı motoru (ExoPlayer + libmpv), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG ekleme özelliğiyle tam uyumludur.
 
-* **Doğrudan Son Sürüm APK İndirme:** [OwnTV GitHub Releases](https://github.com)
+* **Doğrudan Son Sürüm APK İndirme:** [OwnTV GitHub Releases](https://github.com/ahXN00/OwnTV/releases)
 * **Downloader Uygulaması Kodu (Android TV / Fire TV):** `4308278`
 
 ---
