@@ -12,9 +12,6 @@
   <channel id="kick.hype">
     <display-name>Hype</display-name>
   </channel>
-  <channel id="kick.ebonivon">
-    <display-name>Ebonivon</display-name>
-  </channel>
   <channel id="kick.rammus53">
     <display-name>Rammus53</display-name>
   </channel>
@@ -41,6 +38,9 @@
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
+  </channel>
+  <channel id="kick.ebonivon">
+    <display-name>Ebonivon</display-name>
   </channel>
   <channel id="kick.purplebixi">
     <display-name>Purplebixi</display-name>
@@ -280,10 +280,6 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Cumartesi neşesi pozitivite</desc>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.ebonivon">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">İstediği saate start veren adam</desc>
-  </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.rammus53">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">FOLLOW ME DRAKE
@@ -302,7 +298,7 @@
     <desc lang="tr">SON 2 GTA 6 YAYINI BEYLER OYUN BİTMEK ÜZERE !blerp !kazan</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.miafitz">
-    <title lang="tr">IRL</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.levo">
@@ -319,6 +315,10 @@
 | 🧁 !dc !insta !mobil</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.jahrein">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="kick.ebonivon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
