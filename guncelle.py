@@ -18,7 +18,6 @@ os.makedirs("streams", exist_ok=True)
 REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
 DEFAULT_LOGO = "https://kick.com"
-TWITCH_LOGO = "https://twitchcdn.net"
 
 EPG_KAYNAKLAR = [
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
@@ -42,7 +41,7 @@ yt_m3u_satirlar = []
 
 now = datetime.now(timezone.utc)
 start_str = (now - timedelta(hours=1)).strftime("%Y%m%d%H%M%S +0000")
-stop_str = (now + timedelta(hours=6)).strftime("%Y%m%d%H%M%S +0000")
+stop_str = (now + timedelta(minutes=35)).strftime("%Y%m%d%H%M%S +0000")
 
 def yazdir(name, stream_url):
     with open(f"streams/{name}.m3u8", "w", encoding="utf-8") as out:
@@ -50,18 +49,38 @@ def yazdir(name, stream_url):
         out.write("#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720\n")
         out.write(stream_url + "\n")
 
-def avatar_bul(slug):
-    if slug in avatars and avatars[slug].startswith("http"):
+def avatar_bul(slug, platform="kick"):
+    cache_key = f"{platform}_{slug}"
+    if cache_key in avatars and avatars[cache_key].startswith("http"):
+        return avatars[cache_key]
+    if slug in avatars and avatars[slug].startswith("http") and platform == "kick":
         return avatars[slug]
-    if kick_api:
+
+    if platform == "kick" and kick_api:
         try:
             ch = kick_api.channel(slug)
             if ch and getattr(ch, "avatar", None) and str(ch.avatar).startswith("http"):
-                avatars[slug] = str(ch.avatar)
-                return avatars[slug]
+                avatars[cache_key] = str(ch.avatar)
+                return avatars[cache_key]
         except Exception:
             pass
-    return DEFAULT_LOGO
+    elif platform == "twitch":
+        try:
+            req = urllib.request.Request(
+                f"https://decapi.me/twitch/avatar/{slug}",
+                headers={"User-Agent": "Mozilla/5.0"}
+            )
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                img_url = resp.read().decode("utf-8").strip()
+                if img_url.startswith("http"):
+                    avatars[cache_key] = img_url
+                    return img_url
+        except Exception:
+            pass
+
+    if platform == "kick":
+        return DEFAULT_LOGO
+    return "https://static-cdn.jtvnw.net/jtv_user_pictures/twitch-profile_image-8a8c5be2e3b64a9a-300x300.png"
 
 def streamlink_yayin_ve_epg_cek(url):
     try:
@@ -169,7 +188,7 @@ if os.path.exists("kick_kanallar.txt"):
             tvg_id = f"kick.{slug}"
             temel_ad = slug.capitalize()
             
-            logo_url = avatar_bul(slug)
+            logo_url = avatar_bul(slug, "kick")
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
             canli_mi = bool(stream_url)
             aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
@@ -213,6 +232,7 @@ if os.path.exists("twitch_kanallar.txt"):
             tvg_id = f"twitch.{slug}"
             temel_ad = slug.capitalize()
             
+            logo_url = avatar_bul(slug, "twitch")
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
             canli_mi = bool(stream_url)
             aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
@@ -223,6 +243,7 @@ if os.path.exists("twitch_kanallar.txt"):
                 "tvg_id": tvg_id,
                 "temel_ad": temel_ad,
                 "gorunen_ad": gorunen_ad,
+                "logo_url": logo_url,
                 "aktif_link": aktif_link,
                 "oyun": oyun,
                 "baslik": baslik
@@ -232,7 +253,7 @@ twitch_veriler.sort(key=lambda x: x["canli"], reverse=True)
 
 for t in twitch_veriler:
     twitch_m3u_satirlar.append(
-        f'#EXTINF:-1 tvg-id="{t["tvg_id"]}" tvg-name="{t["gorunen_ad"]}" tvg-logo="{TWITCH_LOGO}" group-title="Twitch",{t["gorunen_ad"]}\n'
+        f'#EXTINF:-1 tvg-id="{t["tvg_id"]}" tvg-name="{t["gorunen_ad"]}" tvg-logo="{t["logo_url"]}" group-title="Twitch",{t["gorunen_ad"]}\n'
         f'{t["aktif_link"]}'
     )
     epg_kanallar.append(f'  <channel id="{t["tvg_id"]}">\n    <display-name>{html.escape(t["temel_ad"])}</display-name>\n  </channel>')
@@ -284,4 +305,3 @@ tum_liste.extend(twitch_m3u_satirlar)
 
 with open("tr-tv.m3u", "w", encoding="utf-8") as full_m3u:
     full_m3u.write("\n".join(tum_liste) + "\n")
-
