@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC" tvg-logo="http://assets.tvcdn.net/9871d781-b961-45cc-a287-c304f02bef1d.png" group-title="Favoriler",TLC
+#EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Logo_of_the_TCL_Corporation.svg/1920px-Logo_of_the_TCL_Corporation.svg.png" group-title="Favoriler",TLC
 http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
 #EXTINF:-1 tvg-id="DMAX.HD.tr" tvg-name="DMAX" tvg-logo="http://assets.tvcdn.net/32da9e04-0514-4e3c-b8e1-854f1fc175ed.png" group-title="Favoriler",DMAX
 http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
@@ -31,8 +31,6 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-id="EUROSPORT.1.HD.tr" tvg-name="Eurosport 1 Türkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Favoriler",Eurosport 1 Türkiye
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-#EXTINF:-1 tvg-id="TRT1.HD.tr" tvg-name="TRT1" group-title="Favoriler",TRT1
-http://176.65.146.171:9981/stream/channelid/838617424?profile=htsp
 #EXTINF:-1 tvg-id="TRT1.HD.tr" tvg-name="TRT 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png" group-title="Favoriler",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV.HD.tr" tvg-logo="https://i.ibb.co/DwFJ0vn/atv.png" group-title="Favoriler",ATV
