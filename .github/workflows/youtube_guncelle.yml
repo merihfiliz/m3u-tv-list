@@ -9,10 +9,15 @@ on:
       - 'twitch_kanallar.txt'
       - 'youtube_kanallar.txt'
       - 'tv-kanallar.m3u'
+      - 'guncelle.py'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: iptv-update
+  cancel-in-progress: true
 
 jobs:
   update:
