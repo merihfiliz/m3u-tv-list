@@ -145,7 +145,7 @@ with open("kick-epg.xml", "w", encoding="utf-8") as xml_out:
     xml_out.write("\n".join(epg_programlar) + "\n</tv>\n")
 
 # TV + YouTube + Kick hepsini tek bir tr-tv.m3u dosyasinda birlestir
-tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://epgshare01[NOKTA]online/epgshare01/epg_ripper_TR1.xml.gz"']
+tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz"']
 if os.path.exists("tv-kanallar.m3u"):
     with open("tv-kanallar.m3u", "r", encoding="utf-8") as tvf:
         for line in tvf:
