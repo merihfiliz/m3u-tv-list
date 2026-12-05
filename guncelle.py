@@ -173,7 +173,7 @@ if os.path.exists("kick_kanallar.txt"):
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
             canli_mi = bool(stream_url)
             aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
-            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else temel_ad
+            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else f"🔴 {temel_ad}"
             
             kick_veriler.append({
                 "canli": canli_mi,
@@ -216,7 +216,7 @@ if os.path.exists("twitch_kanallar.txt"):
             stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
             canli_mi = bool(stream_url)
             aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
-            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else temel_ad
+            gorunen_ad = f"🟢 {temel_ad}" if canli_mi else f"🔴 {temel_ad}"
             
             twitch_veriler.append({
                 "canli": canli_mi,
