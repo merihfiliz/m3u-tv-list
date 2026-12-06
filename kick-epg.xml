@@ -108,9 +108,6 @@
   <channel id="kick.tedy">
     <display-name>Tedy</display-name>
   </channel>
-  <channel id="kick.atakanbaha">
-    <display-name>Atakanbaha</display-name>
-  </channel>
   <channel id="kick.berkcanoguslu">
     <display-name>Berkcanoguslu</display-name>
   </channel>
@@ -122,9 +119,6 @@
   </channel>
   <channel id="kick.blush">
     <display-name>Blush</display-name>
-  </channel>
-  <channel id="kick.fuataslanv6">
-    <display-name>Fuataslanv6</display-name>
   </channel>
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
@@ -158,9 +152,6 @@
   </channel>
   <channel id="kick.iamlegendko">
     <display-name>Iamlegendko</display-name>
-  </channel>
-  <channel id="kick.lordtoro">
-    <display-name>Lordtoro</display-name>
   </channel>
   <channel id="kick.edaizm">
     <display-name>Edaizm</display-name>
@@ -276,8 +267,14 @@
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
+  <channel id="kick.atakanbaha">
+    <display-name>Atakanbaha</display-name>
+  </channel>
   <channel id="kick.konsoloyun">
     <display-name>Konsoloyun</display-name>
+  </channel>
+  <channel id="kick.fuataslanv6">
+    <display-name>Fuataslanv6</display-name>
   </channel>
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
@@ -285,14 +282,14 @@
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
   </channel>
+  <channel id="kick.lordtoro">
+    <display-name>Lordtoro</display-name>
+  </channel>
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
   </channel>
   <channel id="kick.rooki3tv">
     <display-name>Rooki3tv</display-name>
-  </channel>
-  <channel id="twitch.aogofficial">
-    <display-name>Aogofficial</display-name>
   </channel>
   <channel id="twitch.xjogu">
     <display-name>Xjogu</display-name>
@@ -305,6 +302,9 @@
   </channel>
   <channel id="twitch.benmelodi">
     <display-name>Benmelodi</display-name>
+  </channel>
+  <channel id="twitch.aogofficial">
+    <display-name>Aogofficial</display-name>
   </channel>
   <channel id="twitch.mukmir">
     <display-name>Mukmir</display-name>
@@ -416,7 +416,7 @@
     <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.zald">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Games + Demos</title>
     <desc lang="tr">saaa  !insta !pinpirik</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.exee">
@@ -459,16 +459,12 @@
     <title lang="tr">Euro Truck Simulator 2</title>
     <desc lang="tr">YAKŞAMLAR - ETS EFKAR GECEYE DOĞRU !insta</desc>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.atakanbaha">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">Kısa dünya Warden 1.si olma yayını-İzleyerek ve öngörerek vp kazan-!vp !wraith !insta</desc>
-  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.berkcanoguslu">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">BEŞİKTAŞ 6-2 SAMSUNSPOR MAÇ SONU SOHBET, BELKİ GTA DEVAMM</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.zedxsmurf">
-    <title lang="tr">League of Legends</title>
+    <title lang="tr">Far Cry 4</title>
     <desc lang="tr">BUGÜN BENİM DOĞUM GÜNÜM! SUBATHON 14. GÜN 338. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.galacimbom">
@@ -478,10 +474,6 @@
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.blush">
     <title lang="tr">VALORANT</title>
     <desc lang="tr">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ Haftasonu Blushı geldii⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.- | !wraith</desc>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.fuataslanv6">
-    <title lang="tr">Games + Demos</title>
-    <desc lang="tr">⚔️ 16 YILLIK KNIGHT ONLINE EFSANESİ! | 📱 PC &amp; MOBİL | 🎁 YAYINLARI İZLE, BİNLERCE TL KAZAN! | !ödüller</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.berkanlol">
     <title lang="tr">League of Legends</title>
@@ -526,10 +518,6 @@
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.iamlegendko">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">ŞANLI ORACLE   !item !insta !meslek !np</desc>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.lordtoro">
-    <title lang="tr">Fortnite</title>
-    <desc lang="tr">böhöyt | 3 ÖLÜM = 1 SUB GIFT | !düello !günlük !mağaza</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.edaizm">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
@@ -683,7 +671,15 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.atakanbaha">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.konsoloyun">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.fuataslanv6">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
@@ -695,6 +691,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.lordtoro">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.zheeckk">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -702,10 +702,6 @@
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.rooki3tv">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.aogofficial">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">ZER0 JR PERF0R !çekiliş !yt !kabasakal !alpy !bağış !gbsat</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.xjogu">
     <title lang="tr">Metin2</title>
@@ -722,6 +718,10 @@
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.benmelodi">
     <title lang="tr">World of Warcraft</title>
     <desc lang="tr">pazarpazarpazarpazarpazarpazarpazarpazarpazar</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.aogofficial">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.mukmir">
     <title lang="tr">Çevrimdışı</title>
