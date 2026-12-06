@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.nemesis">
-    <display-name>Nemesis</display-name>
-  </channel>
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
-  </channel>
-  <channel id="kick.togi">
-    <display-name>Togi</display-name>
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
@@ -48,6 +42,9 @@
   <channel id="kick.chips">
     <display-name>Chips</display-name>
   </channel>
+  <channel id="kick.nemesis">
+    <display-name>Nemesis</display-name>
+  </channel>
   <channel id="kick.cordiseps">
     <display-name>Cordiseps</display-name>
   </channel>
@@ -77,6 +74,9 @@
   </channel>
   <channel id="kick.grimnax">
     <display-name>Grimnax</display-name>
+  </channel>
+  <channel id="kick.togi">
+    <display-name>Togi</display-name>
   </channel>
   <channel id="kick.holmes">
     <display-name>Holmes</display-name>
@@ -264,17 +264,9 @@
   <channel id="twitch.dostkayaoglu">
     <display-name>Dostkayaoglu</display-name>
   </channel>
-  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.nemesis">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
-  </programme>
   <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.miafitz">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.togi">
-    <title lang="tr">Slots &amp; Casino</title>
-    <desc lang="tr">$100K BLACKJACK SESH</desc>
   </programme>
   <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -328,6 +320,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.nemesis">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.cordiseps">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -365,6 +361,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.grimnax">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="kick.togi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
