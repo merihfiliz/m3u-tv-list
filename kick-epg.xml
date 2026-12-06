@@ -3,9 +3,6 @@
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
-  <channel id="kick.hype">
-    <display-name>Hype</display-name>
-  </channel>
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
   </channel>
@@ -26,6 +23,9 @@
   </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
+  </channel>
+  <channel id="kick.hype">
+    <display-name>Hype</display-name>
   </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
@@ -265,12 +265,8 @@
     <display-name>Dostkayaoglu</display-name>
   </channel>
   <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.eray">
-    <title lang="tr">Rob Run</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">olay yok !wraith</desc>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.hype">
-    <title lang="tr">Goose Goose Duck</title>
-    <desc lang="tr">Cumartesi guz guzu</desc>
   </programme>
   <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.mithrain">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
@@ -297,6 +293,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.wtcn">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.hype">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
