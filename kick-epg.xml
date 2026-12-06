@@ -72,9 +72,6 @@
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
-  <channel id="kick.efes">
-    <display-name>Efes</display-name>
-  </channel>
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
   </channel>
@@ -276,6 +273,9 @@
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
   </channel>
+  <channel id="kick.efes">
+    <display-name>Efes</display-name>
+  </channel>
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
   </channel>
@@ -332,7 +332,7 @@
     <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">EA Sports FC 27</title>
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.miafitz">
@@ -410,10 +410,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.roostervp">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">jesiyi kurtaramayacağız - Z:RP #27</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.efes">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Naruto RP /  Jounin #2</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Chatting</title>
@@ -680,6 +676,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.imortaluz">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.efes">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
