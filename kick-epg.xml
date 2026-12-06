@@ -30,9 +30,6 @@
   <channel id="kick.umurafann">
     <display-name>Umurafann</display-name>
   </channel>
-  <channel id="kick.hazretiyasuo">
-    <display-name>Hazretiyasuo</display-name>
-  </channel>
   <channel id="kick.nuriben">
     <display-name>Nuriben</display-name>
   </channel>
@@ -207,6 +204,9 @@
   <channel id="kick.rogueroleplays2">
     <display-name>Rogueroleplays2</display-name>
   </channel>
+  <channel id="kick.hazretiyasuo">
+    <display-name>Hazretiyasuo</display-name>
+  </channel>
   <channel id="kick.momoreiss">
     <display-name>Momoreiss</display-name>
   </channel>
@@ -355,10 +355,6 @@
     <title lang="tr">Find The Needle</title>
     <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.hazretiyasuo">
-    <title lang="tr">Games + Demos</title>
-    <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR w/ @16arbey | !bağış !cm</desc>
-  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.nuriben">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame</desc>
@@ -444,7 +440,7 @@
     <desc lang="tr">Abi SAMSUNLU Musun? ❗Blerp ❗donate ❗abone</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Games + Demos</title>
     <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.lordtoro">
@@ -588,6 +584,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.rogueroleplays2">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.hazretiyasuo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
