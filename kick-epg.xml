@@ -3,8 +3,8 @@
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
-  <channel id="kick.ebonivon">
-    <display-name>Ebonivon</display-name>
+  <channel id="kick.eray">
+    <display-name>Eray</display-name>
   </channel>
   <channel id="kick.zeon">
     <display-name>Zeon</display-name>
@@ -30,14 +30,14 @@
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
   </channel>
-  <channel id="kick.eray">
-    <display-name>Eray</display-name>
-  </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
+  </channel>
+  <channel id="kick.ebonivon">
+    <display-name>Ebonivon</display-name>
   </channel>
   <channel id="kick.rammus53">
     <display-name>Rammus53</display-name>
@@ -268,12 +268,12 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">kaka pupusu | !5000 !bushido !pindirim</desc>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.ebonivon">
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.eray">
     <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Yayın açıp kapatan adam</desc>
+    <desc lang="tr">GENÇLERİM !wraith</desc>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.zeon">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">ÖNCE GTA 6 SONRA ROBRUN PREMIUM KLAN WIPE BAŞLANGIÇ</desc>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.chips">
@@ -305,15 +305,15 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.eray">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.wtcn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.hype">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.ebonivon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
