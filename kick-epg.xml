@@ -15,6 +15,9 @@
   <channel id="kick.grimnax">
     <display-name>Grimnax</display-name>
   </channel>
+  <channel id="kick.levo">
+    <display-name>Levo</display-name>
+  </channel>
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
@@ -99,9 +102,6 @@
   <channel id="kick.tenekekafalar">
     <display-name>Tenekekafalar</display-name>
   </channel>
-  <channel id="kick.levo">
-    <display-name>Levo</display-name>
-  </channel>
   <channel id="kick.naruto">
     <display-name>Naruto</display-name>
   </channel>
@@ -144,11 +144,11 @@
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
   </channel>
+  <channel id="twitch.yaheljr">
+    <display-name>Yaheljr</display-name>
+  </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
-  </channel>
-  <channel id="twitch.zeitzquin">
-    <display-name>Zeitzquin</display-name>
   </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
@@ -198,9 +198,6 @@
   <channel id="twitch.kabus">
     <display-name>Kabus</display-name>
   </channel>
-  <channel id="twitch.yaheljr">
-    <display-name>Yaheljr</display-name>
-  </channel>
   <channel id="twitch.domenicowaccoo">
     <display-name>Domenicowaccoo</display-name>
   </channel>
@@ -212,6 +209,9 @@
   </channel>
   <channel id="twitch.se7en">
     <display-name>Se7en</display-name>
+  </channel>
+  <channel id="twitch.zeitzquin">
+    <display-name>Zeitzquin</display-name>
   </channel>
   <channel id="twitch.wootvl">
     <display-name>Wootvl</display-name>
@@ -283,6 +283,10 @@
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.grimnax">
     <title lang="tr">Minecraft</title>
     <desc lang="tr">ATM9 Expert</desc>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.levo">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">O ANVİL BURAYA GELECEK ! PELERİN UZATTIK LEVO ASAS LUNA !Klasgame</desc>
   </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.cansupadre">
     <title lang="tr">Just Chatting</title>
@@ -397,10 +401,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.levo">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.naruto">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -457,13 +457,13 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.yaheljr">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">💎CARNAC TOZ VE BUSS YARDIMLA$MASI💎CITIR UPGRADE- TAKI CEVIRME -BUY W.E0 - HADI ARTIK +9 ACILSIN BABAAAAAAAAAAAAAAAAAA</desc>
+  </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.pwnage">
     <title lang="tr">Rise Online World</title>
     <desc lang="tr">FULL Motive !klasgame !referans !yakamozelit</desc>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.zeitzquin">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">LEVOOOOOOOOO chiLL yayın farm&amp;pk !sonteklif</desc>
   </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
@@ -529,10 +529,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.yaheljr">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.domenicowaccoo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -546,6 +542,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.se7en">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="twitch.zeitzquin">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
