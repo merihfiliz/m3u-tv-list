@@ -147,7 +147,7 @@ def epg_tasarruf_suz(hedef_idler):
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
-            if "|" not in line:
+            if "|" not in line or line.strip().startswith("#"):
                 continue
             parcalar = [x.strip() for x in line.split("|")]
             if len(parcalar) == 4:
@@ -162,23 +162,24 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = [
                 "yt-dlp",
                 "--no-warnings",
-                "--extractor-args", "youtube:player_client=android,web",
+                "--extractor-args", "youtube:player_client=tv_embedded,web",
                 "-f", "best[height<=720][protocol*=m3u8]/best[protocol*=m3u8]/best",
                 "-g"
             ]
-            if os.path.exists("cookies.txt"):
+            if os.path.exists("cookies.txt") and os.path.getsize("cookies.txt") > 10:
                 komut.extend(["--cookies", "cookies.txt"])
             komut.append(url)
             
             try:
-                raw = subprocess.check_output(
-                    komut,
-                    stderr=subprocess.DEVNULL,
-                    text=True
-                ).strip().splitlines()[0]
-                aktif_yt = raw if raw.startswith("http") else OFFLINE_VIDEO
+                res = subprocess.run(komut, capture_output=True, text=True, timeout=30)
+                if res.returncode == 0 and res.stdout.strip().startswith("http"):
+                    aktif_yt = res.stdout.strip().splitlines()[0]
+                    print(f"YouTube Basarili ({gorunen_ad})")
+                else:
+                    print(f"YouTube Hata ({gorunen_ad}): {res.stderr.strip()}")
+                    aktif_yt = OFFLINE_VIDEO
             except Exception as e:
-                print(f"YouTube Hata ({gorunen_ad}): {e}")
+                print(f"YouTube Istisna ({gorunen_ad}): {e}")
                 aktif_yt = OFFLINE_VIDEO
                 
             yazdir(kisa_ad, aktif_yt)
@@ -186,7 +187,6 @@ if os.path.exists("youtube_kanallar.txt"):
                 f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
                 f'{aktif_yt}'
             )
-
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
