@@ -143,7 +143,60 @@ def epg_tasarruf_suz(hedef_idler):
         gz_out.write(xml_bytes)
     print(f"Tasarruflu TV EPG olusturuldu! Eslesen kanal sayisi: {len(bulunan_kanallar)}")
 
-# 1. YOUTUBE KANALLARI
+# 1. YOUTUBE KANALLARI (Dogrudan YouTube iOS API -> HLS M3U8)
+def youtube_hls_cek(yt_url):
+    try:
+        # Kanal sayfasindan canli video ID'sini bul
+        req_page = urllib.request.Request(
+            yt_url,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+        )
+        page_html = urllib.request.urlopen(req_page, timeout=15).read().decode("utf-8", errors="ignore")
+        
+        # Sayfa icinde dogrudan hlsManifestUrl varsa al
+        hls_match = re.search(r'"hlsManifestUrl"\s*:\s*"([^"]+)"', page_html)
+        if hls_match:
+            return hls_match.group(1).replace("\\u0026", "&").replace("\\/", "/")
+
+        # Yoksa videoId bulup iOS Innertube API'ye sor
+        vid_match = re.search(r'"videoId"\s*:\s*"([a-zA-Z0-9_-]{11})"', page_html)
+        if not vid_match:
+            return None
+        video_id = vid_match.group(1)
+
+        api_url = "https://youtube.com"
+        payload = json.dumps({
+            "context": {
+                "client": {
+                    "clientName": "IOS",
+                    "clientVersion": "19.29.1",
+                    "deviceMake": "Apple",
+                    "deviceModel": "iPhone16,2",
+                    "osName": "iPhone",
+                    "osVersion": "17.5.1.21F90",
+                    "hl": "tr",
+                    "gl": "TR"
+                }
+            },
+            "videoId": video_id
+        }).encode("utf-8")
+
+        req_api = urllib.request.Request(
+            api_url,
+            data=payload,
+            headers={
+                "Content-Type": "application/json",
+                "User-Agent": "com.google.ios.youtube/19.29.1 (iPhone16,2; U; CPU iOS 17_5_1 like Mac OS X)"
+            }
+        )
+        api_res = json.loads(urllib.request.urlopen(req_api, timeout=15).read().decode("utf-8"))
+        hls_url = api_res.get("streamingData", {}).get("hlsManifestUrl")
+        if hls_url and hls_url.startswith("http"):
+            return hls_url
+    except Exception as e:
+        print(f"YouTube API Hatasi: {e}")
+    return None
+
 if os.path.exists("youtube_kanallar.txt"):
     with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
         for line in f:
@@ -159,35 +212,14 @@ if os.path.exists("youtube_kanallar.txt"):
                 logo_url = ""
                 epg_id = ""
             
-            komut = [
-                "yt-dlp",
-                "--no-warnings",
-                "--remote-components", "ejs:github",
-                "-f", "b[height<=720]/b/best",
-                "-g"
-            ]
-            
-            if os.path.exists("cookies.txt") and os.path.getsize("cookies.txt") > 10:
-                komut.extend(["--cookies", "cookies.txt"])
-            komut.append(url)
-            
-            try:
-                res = subprocess.run(komut, capture_output=True, text=True, timeout=30)
-                if res.returncode == 0 and res.stdout.strip().startswith("http"):
-                    aktif_yt = res.stdout.strip().splitlines()[0]
-                    print(f"YouTube Basarili ({gorunen_ad})")
-                else:
-                    print(f"YouTube Hata ({gorunen_ad}): {res.stderr.strip()}")
-                    aktif_yt = OFFLINE_VIDEO
-            except Exception as e:
-                print(f"YouTube Istisna ({gorunen_ad}): {e}")
-                aktif_yt = OFFLINE_VIDEO
-                
+            aktif_yt = youtube_hls_cek(url) or OFFLINE_VIDEO
+            print(f"YouTube ({gorunen_ad}): {'BASARILI' if aktif_yt != OFFLINE_VIDEO else 'OFFLINE'}")
             yazdir(kisa_ad, aktif_yt)
             yt_m3u_satirlar.append(
                 f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
                 f'{aktif_yt}'
             )
+
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
