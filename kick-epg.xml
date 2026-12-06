@@ -57,9 +57,6 @@
   <channel id="kick.superior">
     <display-name>Superior</display-name>
   </channel>
-  <channel id="kick.erenaktan">
-    <display-name>Erenaktan</display-name>
-  </channel>
   <channel id="kick.prensesperver">
     <display-name>Prensesperver</display-name>
   </channel>
@@ -86,9 +83,6 @@
   </channel>
   <channel id="kick.egoistpati">
     <display-name>Egoistpati</display-name>
-  </channel>
-  <channel id="kick.burakoyunda">
-    <display-name>Burakoyunda</display-name>
   </channel>
   <channel id="kick.arthasfyre">
     <display-name>Arthasfyre</display-name>
@@ -240,6 +234,9 @@
   <channel id="kick.lynxcerezlo">
     <display-name>Lynxcerezlo</display-name>
   </channel>
+  <channel id="kick.erenaktan">
+    <display-name>Erenaktan</display-name>
+  </channel>
   <channel id="kick.kaanzim">
     <display-name>Kaanzim</display-name>
   </channel>
@@ -254,6 +251,9 @@
   </channel>
   <channel id="kick.wasabi">
     <display-name>Wasabi</display-name>
+  </channel>
+  <channel id="kick.burakoyunda">
+    <display-name>Burakoyunda</display-name>
   </channel>
   <channel id="kick.ariamona">
     <display-name>Ariamona</display-name>
@@ -320,7 +320,7 @@
     <desc lang="tr">GENÇLERİM !wraith</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.wtcn">
-    <title lang="tr">Counter-Strike 2</title>
+    <title lang="tr">Hunger</title>
     <desc lang="tr">Hastasına yayın | !pindirim !okxtr !wraith</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.mithrain">
@@ -391,10 +391,6 @@
     <title lang="tr">Rob Run</title>
     <desc lang="tr">PREMIUMDA HİLELERE TTEN | !oyuncepte</desc>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.erenaktan">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Sh*t-Show💩Tik-Tok Dehlizleri</desc>
-  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.prensesperver">
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">KASIM ABİ ve 4MAMİ ile ÖĞRENİCİ TFT @HolyThoth | !boxboxbootcamp !wraith !bynogame</desc>
@@ -431,10 +427,6 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">;))) - EightbornV - Nick Jefferson  #EightbornV</desc>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.burakoyunda">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">KARLI PAZAR GTA 6 GECESİ</desc>
-  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.arthasfyre">
     <title lang="tr">Garry&#x27;s Mod</title>
     <desc lang="tr">napacagimi bilmiyorum</desc>
@@ -452,7 +444,7 @@
     <desc lang="tr">Galatasaray hedef 27</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.blush">
-    <title lang="tr">VALORANT</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ Haftasonu Blushı geldii⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.- | !wraith</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.berkanlol">
@@ -464,7 +456,7 @@
     <desc lang="tr">EEE GEL ♥  !wraith</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.kairingg">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">League of Legends</title>
     <desc lang="tr">FURKAN&#x27;A EŞ ARIYORUZ #mlue !wraith !xprime !pcific !pindirim</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.funkefal">
@@ -635,6 +627,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.erenaktan">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.kaanzim">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -652,6 +648,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.wasabi">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.burakoyunda">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
