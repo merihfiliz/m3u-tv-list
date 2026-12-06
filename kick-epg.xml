@@ -33,9 +33,6 @@
   <channel id="kick.nuriben">
     <display-name>Nuriben</display-name>
   </channel>
-  <channel id="kick.zehragn">
-    <display-name>Zehragn</display-name>
-  </channel>
   <channel id="kick.armutlol">
     <display-name>Armutlol</display-name>
   </channel>
@@ -195,6 +192,9 @@
   <channel id="kick.momoreiss">
     <display-name>Momoreiss</display-name>
   </channel>
+  <channel id="kick.zehragn">
+    <display-name>Zehragn</display-name>
+  </channel>
   <channel id="kick.shrbrk">
     <display-name>Shrbrk</display-name>
   </channel>
@@ -336,8 +336,8 @@
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.miafitz">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 +53 SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
+    <title lang="tr">Just Sleeping</title>
+    <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 59+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.closer">
     <title lang="tr">League of Legends</title>
@@ -358,10 +358,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.nuriben">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame @Hype @noeldayi @HolyThoth @SiyahTekelPosedi</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.zehragn">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">düzenli yayıncı !social</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.armutlol">
     <title lang="tr">Rob Run</title>
@@ -572,6 +568,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.momoreiss">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.zehragn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
