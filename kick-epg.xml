@@ -87,9 +87,6 @@
   <channel id="kick.xs707">
     <display-name>Xs707</display-name>
   </channel>
-  <channel id="kick.wasabi">
-    <display-name>Wasabi</display-name>
-  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -101,9 +98,6 @@
   </channel>
   <channel id="kick.arthasfyre">
     <display-name>Arthasfyre</display-name>
-  </channel>
-  <channel id="kick.ariamona">
-    <display-name>Ariamona</display-name>
   </channel>
   <channel id="kick.tedy">
     <display-name>Tedy</display-name>
@@ -267,6 +261,12 @@
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
+  <channel id="kick.wasabi">
+    <display-name>Wasabi</display-name>
+  </channel>
+  <channel id="kick.ariamona">
+    <display-name>Ariamona</display-name>
+  </channel>
   <channel id="kick.atakanbaha">
     <display-name>Atakanbaha</display-name>
   </channel>
@@ -294,9 +294,6 @@
   <channel id="twitch.xjogu">
     <display-name>Xjogu</display-name>
   </channel>
-  <channel id="twitch.turkogluu">
-    <display-name>Turkogluu</display-name>
-  </channel>
   <channel id="twitch.benmelodi">
     <display-name>Benmelodi</display-name>
   </channel>
@@ -314,6 +311,9 @@
   </channel>
   <channel id="twitch.celtasmucoria">
     <display-name>Celtasmucoria</display-name>
+  </channel>
+  <channel id="twitch.turkogluu">
+    <display-name>Turkogluu</display-name>
   </channel>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.eray">
     <title lang="tr">Games + Demos</title>
@@ -340,8 +340,8 @@
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 +53 SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.grimnax">
-    <title lang="tr">Games + Demos</title>
-    <desc lang="tr">Oyun: SCRAPSCRAP</desc>
+    <title lang="tr">Minecraft</title>
+    <desc lang="tr">Modpack: ATM9 Expert</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.closer">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
@@ -388,7 +388,7 @@
     <desc lang="tr">SEHBURMAG ► Taşacak Bu Deniz 41.Bölüm ► Vakit Kalırsa Mügenna (Dişçi D.) | !bağış !donate !abone !insta !menü</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.superior">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Rob Run</title>
     <desc lang="tr">SIFIRDAN İMMOYA VALO SERİSİ DEVAM | !oyuncepte</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.erenaktan">
@@ -431,10 +431,6 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">tüh ya ülke takımı gol yemiş | DaddyRP #7 || !sv !pvp</desc>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.wasabi">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">200 lp start</desc>
-  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.maxmarine">
     <title lang="tr">Red Dead Redemption II</title>
     <desc lang="tr">ARTHUR MORGAN BENİM LAN! - SUBATHON | +171 | !dc !ig</desc>
@@ -451,17 +447,13 @@
     <title lang="tr">Garry&#x27;s Mod</title>
     <desc lang="tr">napacagimi bilmiyorum</desc>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.ariamona">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Unicorn KRALİÇESİ! /AERAV RP</desc>
-  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.tedy">
     <title lang="tr">Euro Truck Simulator 2</title>
     <desc lang="tr">YAKŞAMLAR - ETS EFKAR GECEYE DOĞRU !insta</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
-    <desc lang="tr">BUGÜN BENİM DOĞUM GÜNÜM! SUBATHON 14. GÜN 338. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
+    <desc lang="tr">BUGÜN BENİM DOĞUM GÜNÜM! SUBATHON 14. GÜN 345. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.galacimbom">
     <title lang="tr">Just Chatting</title>
@@ -671,6 +663,14 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.wasabi">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.ariamona">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="kick.atakanbaha">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -707,10 +707,6 @@
     <title lang="tr">Metin2</title>
     <desc lang="tr">%35 happy geldi Meleye Başladık     !pindirim</desc>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.turkogluu">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">GRANDMASTER 4 YOLCULUĞU I DROP ON  I  SELL MİNİ PC I  !atla  99(ABONELERE 97) !youtube !kick I YAYINI İZLE RC KAZAN</desc>
-  </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.benmelodi">
     <title lang="tr">World of Warcraft</title>
     <desc lang="tr">pazarpazarpazarpazarpazarpazarpazarpazarpazar</desc>
@@ -732,6 +728,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.celtasmucoria">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="twitch.turkogluu">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
