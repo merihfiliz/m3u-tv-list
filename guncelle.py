@@ -214,6 +214,29 @@ def youtube_hls_cek(yt_url):
         print(f"YouTube API Hatasi: {e}")
     return None
 
+if os.path.exists("youtube_kanallar.txt"):
+    with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
+        for line in f:
+            if "|" not in line or line.strip().startswith("#"):
+                continue
+            parcalar = [x.strip() for x in line.split("|")]
+            if len(parcalar) == 4:
+                gorunen_ad, logo_url, epg_id, url = parcalar
+                kisa_ad = epg_id.replace(".", "_").lower()
+            else:
+                kisa_ad, url = parcalar[0], parcalar[1]
+                gorunen_ad = kisa_ad
+                logo_url = ""
+                epg_id = ""
+            
+            aktif_yt = youtube_hls_cek(url) or OFFLINE_VIDEO
+            print(f"YouTube ({gorunen_ad}): {'BASARILI' if aktif_yt != OFFLINE_VIDEO else 'OFFLINE'}")
+            yazdir(kisa_ad, aktif_yt)
+            yt_m3u_satirlar.append(
+                f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
+                f'{aktif_yt}'
+            )
+
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
 if os.path.exists("kick_kanallar.txt"):
