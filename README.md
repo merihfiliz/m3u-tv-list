@@ -57,11 +57,19 @@ Canlı yayın açan yayıncıları ve güncel yayın akışını kaçırmamak i�
 
 ---
 
-## 📋 Güncel Kanal ve Canlı Yayıncı Listesi (Özet)
+## 📋 Güncel Kanal ve Canlı Yayıncı Listesi
 
-*   **Ulusal ve Haber Kanalları:** TRT 1, ATV, Kanal D, Show TV, Star TV, NOW TV, TV8, NTV, CNN Türk, Habertürk TV, Halk TV ve diğer ana akım kanallar.
-*   **Dijital Yayın Platformları:** Kick Türkiye (Jahrein, wtcN, RRaenee, Kendine Müzisyen ve diğer popüler yayıncılar), Twitch Türkiye (AOGofficial, xJogu ve diğerleri) ile YouTube canlı yayınları (Koza TV).
-*   **Tematik Kanallar:** Spor (TRT Spor, A Spor, HT Spor, Eurosport vb.), Belgesel (TRT Belgesel, Çiftçi TV), Müzik (TRT Müzik, Kral TV, Power TV grubu vb.) ve Çocuk (TRT Çocuk, Cartoon Network, Minika Çocuk vb.) kanalları.
+| Kategori | Kanallar & Yayıncılar |
+| :--- | :--- |
+| ⭐ **Favoriler & Ulusal TV** | TRT 1, ATV, Kanal D, Show TV, Star TV, NOW TV, TV8, TV8.5, Beyaz TV, Teve2, 360 TV, TLC, DMAX, CNBC-e, Tabii TV, FX, Film Screen, Sinema 1, Cine 1 TV, Life TV, WPT Prime, Poker Night |
+| 🟢 **Kick Türkiye (87 Yayıncı)** | Jahrein, RRaenee, Eray, wtcN, Mithrain, Zeon, Tolunay Ören, Miafitz, Hype, Ebonivon, Rammus53, PurpleBixi, Elwind, Kendine Müzisyen, Closer *ve 72 popüler Türk yayıncı daha...* |
+| 🟣 **Twitch Türkiye (8 Yayıncı)** | AOGofficial, xJogu, Mukmir, MDISEC, blackdesert_tr, CeLtasMUCORIA, turkogluu, BenMelodi |
+| ▶️ **YouTube Canlı Yayınlar** | Koza TV |
+| 📰 **Haber Kanalları** | NTV, CNN Türk, Habertürk TV, A Haber, TRT Haber, Sözcü TV, Halk TV, TGRT Haber, Ülke TV, 24 TV, TV100, Bloomberg HT, Ekotürk, DHA, İlke TV, Kanal 3, TİVİ6 |
+| ⚽ **Spor Kanalları** | TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, Eurosport 1 Türkiye, FB TV, TJK TV, Briç ve Satranç TV |
+| 🌍 **Belgesel & Yaşam** | TRT Belgesel, Çiftçi TV, Edessa TV, Kanal 15, Kay TV, Mercan TV, Tempo TV, Vuslat TV, Sat 7 Türk |
+| 🎵 **Müzik Kanalları** | TRT Müzik, Kral TV, Kral Pop, Power TV, PowerTürk TV, PowerTürk Akustik, PowerTürk Slow, PowerTürk Taptaze, Power Dance, Power Love, Dream Türk, NR1, NR1 Türk, NR1 Aşk, NR1 Damar, NR1 Dance, NR1 Fashion One, KN Music TV |
+| 🧸 **Çocuk Kanalları** | TRT Çocuk, Cartoon Network, Minika Çocuk, Minika Go, Spacetoon Türkiye, Disney Jr, BabyTV Türkiye |
 
 ---
 
