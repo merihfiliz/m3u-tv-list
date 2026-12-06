@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.jahrein">
-    <display-name>Jahrein</display-name>
-  </channel>
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
@@ -177,6 +174,9 @@
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
   </channel>
+  <channel id="kick.jahrein">
+    <display-name>Jahrein</display-name>
+  </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
   </channel>
@@ -315,10 +315,6 @@
   <channel id="twitch.blackdesert_tr">
     <display-name>Blackdesert_tr</display-name>
   </channel>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.jahrein">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">kaka pupusu | !5000 !bushido !pindirim</desc>
-  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.eray">
     <title lang="tr">Goose Goose Duck</title>
     <desc lang="tr">GENÇLERİM !wraith</desc>
@@ -464,7 +460,7 @@
     <desc lang="tr">Unicorn KRALİÇESİ! /AERAV RP</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tedy">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Euro Truck Simulator 2</title>
     <desc lang="tr">YAKŞAMLAR - ETS EFKAR GECEYE DOĞRU !insta</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.atakanbaha">
@@ -550,6 +546,10 @@
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">NEWERA BATMAN  ... !oyuncepte !hawk  !kulüp</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.jahrein">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.rraenee">
     <title lang="tr">Çevrimdışı</title>
