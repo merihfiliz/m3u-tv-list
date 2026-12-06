@@ -3,6 +3,9 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
+  <channel id="kick.levo">
+    <display-name>Levo</display-name>
+  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -95,9 +98,6 @@
   </channel>
   <channel id="kick.tenekekafalar">
     <display-name>Tenekekafalar</display-name>
-  </channel>
-  <channel id="kick.levo">
-    <display-name>Levo</display-name>
   </channel>
   <channel id="kick.naruto">
     <display-name>Naruto</display-name>
@@ -268,6 +268,10 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">URLA&#x27;YA KAHVALTIYA (´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
+  <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="kick.levo">
+    <title lang="tr">Teamfight Tactics</title>
+    <desc lang="tr">İYİ PAZARLARR TFT SONRASI KNIGHTTT !Klasgame</desc>
+  </programme>
   <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -389,10 +393,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="kick.tenekekafalar">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="kick.levo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
