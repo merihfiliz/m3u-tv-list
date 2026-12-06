@@ -96,9 +96,6 @@
   <channel id="kick.galacimbom">
     <display-name>Galacimbom</display-name>
   </channel>
-  <channel id="kick.blush">
-    <display-name>Blush</display-name>
-  </channel>
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
   </channel>
@@ -267,6 +264,9 @@
   <channel id="kick.konsoloyun">
     <display-name>Konsoloyun</display-name>
   </channel>
+  <channel id="kick.blush">
+    <display-name>Blush</display-name>
+  </channel>
   <channel id="kick.fuataslanv6">
     <display-name>Fuataslanv6</display-name>
   </channel>
@@ -360,7 +360,7 @@
     <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.umurafann">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Grr Grr Gnomes</title>
     <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.hazretiyasuo">
@@ -443,10 +443,6 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Galatasaray hedef 27</desc>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.blush">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ Haftasonu Blushı geldii⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.- | !wraith</desc>
-  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.berkanlol">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">EUW CHALLENGER 3508 LP RANK 18 STUCK - HEP DENEDİN HEP YENİLDİN OLSUN YİNE DENE YİNE YENİL BU SEFER DAHA İYİ YENİL.</desc>
@@ -484,7 +480,7 @@
     <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.lordtoro">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">World of Warcraft: Forever</title>
     <desc lang="tr">böhöyt | 3 ÖLÜM = 1 SUB GIFT | !düello !günlük !mağaza</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.hyukatft">
@@ -668,6 +664,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.konsoloyun">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.blush">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
