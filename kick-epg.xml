@@ -153,6 +153,9 @@
   <channel id="twitch.se7en">
     <display-name>Se7en</display-name>
   </channel>
+  <channel id="twitch.nobk">
+    <display-name>Nobk</display-name>
+  </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
   </channel>
@@ -215,9 +218,6 @@
   </channel>
   <channel id="twitch.wootvl">
     <display-name>Wootvl</display-name>
-  </channel>
-  <channel id="twitch.nobk">
-    <display-name>Nobk</display-name>
   </channel>
   <channel id="twitch.canko">
     <display-name>Canko</display-name>
@@ -469,6 +469,10 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">YILBAŞI ÖZEL 180.000₺ ÇEKİLİŞ İÇİN !ödül🔥mage kasıyoruz (asas duracak!)🔥!knightpin !cagey !atom !pazar !ucuzagb [#628]</desc>
   </programme>
+  <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.nobk">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">yayın843</desc>
+  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -550,10 +554,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.wootvl">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.nobk">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
