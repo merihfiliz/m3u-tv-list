@@ -144,6 +144,9 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
+  <channel id="twitch.pwnage">
+    <display-name>Pwnage</display-name>
+  </channel>
   <channel id="twitch.zeitzquin">
     <display-name>Zeitzquin</display-name>
   </channel>
@@ -203,9 +206,6 @@
   </channel>
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
-  </channel>
-  <channel id="twitch.pwnage">
-    <display-name>Pwnage</display-name>
   </channel>
   <channel id="twitch.serboz">
     <display-name>Serboz</display-name>
@@ -456,6 +456,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="twitch.pwnage">
+    <title lang="tr">Rise Online</title>
+    <desc lang="tr">FULL Motive !klasgame !referans !yakamozelit</desc>
+  </programme>
   <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="twitch.zeitzquin">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">LEVOOOOOOOOO chiLL yayın farm&amp;pk !sonteklif</desc>
@@ -533,10 +537,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="twitch.poinemaia">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="twitch.pwnage">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
