@@ -6,9 +6,6 @@
   <channel id="kick.hype">
     <display-name>Hype</display-name>
   </channel>
-  <channel id="kick.rammus53">
-    <display-name>Rammus53</display-name>
-  </channel>
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
   </channel>
@@ -38,6 +35,9 @@
   </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
+  </channel>
+  <channel id="kick.rammus53">
+    <display-name>Rammus53</display-name>
   </channel>
   <channel id="kick.purplebixi">
     <display-name>Purplebixi</display-name>
@@ -272,11 +272,6 @@
     <title lang="tr">Goose Goose Duck</title>
     <desc lang="tr">Cumartesi guz guzu</desc>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="kick.rammus53">
-    <title lang="tr">Counter-Strike 2</title>
-    <desc lang="tr">gelme tamam mı
- !Top15 !Market</desc>
-  </programme>
   <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="kick.mithrain">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">VICE CITY | 60 FPS | DLSS 5 !insta</desc>
@@ -314,6 +309,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="kick.ebonivon">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="kick.rammus53">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
