@@ -35,7 +35,7 @@ if os.path.exists("avatars.json"):
 
 epg_kanallar = []
 epg_programlar = []
-kick_m3u_satirlar = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml"']
+kick_m3u_satirlar = ['#EXTM3U x-tvg-url="https://tr-tv.merihfiliz.workers.dev/kick-epg.xml"']
 twitch_m3u_satirlar = []
 yt_m3u_satirlar = []
 
@@ -159,17 +159,23 @@ if os.path.exists("youtube_kanallar.txt"):
                 logo_url = ""
                 epg_id = ""
             
-            komut = ["streamlink", "--stream-url"]
+            komut = [
+                "yt-dlp",
+                "--no-warnings",
+                "--extractor-args", "youtube:player_client=android,web",
+                "-f", "best[height<=720][protocol*=m3u8]/best[protocol*=m3u8]/best",
+                "-g"
+            ]
             if os.path.exists("cookies.txt"):
-                komut.extend(["--http-cookie-file", "cookies.txt"])
-            komut.extend([url, "720p,480p,best"])
+                komut.extend(["--cookies", "cookies.txt"])
+            komut.append(url)
             
             try:
                 raw = subprocess.check_output(
                     komut,
                     stderr=subprocess.DEVNULL,
                     text=True
-                ).strip()
+                ).strip().splitlines()[0]
                 aktif_yt = raw if raw.startswith("http") else OFFLINE_VIDEO
             except Exception as e:
                 print(f"YouTube Hata ({gorunen_ad}): {e}")
@@ -180,6 +186,7 @@ if os.path.exists("youtube_kanallar.txt"):
                 f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
                 f'{aktif_yt}'
             )
+
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
@@ -302,7 +309,7 @@ if hedef_tv_idler:
     epg_tasarruf_suz(hedef_tv_idler)
 
 # 5. BIRLESIK TR-TV.M3U DOSYASI
-tum_liste = [f'#EXTM3U x-tvg-url="{REPO_RAW}/kick-epg.xml,{REPO_RAW}/tv-epg.xml.gz"']
+tum_liste = ['#EXTM3U x-tvg-url="https://tr-tv.merihfiliz.workers.dev/kick-epg.xml,https://tr-tv.merihfiliz.workers.dev/tv-epg.xml.gz"']
 tum_liste.extend(tv_satirlar)
 tum_liste.extend(yt_m3u_satirlar)
 tum_liste.extend(kick_m3u_satirlar[1:])
