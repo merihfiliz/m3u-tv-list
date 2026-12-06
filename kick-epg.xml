@@ -6,14 +6,14 @@
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
+  <channel id="kick.wtcn">
+    <display-name>Wtcn</display-name>
+  </channel>
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
   </channel>
   <channel id="kick.zeon">
     <display-name>Zeon</display-name>
-  </channel>
-  <channel id="kick.chips">
-    <display-name>Chips</display-name>
   </channel>
   <channel id="kick.tolunayoren">
     <display-name>Tolunayoren</display-name>
@@ -36,9 +36,6 @@
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
   </channel>
-  <channel id="kick.wtcn">
-    <display-name>Wtcn</display-name>
-  </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
   </channel>
@@ -56,6 +53,9 @@
   </channel>
   <channel id="kick.kendinemuzisyen">
     <display-name>Kendinemuzisyen</display-name>
+  </channel>
+  <channel id="kick.chips">
+    <display-name>Chips</display-name>
   </channel>
   <channel id="kick.nemesis">
     <display-name>Nemesis</display-name>
@@ -272,17 +272,17 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">GENÇLERİM !wraith</desc>
   </programme>
+  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.wtcn">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Hastasına yayın | !pindirim !okxtr !wraith</desc>
+  </programme>
   <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.mithrain">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">VICE CITY | 60 FPS | DLSS 5 !insta</desc>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.zeon">
     <title lang="tr">Rob Run</title>
-    <desc lang="tr">ÖNCE GTA 6 SONRA ROBRUN PREMIUM KLAN WIPE BAŞLANGIÇ</desc>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.chips">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">ozlestik.  !social !blerp</desc>
+    <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.tolunayoren">
     <title lang="tr">Just Chatting</title>
@@ -313,10 +313,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.wtcn">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.hype">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -338,6 +334,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.kendinemuzisyen">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="kick.chips">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
