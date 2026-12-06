@@ -39,7 +39,7 @@ Kullandığınız uygulama M3U içindeki gömülü EPG etiketini (`x-tvg-url`) o
 
 ---
 
-## 📱 Önerilen Reklamsız IPTV Oynatıcı: OwnTV (Android TV / Google TV / Fire TV)
+## 📱 Önerilen Reklamsız IPTV Oynatıcı: OwnTV (Android TV / Google TV)
 
 Bu ücretsiz M3U listesini en akıcı, reklamsız ve tam uyumlu şekilde izlemek için açık kaynaklı **[OwnTV](https://github.com/ahXN00/OwnTV)** uygulamasını öneririz. Çift oynatıcı motoru (**ExoPlayer + libmpv**), hızlı kanal geçişleri ve telefondan QR/PIN ile kolay M3U + EPG yükleme özellikleriyle sorunsuz çalışır.
 
