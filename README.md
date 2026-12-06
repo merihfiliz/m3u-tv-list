@@ -28,11 +28,11 @@ Kullandığınız IPTV oynatıcısında **Yeni Oynatma Listesi Ekle (M3U URL / U
 ### 2. Manuel XMLTV EPG Kaynakları (Otomatik Tanımayan Oynatıcılar İçin)
 Kullandığınız uygulama M3U içindeki gömülü EPG etiketini (`x-tvg-url`) otomatik okumazsa, **EPG Kaynağı (XMLTV URL)** bölümüne aşağıdaki iki bağlantıyı manuel olarak ekleyebilirsiniz:
 
-* **Tasarruflu Türkiye TV Yayın Akışı Rehberi (Gzip Sıkıştırmalı XMLTV):**
+**Tasarruflu Türkiye TV Yayın Akışı Rehberi (Gzip Sıkıştırmalı XMLTV):**
   ```text
   https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tv-epg.xml.gz
   ```
-* **Kick & Twitch Canlı Oyun Kategorisi ve Yayın Başlığı EPG Rehberi:**
+**Kick & Twitch Canlı Oyun Kategorisi ve Yayın Başlığı EPG Rehberi:**
   ```text
   https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml
   ```
