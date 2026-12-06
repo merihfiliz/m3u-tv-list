@@ -69,9 +69,6 @@
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
   </channel>
-  <channel id="kick.funkefal">
-    <display-name>Funkefal</display-name>
-  </channel>
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
@@ -273,6 +270,9 @@
   <channel id="kick.kairingg">
     <display-name>Kairingg</display-name>
   </channel>
+  <channel id="kick.funkefal">
+    <display-name>Funkefal</display-name>
+  </channel>
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
   </channel>
@@ -406,10 +406,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.berkanlol">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">EUW CHALLENGER 3508 LP RANK 18 STUCK - HEP DENEDİN HEP YENİLDİN OLSUN YİNE DENE YİNE YENİL BU SEFER DAHA İYİ YENİL.</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.funkefal">
-    <title lang="tr">Dota 2</title>
-    <desc lang="tr">agalarla eycof, sonra dota</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.roostervp">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -676,6 +672,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.kairingg">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.funkefal">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
