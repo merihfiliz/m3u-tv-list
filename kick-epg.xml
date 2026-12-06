@@ -3,11 +3,11 @@
   <channel id="kick.nemesis">
     <display-name>Nemesis</display-name>
   </channel>
-  <channel id="kick.omeredic">
-    <display-name>Omeredic</display-name>
-  </channel>
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
+  </channel>
+  <channel id="kick.togi">
+    <display-name>Togi</display-name>
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
@@ -54,6 +54,9 @@
   <channel id="kick.tolunayoren">
     <display-name>Tolunayoren</display-name>
   </channel>
+  <channel id="kick.omeredic">
+    <display-name>Omeredic</display-name>
+  </channel>
   <channel id="kick.limon">
     <display-name>Limon</display-name>
   </channel>
@@ -74,9 +77,6 @@
   </channel>
   <channel id="kick.grimnax">
     <display-name>Grimnax</display-name>
-  </channel>
-  <channel id="kick.togi">
-    <display-name>Togi</display-name>
   </channel>
   <channel id="kick.holmes">
     <display-name>Holmes</display-name>
@@ -144,9 +144,6 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
-  <channel id="twitch.domenicowaccoo">
-    <display-name>Domenicowaccoo</display-name>
-  </channel>
   <channel id="twitch.poinemaia">
     <display-name>Poinemaia</display-name>
   </channel>
@@ -200,6 +197,9 @@
   </channel>
   <channel id="twitch.yaheljr">
     <display-name>Yaheljr</display-name>
+  </channel>
+  <channel id="twitch.domenicowaccoo">
+    <display-name>Domenicowaccoo</display-name>
   </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
@@ -268,13 +268,13 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.omeredic">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">İVEDİ BİR ŞEKİLDE GELİNİZ! !YT !Blerp</desc>
-  </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.miafitz">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.togi">
+    <title lang="tr">Slots &amp; Casino</title>
+    <desc lang="tr">$100K BLACKJACK SESH</desc>
   </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -336,6 +336,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.omeredic">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.limon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -361,10 +365,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.grimnax">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="kick.togi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
@@ -456,10 +456,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.domenicowaccoo">
-    <title lang="tr">Counter-Strike</title>
-    <desc lang="tr">DomenicoWacco 80 GB UPGRADE DADİ DADİ POLİS GELDİ K0XPER BOLUM 3</desc>
-  </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.poinemaia">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">KOXPER AVI! LUNA !  🔥 !sonteklif</desc>
@@ -529,6 +525,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.yaheljr">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.domenicowaccoo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
