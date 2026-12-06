@@ -96,9 +96,6 @@
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
   </channel>
-  <channel id="kick.eldorinaa">
-    <display-name>Eldorinaa</display-name>
-  </channel>
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
@@ -131,9 +128,6 @@
   </channel>
   <channel id="kick.burakoyunda">
     <display-name>Burakoyunda</display-name>
-  </channel>
-  <channel id="kick.noyrgod">
-    <display-name>Noyrgod</display-name>
   </channel>
   <channel id="kick.arthasfyre">
     <display-name>Arthasfyre</display-name>
@@ -168,9 +162,6 @@
   <channel id="kick.galacimbom">
     <display-name>Galacimbom</display-name>
   </channel>
-  <channel id="kick.konsoloyun">
-    <display-name>Konsoloyun</display-name>
-  </channel>
   <channel id="kick.blush">
     <display-name>Blush</display-name>
   </channel>
@@ -198,81 +189,6 @@
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
   </channel>
-  <channel id="kick.efes">
-    <display-name>Efes</display-name>
-  </channel>
-  <channel id="kick.muratabigf">
-    <display-name>Muratabigf</display-name>
-  </channel>
-  <channel id="kick.order">
-    <display-name>Order</display-name>
-  </channel>
-  <channel id="kick.jantoo">
-    <display-name>Jantoo</display-name>
-  </channel>
-  <channel id="kick.turgutuc">
-    <display-name>Turgutuc</display-name>
-  </channel>
-  <channel id="kick.theseyt">
-    <display-name>Theseyt</display-name>
-  </channel>
-  <channel id="kick.raconsalhocam">
-    <display-name>Raconsalhocam</display-name>
-  </channel>
-  <channel id="kick.burce">
-    <display-name>Burce</display-name>
-  </channel>
-  <channel id="kick.tolgabekdemir">
-    <display-name>Tolgabekdemir</display-name>
-  </channel>
-  <channel id="kick.niyanto">
-    <display-name>Niyanto</display-name>
-  </channel>
-  <channel id="kick.logictw">
-    <display-name>Logictw</display-name>
-  </channel>
-  <channel id="kick.hawkyshun">
-    <display-name>Hawkyshun</display-name>
-  </channel>
-  <channel id="kick.bishopirl">
-    <display-name>Bishopirl</display-name>
-  </channel>
-  <channel id="kick.nickidoll">
-    <display-name>Nickidoll</display-name>
-  </channel>
-  <channel id="kick.azamat_tr">
-    <display-name>Azamat_tr</display-name>
-  </channel>
-  <channel id="kick.basoreal">
-    <display-name>Basoreal</display-name>
-  </channel>
-  <channel id="kick.haklizorba">
-    <display-name>Haklizorba</display-name>
-  </channel>
-  <channel id="kick.irlandas">
-    <display-name>Irlandas</display-name>
-  </channel>
-  <channel id="kick.tayigit">
-    <display-name>Tayigit</display-name>
-  </channel>
-  <channel id="kick.maniqx">
-    <display-name>Maniqx</display-name>
-  </channel>
-  <channel id="kick.armuttv">
-    <display-name>Armuttv</display-name>
-  </channel>
-  <channel id="kick.samsunpeek">
-    <display-name>Samsunpeek</display-name>
-  </channel>
-  <channel id="kick.oscoliat">
-    <display-name>Oscoliat</display-name>
-  </channel>
-  <channel id="kick.rhupsi">
-    <display-name>Rhupsi</display-name>
-  </channel>
-  <channel id="kick.iamlegendko">
-    <display-name>Iamlegendko</display-name>
-  </channel>
   <channel id="kick.tolgapesen">
     <display-name>Tolgapesen</display-name>
   </channel>
@@ -287,9 +203,6 @@
   </channel>
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
-  </channel>
-  <channel id="kick.edaizm">
-    <display-name>Edaizm</display-name>
   </channel>
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
@@ -408,158 +321,122 @@
   <channel id="kick.lynxcerezlo">
     <display-name>Lynxcerezlo</display-name>
   </channel>
+  <channel id="kick.eldorinaa">
+    <display-name>Eldorinaa</display-name>
+  </channel>
+  <channel id="kick.noyrgod">
+    <display-name>Noyrgod</display-name>
+  </channel>
+  <channel id="kick.konsoloyun">
+    <display-name>Konsoloyun</display-name>
+  </channel>
   <channel id="kick.slaylubunya">
     <display-name>Slaylubunya</display-name>
+  </channel>
+  <channel id="kick.efes">
+    <display-name>Efes</display-name>
+  </channel>
+  <channel id="kick.muratabigf">
+    <display-name>Muratabigf</display-name>
+  </channel>
+  <channel id="kick.order">
+    <display-name>Order</display-name>
+  </channel>
+  <channel id="kick.jantoo">
+    <display-name>Jantoo</display-name>
+  </channel>
+  <channel id="kick.turgutuc">
+    <display-name>Turgutuc</display-name>
+  </channel>
+  <channel id="kick.theseyt">
+    <display-name>Theseyt</display-name>
+  </channel>
+  <channel id="kick.raconsalhocam">
+    <display-name>Raconsalhocam</display-name>
+  </channel>
+  <channel id="kick.burce">
+    <display-name>Burce</display-name>
+  </channel>
+  <channel id="kick.tolgabekdemir">
+    <display-name>Tolgabekdemir</display-name>
+  </channel>
+  <channel id="kick.niyanto">
+    <display-name>Niyanto</display-name>
+  </channel>
+  <channel id="kick.logictw">
+    <display-name>Logictw</display-name>
+  </channel>
+  <channel id="kick.hawkyshun">
+    <display-name>Hawkyshun</display-name>
+  </channel>
+  <channel id="kick.bishopirl">
+    <display-name>Bishopirl</display-name>
+  </channel>
+  <channel id="kick.nickidoll">
+    <display-name>Nickidoll</display-name>
+  </channel>
+  <channel id="kick.azamat_tr">
+    <display-name>Azamat_tr</display-name>
+  </channel>
+  <channel id="kick.basoreal">
+    <display-name>Basoreal</display-name>
+  </channel>
+  <channel id="kick.haklizorba">
+    <display-name>Haklizorba</display-name>
+  </channel>
+  <channel id="kick.irlandas">
+    <display-name>Irlandas</display-name>
+  </channel>
+  <channel id="kick.tayigit">
+    <display-name>Tayigit</display-name>
+  </channel>
+  <channel id="kick.maniqx">
+    <display-name>Maniqx</display-name>
+  </channel>
+  <channel id="kick.armuttv">
+    <display-name>Armuttv</display-name>
+  </channel>
+  <channel id="kick.samsunpeek">
+    <display-name>Samsunpeek</display-name>
+  </channel>
+  <channel id="kick.oscoliat">
+    <display-name>Oscoliat</display-name>
+  </channel>
+  <channel id="kick.rhupsi">
+    <display-name>Rhupsi</display-name>
+  </channel>
+  <channel id="kick.iamlegendko">
+    <display-name>Iamlegendko</display-name>
+  </channel>
+  <channel id="kick.edaizm">
+    <display-name>Edaizm</display-name>
   </channel>
   <channel id="kick.rooki3tv">
     <display-name>Rooki3tv</display-name>
   </channel>
-  <channel id="twitch.theseytt">
-    <display-name>Theseytt</display-name>
-  </channel>
-  <channel id="twitch.vedatrkeskin">
-    <display-name>Vedatrkeskin</display-name>
-  </channel>
-  <channel id="twitch.blackdesert_tr">
-    <display-name>Blackdesert_tr</display-name>
-  </channel>
   <channel id="twitch.aogofficial">
     <display-name>Aogofficial</display-name>
-  </channel>
-  <channel id="twitch.explosiontw">
-    <display-name>Explosiontw</display-name>
-  </channel>
-  <channel id="twitch.xyunusking">
-    <display-name>Xyunusking</display-name>
-  </channel>
-  <channel id="twitch.emporioarmanl">
-    <display-name>Emporioarmanl</display-name>
-  </channel>
-  <channel id="twitch.xeledhrim">
-    <display-name>Xeledhrim</display-name>
-  </channel>
-  <channel id="twitch.the0nlykings">
-    <display-name>The0nlykings</display-name>
-  </channel>
-  <channel id="twitch.mukmir">
-    <display-name>Mukmir</display-name>
-  </channel>
-  <channel id="twitch.xolcaytoo">
-    <display-name>Xolcaytoo</display-name>
-  </channel>
-  <channel id="twitch.4ruhosta">
-    <display-name>4ruhosta</display-name>
-  </channel>
-  <channel id="twitch.riseonlinedede">
-    <display-name>Riseonlinedede</display-name>
-  </channel>
-  <channel id="twitch.dostwedusman">
-    <display-name>Dostwedusman</display-name>
-  </channel>
-  <channel id="twitch.salityandruil">
-    <display-name>Salityandruil</display-name>
-  </channel>
-  <channel id="twitch.jr3bel">
-    <display-name>Jr3bel</display-name>
-  </channel>
-  <channel id="twitch.fott1_">
-    <display-name>Fott1_</display-name>
-  </channel>
-  <channel id="twitch.dr4ugrz">
-    <display-name>Dr4ugrz</display-name>
-  </channel>
-  <channel id="twitch.iamscb">
-    <display-name>Iamscb</display-name>
-  </channel>
-  <channel id="twitch.yigitcaliskan">
-    <display-name>Yigitcaliskan</display-name>
-  </channel>
-  <channel id="twitch.penetrationbd">
-    <display-name>Penetrationbd</display-name>
-  </channel>
-  <channel id="twitch.frenzingdevil">
-    <display-name>Frenzingdevil</display-name>
   </channel>
   <channel id="twitch.xjogu">
     <display-name>Xjogu</display-name>
   </channel>
-  <channel id="twitch.turkdostclan">
-    <display-name>Turkdostclan</display-name>
-  </channel>
-  <channel id="twitch.zekkenbd">
-    <display-name>Zekkenbd</display-name>
-  </channel>
-  <channel id="twitch.xistiklalx">
-    <display-name>Xistiklalx</display-name>
-  </channel>
-  <channel id="twitch.comeherews">
-    <display-name>Comeherews</display-name>
-  </channel>
-  <channel id="twitch.anadolucaptain">
-    <display-name>Anadolucaptain</display-name>
+  <channel id="twitch.mukmir">
+    <display-name>Mukmir</display-name>
   </channel>
   <channel id="twitch.mdisec">
     <display-name>Mdisec</display-name>
   </channel>
-  <channel id="twitch.smashhttv">
-    <display-name>Smashhttv</display-name>
-  </channel>
-  <channel id="twitch.elgunx">
-    <display-name>Elgunx</display-name>
-  </channel>
-  <channel id="twitch.fierroby">
-    <display-name>Fierroby</display-name>
-  </channel>
-  <channel id="twitch.legendarytivi">
-    <display-name>Legendarytivi</display-name>
-  </channel>
-  <channel id="twitch.chefata">
-    <display-name>Chefata</display-name>
-  </channel>
-  <channel id="twitch.gulergurkan">
-    <display-name>Gulergurkan</display-name>
-  </channel>
-  <channel id="twitch.bludemre">
-    <display-name>Bludemre</display-name>
-  </channel>
-  <channel id="twitch.cemilbatur">
-    <display-name>Cemilbatur</display-name>
-  </channel>
-  <channel id="twitch.scoobydurbi">
-    <display-name>Scoobydurbi</display-name>
-  </channel>
-  <channel id="twitch.yennish_">
-    <display-name>Yennish_</display-name>
-  </channel>
-  <channel id="twitch.bpswieb">
-    <display-name>Bpswieb</display-name>
-  </channel>
-  <channel id="twitch.solospeedrun">
-    <display-name>Solospeedrun</display-name>
-  </channel>
-  <channel id="twitch.forneus">
-    <display-name>Forneus</display-name>
-  </channel>
-  <channel id="twitch.blackburne_aoe">
-    <display-name>Blackburne_aoe</display-name>
+  <channel id="twitch.celtasmucoria">
+    <display-name>Celtasmucoria</display-name>
   </channel>
   <channel id="twitch.turkogluu">
     <display-name>Turkogluu</display-name>
   </channel>
-  <channel id="twitch.celtasmucoria">
-    <display-name>Celtasmucoria</display-name>
-  </channel>
-  <channel id="twitch.tepeesk">
-    <display-name>Tepeesk</display-name>
-  </channel>
   <channel id="twitch.benmelodi">
     <display-name>Benmelodi</display-name>
   </channel>
-  <channel id="twitch.revorboss">
-    <display-name>Revorboss</display-name>
-  </channel>
-  <channel id="twitch.chemikant">
-    <display-name>Chemikant</display-name>
+  <channel id="twitch.blackdesert_tr">
+    <display-name>Blackdesert_tr</display-name>
   </channel>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.jahrein">
     <title lang="tr">Counter-Strike 2</title>
@@ -619,7 +496,7 @@
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.hazretiyasuo">
     <title lang="tr">League of Legends</title>
-    <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR | !bağış !cm</desc>
+    <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR w/ @16arbey | !bağış !cm</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.nuriben">
     <title lang="tr">Just Chatting</title>
@@ -689,10 +566,6 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Subay Daniel Cooper - Akademi #1 | EightbornV | !svkomutlar !insta !hawk</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.eldorinaa">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">SAA | !menü - !insta</desc>
-  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.10000days">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">UZUN GTA 6 YAYINI! | İstanbul PUBG etkinliği &gt;&gt; !etkinlik | PUBG YARIN | !destek | insta: 10000days</desc>
@@ -722,8 +595,8 @@
     <desc lang="tr">tüh ya ülke takımı gol yemiş | DaddyRP #7 || !sv !pvp</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.wasabi">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">tam gaz e girl taklidi</desc>
+    <title lang="tr">League of Legends</title>
+    <desc lang="tr">200 lp start</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.maxmarine">
     <title lang="tr">Red Dead Redemption II</title>
@@ -736,10 +609,6 @@
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.burakoyunda">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">KARLI PAZAR GTA 6 GECESİ</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.noyrgod">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Yeca Hunt Letra RP</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.arthasfyre">
     <title lang="tr">Garry&#x27;s Mod</title>
@@ -774,7 +643,7 @@
     <desc lang="tr">BEŞİKTAŞ 6-2 SAMSUNSPOR MAÇ SONU SOHBET, BELKİ GTA DEVAMM</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.kaijiri">
-    <title lang="tr">Garry&#x27;s Mod</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">🗣️🔥 SOLUKSUZ 15 🔥🗣️</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.zedxsmurf">
@@ -784,10 +653,6 @@
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.galacimbom">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Galatasaray hedef 27</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.konsoloyun">
-    <title lang="tr">IRL</title>
-    <desc lang="tr">Bogazici universitesi Compec Bilisim odulleri [NPC Esnaf🔴]</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.blush">
     <title lang="tr">VALORANT</title>
@@ -825,106 +690,6 @@
     <title lang="tr">Minecraft</title>
     <desc lang="tr">iMortaluz Game Launcher Çıktı !dc !ip</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.efes">
-    <title lang="tr">Garry&#x27;s Mod</title>
-    <desc lang="tr">Naruto RP /  Jounin #2</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Just Sleeping</title>
-    <desc lang="tr">Subathon 3.0 | 22+ Saat | !modpack</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.order">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">😎DIREYK BRO😎!itemsatış !rampage</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.jantoo">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">LSPD AKADEMİ GÜN 1 Şef Tiago TANRIKULU !dc !eightborn !jantolab !bağış !abone !insta !clip</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.turgutuc">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">IRL + Mazdır Hafta Finali - !kan, !kulaklık</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.theseyt">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">50 GB Değerinde Hepa Ex Deniyoruz Ve Sonra +8  20 Kişiye 400 KC #knightonline</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.raconsalhocam">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">raconsal  madddeeexxx  !raconsal</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.burce">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">hastaym chill yayin</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tolgabekdemir">
-    <title lang="tr">eFootball</title>
-    <desc lang="tr">KÖYFERANS LİGİ MAÇI KOKİ FC VS BENGER FC ARDINDAN LİG KADROSU İLE KLASMAN ! !DONATE</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.niyanto">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Ivy Bexley | Polis Akademisi 1 |  Eightborn  !eightborn !dc !playlist #ad</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.logictw">
-    <title lang="tr">Silkroad Online</title>
-    <desc lang="tr">110 Cap First FortresWar [ TRSRO Knidos🔥] !pindirim</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.hawkyshun">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">18 gündür yayındayız :) !atla ile 10x250TL Kod şansı (ilk 10&#x27;a, istediğiniz oyuna) | !blerp !dc</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.bishopirl">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">MORBIDTHON 70+ SAAT RESIDENT EVIL REQUIEM OYNUYORUZZ @UlkuEmre | !wraith !zio !editix #ad</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.nickidoll">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">KALIN SESLİ KOCA ARIYORUMM ❤︎  | +18 | !donate | LOCA</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.azamat_tr">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">AZO YAYIN AÇTIMI BABA AYAKTA!</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.basoreal">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">TAYLANDDAN ALDIĞIMIZ ABUR CUBURLARI DENİYORUZ</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.haklizorba">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">CHAT İLE TURNUVA | !insta !yt !tt !dc !donate</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.irlandas">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">gta 6 chapter 3  | !destek !insta</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tayigit">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">|🎁| 7/24 | BADGE STREAM |🎁|</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.maniqx">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">⚠️PAZAR KL4$$  ⚠️ ⚠️ ⚠️⚠️ ⚠️DROPS⚠️</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.armuttv">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">Yeni Sunucu =&gt; insta : ahmettanik</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.samsunpeek">
-    <title lang="tr">Counter-Strike 2</title>
-    <desc lang="tr">Abi SAMSUNLU Musun? ❗Blerp ❗donate ❗abone</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.rhupsi">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">bey ve beybiler   | sigarasız #16 | !insta !dc !menü</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.iamlegendko">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">ŞANLI ORACLE   !item !insta !meslek !np</desc>
-  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tolgapesen">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">Dünyanın en iyi oyunu  | !m1sha !nordvpn !sugo</desc>
@@ -944,10 +709,6 @@
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.zheeckk">
     <title lang="tr">VALORANT</title>
     <desc lang="tr">YENİ PC İLK YAYIN !sistem !insta !donate !dc !serelpin</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.edaizm">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">🪐 GTA 6 🎉17 | TR 60 FPS | 🎁 5$ Steam çekilişi | Ay sonu en aktif 5🪐 GTA 6 🎉17 | TR 60 FPS | 🎁 5$ Steam Hediyesi | Ay sonu en aktif 5’e 🎁 20’şer $ Stea</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -1105,7 +866,123 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.eldorinaa">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.noyrgod">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.konsoloyun">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.slaylubunya">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.efes">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.muratabigf">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.order">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.jantoo">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.turgutuc">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.theseyt">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.raconsalhocam">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.burce">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tolgabekdemir">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.niyanto">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.logictw">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.hawkyshun">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.bishopirl">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.nickidoll">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.azamat_tr">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.basoreal">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.haklizorba">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.irlandas">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.tayigit">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.maniqx">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.armuttv">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.samsunpeek">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.oscoliat">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.rhupsi">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.iamlegendko">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="kick.edaizm">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
@@ -1113,199 +990,35 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.theseytt">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">50 GB BÜYÜK UPGRADE EX HEPA DENİYORUZ 20x 400 CASH  !çekiliş</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.vedatrkeskin">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">[ATLAS][ZERO]REGULAR CULLUK MAGE PK !GAMESATIŞ !BAZARCELL</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.blackdesert_tr">
-    <title lang="tr">Black Desert</title>
-    <desc lang="tr">CM Kzarka ile 9. Yıl Dönümü Etkinlikleri @w84me2join @exorcism @geceyigetirenbdo @argenttxx</desc>
-  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.aogofficial">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">BUY ORACLE OLD ROC DUAL !çekiliş !yt !kabasakal !alpy !bağış !gbsat</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.explosiontw">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">Anadolu Carnac Mage Pk.. l PMLERİ KAPATIN ARKADAŞLAR XD !gbnikendinsat !lastelite !kabasakal !ref</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.xyunusking">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">Human Olduk[LUNA] YENI SERVER HYPE! !kabasakal  !referans !YUNUSKING !bağış !gbsat KING Quake -OLAYAELKOYDUK FARM SOHBET PK</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.emporioarmanl">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">[LUNA] EmporioARMANI ASAS FARM &amp; PK HAFTA SONU YAYINII !!!</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.xeledhrim">
-    <title lang="tr">Metin2</title>
-    <desc lang="tr">[TR] Bagjanamu Chill Farm Sohbet Yeni video yayında Youtube: @𝖝𝕰𝖑𝖊𝖉𝖍𝖗𝖎𝖒 !setbonus !atla Ep Veriyoruz!</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.the0nlykings">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">4 sunucu EN ELİTE ASASI 2900 AP PK-SOHBET  ORACLE...</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.mukmir">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">Runtime Error Hatası İçermeyen Yayın !sonteklif !mervanaykut | Knight Online</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.xolcaytoo">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">ORACLEE ULYASISSSSSS WARIOR PK     65.65 3200 !atla !BenHASRET  !sonteklif !item</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.4ruhosta">
-    <title lang="tr">Fortnite</title>
-    <desc lang="tr">Drop Enabled☑️ !drop Yeni Sezon BattlePass Fulleme İsi #unstoppable @fortnite @epicgames</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.riseonlinedede">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">✅ DROP ON✅UZUN YAYIN🔥SONTEKLİF 🔥</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.dostwedusman">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">TRIO PK DEVAMKE !knightpin !Cagey  !Youtube</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.salityandruil">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">|CARNAC| | Mage Pk || #AndruiLL EFFECT| |</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.jr3bel">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">STAR PK KADAR MS SERİSİ XD  #ATLAS  !atla 99.50 800 Cash @nttgame</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.fott1_">
-    <title lang="tr">Counter-Strike</title>
-    <desc lang="tr">💠GECELERİN YARGICI ONLİNE  💠❕donate  ❕zerolag   #işbirliğİ</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.dr4ugrz">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">&lt;ORACLE&gt;  karma PK !youtube</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.iamscb">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">!ÇEKİLİŞ  SCB GELİŞİYOR MU :O !atla 99.50 üzeri 400 KC KAZAN</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.yigitcaliskan">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">✅DROP ON✅YENİ SW GELİYOR! -RISE MOBILE-💕PRIEST GEÇİŞ 💕- !klasgame 99 atla kazan.🪂</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.penetrationbd">
-    <title lang="tr">Black Desert</title>
-    <desc lang="tr">Ruin vs Insep | İlk fight</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.frenzingdevil">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">[ATLAS] UCAN Spike xD  99.55 !ATLA 3200 KC KAZAN.. !BenHASRET</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.xjogu">
     <title lang="tr">Metin2</title>
     <desc lang="tr">%35 happy geldi Meleye Başladık     !pindirim</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.turkdostclan">
-    <title lang="tr">Call of Duty: Modern Warfare 4</title>
-    <desc lang="tr">🔴 [GER/TR] 🚨🛰️ WARZONE | Saison 1 Reloaded Oyunun Dengesini Değiştiriyor 🛡️🔥</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.zekkenbd">
-    <title lang="tr">AION 2</title>
-    <desc lang="tr">DROPLAR AKTİF!!!!&gt;&gt;+240k Assassin EU-NEZEKAN/IMPACT LEGION!!</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.xistiklalx">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">DROP ON - YENİ YENİ YENİ SUNUCULAR HAYIRLI OLSUN 15 OCAK 2027 xISTIKLALx</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.comeherews">
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.mukmir">
     <title lang="tr">Knight Online</title>
-    <desc lang="tr">Carnac Akşam pksı</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.anadolucaptain">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">Anadolu | Selamlarrrr   🔥 | #CARNAC (!lastelite)</desc>
+    <desc lang="tr">Runtime Error Hatası İçermeyen Yayın !sonteklif !mervanaykut | Knight Online</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.mdisec">
     <title lang="tr">Software and Game Development</title>
     <desc lang="tr">MDI LIVE. HACK THE PLANET !insta</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.smashhttv">
-    <title lang="tr">Fortnite</title>
-    <desc lang="tr">DROP AKTİF | 2400 VP ÇEKİLİŞŞŞŞŞŞŞ</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.elgunx">
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.celtasmucoria">
     <title lang="tr">Rise Online World</title>
-    <desc lang="tr">DROP ON ✔️ | 15 OCAK YENİ SERVERLAR GELİYOR  | MELE PK | GALANTİSSS</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.fierroby">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">👑 ◥ 2x DROP ON ◤  👑/15 OCAK da Yeni Sunucularla Sizlerleyiz.   / Asas ve Priest ile Chill pk  ! /  @Jacquelite / !item / !sistem</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.legendarytivi">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">Cracky -Away Ewil Farmı #oracle Çıtırın !insta !youtube #ORACLE</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.chefata">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">CARNAC  1st AFK  7/24  !üstündenevarFARM YAYINI   OYUNDAN KASTIKLARIMIZLA KARAKTERLERİMİZİ GELİŞTİRİYORUZ   #24 GÜN</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.gulergurkan">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">[ORACLE] NP Kasılacak, Akıl Sağlığı Feda Edilecek | Ronark Land’de Kaos Var  / ipsizGurkan / !donate / !romaelit</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.bludemre">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">💣LUNA / SERTBASS ARINMA GECESİ ON 💣 ⚔️ MELE PK ON  FARM⚔️ !blud YAZ 55.55 atla 1020 RC  Ateşle</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.cemilbatur">
-    <title lang="tr">Call of Duty: Warzone</title>
-    <desc lang="tr">🔴 Warzone Yeni Başlayanlar Rehberi: Soruların Canlı Cevaplanıyor | Türkçe | !yt !micup</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.scoobydurbi">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">RİSE ONLİNE MOBİLE PK FARM</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.yennish_">
-    <title lang="tr">World of Tanks</title>
-    <desc lang="tr">Şenlik Operasyonu Gün 3</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.bpswieb">
-    <title lang="tr">Ultima Online</title>
-    <desc lang="tr">✅World Of Sosaria Best TR Server Let&#x27;s Go</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.solospeedrun">
-    <title lang="tr">Arena Breakout: Infinite</title>
-    <desc lang="tr">SOLO BILLIONARE / 3X3 BİTTİ / 2.3B CASH / 2500 h / S7</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.forneus">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">ORACLE ONLİNEEE #  %99.50 üstü 800 KC @im4jose &lt; !josepazar !youtube !item @nttgame</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.blackburne_aoe">
-    <title lang="tr">Age of Empires III</title>
-    <desc lang="tr">1v1</desc>
+    <desc lang="tr">GELDİK GELDİK AKSİLİKLERDEN BİR KURTULAMADIK GİTTİ ✅3x DROP ONN✅%100 atla 1000TL KAZAN</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.turkogluu">
     <title lang="tr">Rise Online World</title>
     <desc lang="tr">GRANDMASTER 4 YOLCULUĞU I DROP ON  I  SELL MİNİ PC I  !atla  99(ABONELERE 97) !youtube !kick I YAYINI İZLE RC KAZAN</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.celtasmucoria">
-    <title lang="tr">Rise Online World</title>
-    <desc lang="tr">GELDİK GELDİK AKSİLİKLERDEN BİR KURTULAMADIK GİTTİ ✅3x DROP ONN✅%100 atla 1000TL KAZAN</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.tepeesk">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">[ORACLE] Human olduk I  80 cap gelsin artık @nttgame @romaelit</desc>
-  </programme>
   <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.benmelodi">
     <title lang="tr">World of Warcraft</title>
     <desc lang="tr">pazarpazarpazarpazarpazarpazarpazarpazarpazar</desc>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.revorboss">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.chemikant">
+  <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="twitch.blackdesert_tr">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
