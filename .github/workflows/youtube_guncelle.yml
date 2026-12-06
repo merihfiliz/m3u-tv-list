@@ -1,8 +1,6 @@
 name: YouTube ve Kick Yayinlarini Guncelle
 
 on:
-  schedule:
-    - cron: '*/15 * * * *' # Her 15 dakikada bir otomatik calisir
   push:
     paths:
       - 'kick_kanallar.txt'
