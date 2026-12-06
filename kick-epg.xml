@@ -316,7 +316,7 @@
     <display-name>Benmelodi</display-name>
   </channel>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.eray">
-    <title lang="tr">Rob Run</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">GENÇLERİM !wraith</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.wtcn">
@@ -361,7 +361,7 @@
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
-    <desc lang="tr">wipe devam</desc>
+    <desc lang="tr">AÇLIK</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.superior">
     <title lang="tr">Rob Run</title>
@@ -401,7 +401,7 @@
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Subathon 3.0 | 26+ Saat | !modpack</desc>
+    <desc lang="tr">Subathon 3.0 | 27+ Saat | !modpack</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Counter-Strike 2</title>
