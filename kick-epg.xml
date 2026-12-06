@@ -24,9 +24,6 @@
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
   </channel>
-  <channel id="kick.uthenera">
-    <display-name>Uthenera</display-name>
-  </channel>
   <channel id="kick.umurafann">
     <display-name>Umurafann</display-name>
   </channel>
@@ -180,6 +177,9 @@
   <channel id="kick.ilkerfirat">
     <display-name>Ilkerfirat</display-name>
   </channel>
+  <channel id="kick.uthenera">
+    <display-name>Uthenera</display-name>
+  </channel>
   <channel id="kick.rogueroleplays2">
     <display-name>Rogueroleplays2</display-name>
   </channel>
@@ -332,7 +332,7 @@
     <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">EA Sports FC 27</title>
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.miafitz">
@@ -346,10 +346,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.barisg">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.uthenera">
-    <title lang="tr">Teamfight Tactics</title>
-    <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.umurafann">
     <title lang="tr">Find The Needle</title>
@@ -552,6 +548,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.ilkerfirat">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.uthenera">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
