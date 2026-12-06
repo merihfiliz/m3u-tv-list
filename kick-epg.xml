@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
+  <channel id="kick.jahrein">
+    <display-name>Jahrein</display-name>
+  </channel>
   <channel id="kick.ebonivon">
     <display-name>Ebonivon</display-name>
   </channel>
@@ -20,9 +23,6 @@
   </channel>
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
-  </channel>
-  <channel id="kick.jahrein">
-    <display-name>Jahrein</display-name>
   </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
@@ -264,6 +264,10 @@
   <channel id="twitch.dostkayaoglu">
     <display-name>Dostkayaoglu</display-name>
   </channel>
+  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.jahrein">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">kaka pupusu | !5000 !bushido !pindirim</desc>
+  </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.ebonivon">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Yayın açıp kapatan adam</desc>
@@ -292,10 +296,6 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">İŞ KADINI
 | 🧁 !dc !insta !mobil</desc>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.jahrein">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kick.rraenee">
     <title lang="tr">Çevrimdışı</title>
