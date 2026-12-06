@@ -144,9 +144,6 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
-  <channel id="twitch.poinemaia">
-    <display-name>Poinemaia</display-name>
-  </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
   </channel>
@@ -200,6 +197,9 @@
   </channel>
   <channel id="twitch.domenicowaccoo">
     <display-name>Domenicowaccoo</display-name>
+  </channel>
+  <channel id="twitch.poinemaia">
+    <display-name>Poinemaia</display-name>
   </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
@@ -456,10 +456,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.poinemaia">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">KOXPER AVI! LUNA !  🔥 !sonteklif</desc>
-  </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -529,6 +525,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.domenicowaccoo">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="twitch.poinemaia">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
