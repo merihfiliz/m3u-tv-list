@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.eray">
-    <display-name>Eray</display-name>
-  </channel>
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
   </channel>
@@ -20,6 +17,9 @@
   </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
+  </channel>
+  <channel id="kick.eray">
+    <display-name>Eray</display-name>
   </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
@@ -264,10 +264,6 @@
   <channel id="twitch.dostkayaoglu">
     <display-name>Dostkayaoglu</display-name>
   </channel>
-  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.eray">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">olay yok !wraith</desc>
-  </programme>
   <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.mithrain">
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">VICE CITY | 60 FPS | DLSS 5 !insta</desc>
@@ -289,6 +285,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.rraenee">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="kick.eray">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
