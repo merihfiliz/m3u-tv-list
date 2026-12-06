@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.mithrain">
-    <display-name>Mithrain</display-name>
-  </channel>
   <channel id="kick.nemesis">
     <display-name>Nemesis</display-name>
   </channel>
@@ -41,6 +38,9 @@
   </channel>
   <channel id="kick.kendinemuzisyen">
     <display-name>Kendinemuzisyen</display-name>
+  </channel>
+  <channel id="kick.mithrain">
+    <display-name>Mithrain</display-name>
   </channel>
   <channel id="kick.zeon">
     <display-name>Zeon</display-name>
@@ -264,10 +264,6 @@
   <channel id="twitch.dostkayaoglu">
     <display-name>Dostkayaoglu</display-name>
   </channel>
-  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="kick.mithrain">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">VICE CITY | 60 FPS | DLSS 5 !insta</desc>
-  </programme>
   <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="kick.nemesis">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
@@ -317,6 +313,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="kick.kendinemuzisyen">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="kick.mithrain">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
