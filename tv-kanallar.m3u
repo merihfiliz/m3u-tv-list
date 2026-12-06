@@ -29,9 +29,9 @@ https://d39azd0vpxfn6x.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 https://linear-1068.frequency.stream/mt/freelivesports/1068/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT.BELGESEL.HD.tr" tvg-name="TRT Belgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Favoriler",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Cine 1 TV" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cine-1-tr.png" group-title="Favoriler",Cine 1 TV
+#EXTINF:-1 tvg-id="" tvg-name="Cine 1 TV" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/cine1loogo.png" group-title="Favoriler",Cine 1 TV
 http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="EUROSPORT.1.HD.tr" tvg-name="Eurosport 1 Türkiye" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/cine1loogo.png" group-title="Favoriler",Eurosport 1 Türkiye
+#EXTINF:-1 tvg-id="EUROSPORT.1.HD.tr" tvg-name="Eurosport 1 Türkiye" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/eurosport-hd-live-seeklogo.png" group-title="Favoriler",Eurosport 1 Türkiye
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:-1 tvg-id="TRT1.HD.tr" tvg-name="TRT 1" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/TRT_1_HD_kurumsal_logo_2012-2021.png" group-title="Favoriler",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
