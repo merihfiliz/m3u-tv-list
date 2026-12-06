@@ -3,9 +3,6 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.levo">
-    <display-name>Levo</display-name>
-  </channel>
   <channel id="kick.berkriptepe">
     <display-name>Berkriptepe</display-name>
   </channel>
@@ -101,6 +98,9 @@
   </channel>
   <channel id="kick.tenekekafalar">
     <display-name>Tenekekafalar</display-name>
+  </channel>
+  <channel id="kick.levo">
+    <display-name>Levo</display-name>
   </channel>
   <channel id="kick.naruto">
     <display-name>Naruto</display-name>
@@ -268,10 +268,6 @@
     <title lang="tr">IRL</title>
     <desc lang="tr">URLA&#x27;DA PADEL (´｡•᎑•`)っ💕SUBATHON💕 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261206100000 +0000" stop="20261206120000 +0000" channel="kick.levo">
-    <title lang="tr">Teamfight Tactics</title>
-    <desc lang="tr">İYİ PAZARLARR TFT SONRASI KNIGHTTT !Klasgame</desc>
-  </programme>
   <programme start="20261206100000 +0000" stop="20261206120000 +0000" channel="kick.berkriptepe">
     <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">Aurora vs Na&#x27;Vi 🍁!caser !çekiliş !komutlar</desc>
@@ -397,6 +393,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206100000 +0000" stop="20261206120000 +0000" channel="kick.tenekekafalar">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206120000 +0000" channel="kick.levo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
