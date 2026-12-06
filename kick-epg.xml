@@ -60,9 +60,6 @@
   <channel id="kick.zetsu">
     <display-name>Zetsu</display-name>
   </channel>
-  <channel id="kick.rhaned">
-    <display-name>Rhaned</display-name>
-  </channel>
   <channel id="kick.xs707">
     <display-name>Xs707</display-name>
   </channel>
@@ -243,6 +240,9 @@
   <channel id="kick.exee">
     <display-name>Exee</display-name>
   </channel>
+  <channel id="kick.rhaned">
+    <display-name>Rhaned</display-name>
+  </channel>
   <channel id="kick.wasabi">
     <display-name>Wasabi</display-name>
   </channel>
@@ -316,7 +316,7 @@
     <display-name>Turkogluu</display-name>
   </channel>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.eray">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Rob Run</title>
     <desc lang="tr">GENÇLERİM !wraith</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.wtcn">
@@ -332,7 +332,7 @@
     <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.miafitz">
@@ -352,7 +352,7 @@
     <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.umurafann">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Find The Needle</title>
     <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.hazretiyasuo">
@@ -392,12 +392,8 @@
     <desc lang="tr">Subay Daniel Cooper - Akademi #1 | EightbornV | !svkomutlar !insta !hawk</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zetsu">
-    <title lang="tr">Black Desert Online</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.rhaned">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">ŞEHİR DIŞI SON YAYIN ve İLLEGALE GİRİŞ | İdris Yılmaz | EightbornV !bağış !yt !insta !dc</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.xs707">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -420,7 +416,7 @@
     <desc lang="tr">SUBATHON 14. GÜN 345. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.galacimbom">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">EA Sports FC 27</title>
     <desc lang="tr">Galatasaray hedef 27</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.berkanlol">
@@ -636,6 +632,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.exee">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.rhaned">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
