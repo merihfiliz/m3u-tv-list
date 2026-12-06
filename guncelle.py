@@ -162,7 +162,7 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = [
                 "yt-dlp",
                 "--no-warnings",
-                "--extractor-args", "youtube:player_client=tv_embedded,web",
+                "--extractor-args", "youtube:player_client=default,web_safari",
                 "-f", "best[height<=720][protocol*=m3u8]/best[protocol*=m3u8]/best",
                 "-g"
             ]
