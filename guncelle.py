@@ -170,7 +170,7 @@ def youtube_hls_cek(yt_url):
         api_key = key_match.group(1) if key_match else ""
         visitor_data = vis_match.group(1) if vis_match else ""
 
-        api_url = f"https://youtube.com{api_key}&prettyPrint=false" if api_key else "https://youtube.com"
+        api_url = f"https://www.youtube.com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
         
         client_ctx = {
             "clientName": "IOS",
