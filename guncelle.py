@@ -162,9 +162,11 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = [
                 "yt-dlp",
                 "--no-warnings",
+                "--remote-components", "ejs:github",
                 "-f", "b[height<=720]/b/best",
                 "-g"
             ]
+            
             if os.path.exists("cookies.txt") and os.path.getsize("cookies.txt") > 10:
                 komut.extend(["--cookies", "cookies.txt"])
             komut.append(url)
