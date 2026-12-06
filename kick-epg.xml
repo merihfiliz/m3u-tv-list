@@ -6,6 +6,9 @@
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
+  <channel id="kick.berkriptepe">
+    <display-name>Berkriptepe</display-name>
+  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -116,9 +119,6 @@
   </channel>
   <channel id="kick.nyx">
     <display-name>Nyx</display-name>
-  </channel>
-  <channel id="kick.berkriptepe">
-    <display-name>Berkriptepe</display-name>
   </channel>
   <channel id="kick.unlost">
     <display-name>Unlost</display-name>
@@ -272,6 +272,10 @@
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">İYİ PAZARLARR TFT SONRASI KNIGHTTT !Klasgame</desc>
   </programme>
+  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="kick.berkriptepe">
+    <title lang="tr">Counter-Strike 2</title>
+    <desc lang="tr">Aurora vs Na&#x27;Vi 🍁!caser !çekiliş !komutlar</desc>
+  </programme>
   <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -417,10 +421,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="kick.nyx">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="kick.berkriptepe">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
