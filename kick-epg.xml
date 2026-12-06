@@ -147,6 +147,9 @@
   <channel id="twitch.yaheljr">
     <display-name>Yaheljr</display-name>
   </channel>
+  <channel id="twitch.serboz">
+    <display-name>Serboz</display-name>
+  </channel>
   <channel id="twitch.se7en">
     <display-name>Se7en</display-name>
   </channel>
@@ -206,9 +209,6 @@
   </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
-  </channel>
-  <channel id="twitch.serboz">
-    <display-name>Serboz</display-name>
   </channel>
   <channel id="twitch.zeitzquin">
     <display-name>Zeitzquin</display-name>
@@ -461,6 +461,10 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">💎CARNAC TOZ VE BUSS YARDIMLA$MASI💎CITIR UPGRADE- TAKI CEVIRME -BUY W.E0 - HADI ARTIK +9 ACILSIN BABAAAAAAAAAAAAAAAAAA</desc>
   </programme>
+  <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.serboz">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">OÇKU PK &amp;  Sell 8 Hepa&#x27;s Exp Raptor  !knightpin | !cagey</desc>
+  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.se7en">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">YILBAŞI ÖZEL 180.000₺ ÇEKİLİŞ İÇİN !ödül🔥mage kasıyoruz (asas duracak!)🔥!knightpin !cagey !atom !pazar !ucuzagb [#628]</desc>
@@ -538,10 +542,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.pwnage">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="twitch.serboz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
