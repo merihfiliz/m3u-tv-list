@@ -69,9 +69,6 @@
   <channel id="kick.egoistpati">
     <display-name>Egoistpati</display-name>
   </channel>
-  <channel id="kick.arthasfyre">
-    <display-name>Arthasfyre</display-name>
-  </channel>
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
@@ -80,9 +77,6 @@
   </channel>
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
-  </channel>
-  <channel id="kick.cigdemt">
-    <display-name>Cigdemt</display-name>
   </channel>
   <channel id="kick.kairingg">
     <display-name>Kairingg</display-name>
@@ -249,6 +243,9 @@
   <channel id="kick.burakoyunda">
     <display-name>Burakoyunda</display-name>
   </channel>
+  <channel id="kick.arthasfyre">
+    <display-name>Arthasfyre</display-name>
+  </channel>
   <channel id="kick.ariamona">
     <display-name>Ariamona</display-name>
   </channel>
@@ -272,6 +269,9 @@
   </channel>
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
+  </channel>
+  <channel id="kick.cigdemt">
+    <display-name>Cigdemt</display-name>
   </channel>
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
@@ -360,11 +360,11 @@
     <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR w/ @16arbey | !bağış !cm</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.nuriben">
-    <title lang="tr">VALORANT</title>
+    <title lang="tr">Knight Online</title>
     <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zehragn">
-    <title lang="tr">No Asteroids</title>
+    <title lang="tr">Fall Guys</title>
     <desc lang="tr">düzenli yayıncı !social</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.armutlol">
@@ -407,10 +407,6 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">;))) - EightbornV - Nick Jefferson  #EightbornV</desc>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.arthasfyre">
-    <title lang="tr">Garry&#x27;s Mod</title>
-    <desc lang="tr">napacagimi bilmiyorum</desc>
-  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">SUBATHON 14. GÜN 345. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
@@ -422,10 +418,6 @@
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.berkanlol">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">EUW CHALLENGER 3508 LP RANK 18 STUCK - HEP DENEDİN HEP YENİLDİN OLSUN YİNE DENE YİNE YENİL BU SEFER DAHA İYİ YENİL.</desc>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.cigdemt">
-    <title lang="tr">League of Legends</title>
-    <desc lang="tr">EEE GEL ♥  !wraith</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.kairingg">
     <title lang="tr">League of Legends</title>
@@ -444,7 +436,7 @@
     <desc lang="tr">Naruto RP /  Jounin #2</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Just Sleeping</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">Subathon 3.0 | 24+ Saat | !modpack</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.samsunpeek">
@@ -452,7 +444,7 @@
     <desc lang="tr">Abi SAMSUNLU Musun? ❗Blerp ❗donate ❗abone</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Nuclear Nightmare</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.lordtoro">
@@ -647,6 +639,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.arthasfyre">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.ariamona">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -676,6 +672,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.candystack">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.cigdemt">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
