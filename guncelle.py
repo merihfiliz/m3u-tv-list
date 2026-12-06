@@ -146,19 +146,16 @@ def epg_tasarruf_suz(hedef_idler):
 # 1. YOUTUBE KANALLARI (Dogrudan YouTube iOS API -> HLS M3U8)
 def youtube_hls_cek(yt_url):
     try:
-        # Kanal sayfasindan canli video ID'sini bul
         req_page = urllib.request.Request(
             yt_url,
             headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
         )
         page_html = urllib.request.urlopen(req_page, timeout=15).read().decode("utf-8", errors="ignore")
         
-        # Sayfa icinde dogrudan hlsManifestUrl varsa al
         hls_match = re.search(r'"hlsManifestUrl"\s*:\s*"([^"]+)"', page_html)
         if hls_match:
             return hls_match.group(1).replace("\\u0026", "&").replace("\\/", "/")
 
-        # Yoksa videoId bulup iOS Innertube API'ye sor
         vid_match = re.search(r'"videoId"\s*:\s*"([a-zA-Z0-9_-]{11})"', page_html)
         if not vid_match:
             return None
@@ -169,11 +166,11 @@ def youtube_hls_cek(yt_url):
             "context": {
                 "client": {
                     "clientName": "IOS",
-                    "clientVersion": "19.29.1",
+                    "clientVersion": "20.10.4",
                     "deviceMake": "Apple",
                     "deviceModel": "iPhone16,2",
                     "osName": "iPhone",
-                    "osVersion": "17.5.1.21F90",
+                    "osVersion": "18.3.2.22D82",
                     "hl": "tr",
                     "gl": "TR"
                 }
@@ -186,7 +183,9 @@ def youtube_hls_cek(yt_url):
             data=payload,
             headers={
                 "Content-Type": "application/json",
-                "User-Agent": "com.google.ios.youtube/19.29.1 (iPhone16,2; U; CPU iOS 17_5_1 like Mac OS X)"
+                "User-Agent": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X)",
+                "X-YouTube-Client-Name": "5",
+                "X-YouTube-Client-Version": "20.10.4"
             }
         )
         api_res = json.loads(urllib.request.urlopen(req_api, timeout=15).read().decode("utf-8"))
@@ -219,7 +218,6 @@ if os.path.exists("youtube_kanallar.txt"):
                 f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
                 f'{aktif_yt}'
             )
-
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
