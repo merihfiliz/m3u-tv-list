@@ -60,9 +60,6 @@
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
   </channel>
-  <channel id="kick.10000days">
-    <display-name>10000days</display-name>
-  </channel>
   <channel id="kick.zetsu">
     <display-name>Zetsu</display-name>
   </channel>
@@ -240,6 +237,9 @@
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
+  <channel id="kick.10000days">
+    <display-name>10000days</display-name>
+  </channel>
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
   </channel>
@@ -395,10 +395,6 @@
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Subay Daniel Cooper - Akademi #1 | EightbornV | !svkomutlar !insta !hawk</desc>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.10000days">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">UZUN GTA 6 YAYINI! | İstanbul PUBG etkinliği &gt;&gt; !etkinlik | PUBG YARIN | !destek | insta: 10000days</desc>
-  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.zetsu">
     <title lang="tr">Black Desert Online</title>
     <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
@@ -417,7 +413,7 @@
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Chatting</title>
-    <desc lang="tr">ARTHUR MORGAN BENİM LAN! - SUBATHON | +171 | !dc !ig</desc>
+    <desc lang="tr">BİTMİYOR! - SUBATHON | +171 | !dc !ig</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.egoistpati">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -632,6 +628,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.eldorinaa">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.10000days">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
