@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.eray">
-    <display-name>Eray</display-name>
-  </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
@@ -83,6 +80,9 @@
   </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
+  </channel>
+  <channel id="kick.eray">
+    <display-name>Eray</display-name>
   </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
@@ -315,10 +315,6 @@
   <channel id="twitch.benmelodi">
     <display-name>Benmelodi</display-name>
   </channel>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.eray">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">GENÇLERİM !wraith</desc>
-  </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.wtcn">
     <title lang="tr">Hunger</title>
     <desc lang="tr">Hastasına yayın | !pindirim !okxtr !wraith</desc>
@@ -424,6 +420,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.rraenee">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.eray">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
