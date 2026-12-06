@@ -144,6 +144,9 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
+  <channel id="twitch.serboz">
+    <display-name>Serboz</display-name>
+  </channel>
   <channel id="twitch.elraenn">
     <display-name>Elraenn</display-name>
   </channel>
@@ -203,9 +206,6 @@
   </channel>
   <channel id="twitch.pwnage">
     <display-name>Pwnage</display-name>
-  </channel>
-  <channel id="twitch.serboz">
-    <display-name>Serboz</display-name>
   </channel>
   <channel id="twitch.se7en">
     <display-name>Se7en</display-name>
@@ -456,6 +456,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="twitch.serboz">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">Sell 8 Hepa&#x27;s Exp Raptor &amp; PAZAR BOŞLAMASI  !knightpin | !cagey</desc>
+  </programme>
   <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="twitch.elraenn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -533,10 +537,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="twitch.pwnage">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="twitch.serboz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
