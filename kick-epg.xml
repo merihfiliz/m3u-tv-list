@@ -48,9 +48,6 @@
   <channel id="kick.zetsu">
     <display-name>Zetsu</display-name>
   </channel>
-  <channel id="kick.xs707">
-    <display-name>Xs707</display-name>
-  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -228,6 +225,9 @@
   <channel id="kick.rhaned">
     <display-name>Rhaned</display-name>
   </channel>
+  <channel id="kick.xs707">
+    <display-name>Xs707</display-name>
+  </channel>
   <channel id="kick.wasabi">
     <display-name>Wasabi</display-name>
   </channel>
@@ -332,7 +332,7 @@
     <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">EA Sports FC 27</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.miafitz">
@@ -357,14 +357,14 @@
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.nuriben">
     <title lang="tr">Knight Online</title>
-    <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame @Hype @noeldayi @HolyThoth @SiyahTekelPosedi</desc>
+    <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame @Hype @noeldayi @SiyahTekelPosedi</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.armutlol">
     <title lang="tr">Rob Run</title>
     <desc lang="tr">ŞİŞİKLORD</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.sizophren">
-    <title lang="tr">Rob Run</title>
+    <title lang="tr">Hunger</title>
     <desc lang="tr">wipe devam</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.superior">
@@ -378,10 +378,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.zetsu">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.xs707">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">tüh ya ülke takımı gol yemiş | DaddyRP #7 || !sv !pvp</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.maxmarine">
     <title lang="tr">Safari-TV</title>
@@ -616,6 +612,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.rhaned">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.xs707">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
