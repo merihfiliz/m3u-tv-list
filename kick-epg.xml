@@ -27,9 +27,6 @@
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
   </channel>
-  <channel id="kick.ilkerfirat">
-    <display-name>Ilkerfirat</display-name>
-  </channel>
   <channel id="kick.uthenera">
     <display-name>Uthenera</display-name>
   </channel>
@@ -222,6 +219,9 @@
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
+  <channel id="kick.ilkerfirat">
+    <display-name>Ilkerfirat</display-name>
+  </channel>
   <channel id="kick.rogueroleplays2">
     <display-name>Rogueroleplays2</display-name>
   </channel>
@@ -351,10 +351,6 @@
     <title lang="tr">PUBG Mobile</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.ilkerfirat">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">EFSANE TROLLER | !blerp !mayapin</desc>
-  </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.uthenera">
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
@@ -368,7 +364,7 @@
     <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR w/ @16arbey | !bağış !cm</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.nuriben">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">VALORANT</title>
     <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.zehragn">
@@ -393,7 +389,7 @@
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.prensesperver">
     <title lang="tr">Teamfight Tactics</title>
-    <desc lang="tr">KASIM ABİ ve 4MAMİ ile ÖĞRENİCİ TFT @HolyThoth | !boxboxbootcamp !wraith !bynogame</desc>
+    <desc lang="tr">KASIM ABİ  ile ÖĞRENİCİ TFT | !boxboxbootcamp !wraith !bynogame</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.khonus">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -420,7 +416,7 @@
     <desc lang="tr">tüh ya ülke takımı gol yemiş | DaddyRP #7 || !sv !pvp</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.maxmarine">
-    <title lang="tr">Red Dead Redemption II</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">ARTHUR MORGAN BENİM LAN! - SUBATHON | +171 | !dc !ig</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.egoistpati">
@@ -608,6 +604,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.cansupadre">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="kick.ilkerfirat">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
