@@ -18,9 +18,6 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.grimnax">
-    <display-name>Grimnax</display-name>
-  </channel>
   <channel id="kick.closer">
     <display-name>Closer</display-name>
   </channel>
@@ -63,9 +60,6 @@
   <channel id="kick.zetsu">
     <display-name>Zetsu</display-name>
   </channel>
-  <channel id="kick.zald">
-    <display-name>Zald</display-name>
-  </channel>
   <channel id="kick.rhaned">
     <display-name>Rhaned</display-name>
   </channel>
@@ -80,9 +74,6 @@
   </channel>
   <channel id="kick.arthasfyre">
     <display-name>Arthasfyre</display-name>
-  </channel>
-  <channel id="kick.tedy">
-    <display-name>Tedy</display-name>
   </channel>
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
@@ -177,6 +168,9 @@
   <channel id="kick.kemalcanparlak">
     <display-name>Kemalcanparlak</display-name>
   </channel>
+  <channel id="kick.grimnax">
+    <display-name>Grimnax</display-name>
+  </channel>
   <channel id="kick.eastergamers">
     <display-name>Eastergamers</display-name>
   </channel>
@@ -243,6 +237,9 @@
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
   </channel>
+  <channel id="kick.zald">
+    <display-name>Zald</display-name>
+  </channel>
   <channel id="kick.exee">
     <display-name>Exee</display-name>
   </channel>
@@ -254,6 +251,9 @@
   </channel>
   <channel id="kick.ariamona">
     <display-name>Ariamona</display-name>
+  </channel>
+  <channel id="kick.tedy">
+    <display-name>Tedy</display-name>
   </channel>
   <channel id="kick.atakanbaha">
     <display-name>Atakanbaha</display-name>
@@ -339,13 +339,9 @@
     <title lang="tr">VALORANT</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 +53 SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.grimnax">
-    <title lang="tr">Minecraft</title>
-    <desc lang="tr">Modpack: ATM9 Expert</desc>
-  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.closer">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">GTA VI - Chapter 2 (%24) - !pinpirik</desc>
+    <title lang="tr">League of Legends</title>
+    <desc lang="tr">gece lolü</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.barisg">
     <title lang="tr">PUBG Mobile</title>
@@ -356,11 +352,11 @@
     <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.umurafann">
-    <title lang="tr">Find The Needle</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.hazretiyasuo">
-    <title lang="tr">League of Legends</title>
+    <title lang="tr">Games + Demos</title>
     <desc lang="tr">LOL DEMİRDE EĞLENCELİDİR w/ @16arbey | !bağış !cm</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.nuriben">
@@ -399,10 +395,6 @@
     <title lang="tr">Black Desert Online</title>
     <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zald">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">saaa  !insta !pinpirik</desc>
-  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.rhaned">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">ŞEHİR DIŞI SON YAYIN ve İLLEGALE GİRİŞ | İdris Yılmaz | EightbornV !bağış !yt !insta !dc</desc>
@@ -422,10 +414,6 @@
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.arthasfyre">
     <title lang="tr">Garry&#x27;s Mod</title>
     <desc lang="tr">napacagimi bilmiyorum</desc>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.tedy">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">YAKŞAMLAR - ETS EFKAR GECEYE DOĞRU !insta</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
@@ -551,6 +539,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.grimnax">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.eastergamers">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -639,6 +631,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.zald">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.exee">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -652,6 +648,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.ariamona">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="kick.tedy">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
