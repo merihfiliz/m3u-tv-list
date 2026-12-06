@@ -21,6 +21,9 @@
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
+  <channel id="kick.closer">
+    <display-name>Closer</display-name>
+  </channel>
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
@@ -107,9 +110,6 @@
   </channel>
   <channel id="kick.holyphoenix">
     <display-name>Holyphoenix</display-name>
-  </channel>
-  <channel id="kick.closer">
-    <display-name>Closer</display-name>
   </channel>
   <channel id="kick.armut">
     <display-name>Armut</display-name>
@@ -292,6 +292,10 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">O ANVİL BURAYA GELECEK ! PELERİN UZATTIK LEVO ASAS LUNA !Klasgame</desc>
   </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.closer">
+    <title lang="tr">Grand Theft Auto VI (GTA)</title>
+    <desc lang="tr">GTA VI - Chapter 1 (%17) - !pinpirik</desc>
+  </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.cansupadre">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">İŞ KADINI
@@ -406,10 +410,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.holyphoenix">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="kick.closer">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
