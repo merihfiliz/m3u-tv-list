@@ -162,8 +162,7 @@ if os.path.exists("youtube_kanallar.txt"):
             komut = [
                 "yt-dlp",
                 "--no-warnings",
-                "--extractor-args", "youtube:player_client=default,web_safari",
-                "-f", "best[height<=720][protocol*=m3u8]/best[protocol*=m3u8]/best",
+                "-f", "b[height<=720]/b/best",
                 "-g"
             ]
             if os.path.exists("cookies.txt") and os.path.getsize("cookies.txt") > 10:
