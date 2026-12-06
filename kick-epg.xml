@@ -27,9 +27,6 @@
   <channel id="kick.nuriben">
     <display-name>Nuriben</display-name>
   </channel>
-  <channel id="kick.armutlol">
-    <display-name>Armutlol</display-name>
-  </channel>
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
   </channel>
@@ -62,9 +59,6 @@
   </channel>
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
-  </channel>
-  <channel id="kick.samsunpeek">
-    <display-name>Samsunpeek</display-name>
   </channel>
   <channel id="kick.oscoliat">
     <display-name>Oscoliat</display-name>
@@ -192,6 +186,9 @@
   <channel id="kick.zehragn">
     <display-name>Zehragn</display-name>
   </channel>
+  <channel id="kick.armutlol">
+    <display-name>Armutlol</display-name>
+  </channel>
   <channel id="kick.shrbrk">
     <display-name>Shrbrk</display-name>
   </channel>
@@ -279,6 +276,9 @@
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
   </channel>
+  <channel id="kick.samsunpeek">
+    <display-name>Samsunpeek</display-name>
+  </channel>
   <channel id="kick.iamlegendko">
     <display-name>Iamlegendko</display-name>
   </channel>
@@ -351,10 +351,6 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame @Hype @noeldayi @SiyahTekelPosedi</desc>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.armutlol">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">ŞİŞİKLORD</desc>
-  </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
     <desc lang="tr">AÇLIK</desc>
@@ -398,10 +394,6 @@
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Subathon 3.0 | 27+ Saat | !modpack</desc>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.samsunpeek">
-    <title lang="tr">Counter-Strike 2</title>
-    <desc lang="tr">Abi SAMSUNLU Musun? ❗Blerp ❗donate ❗abone</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.oscoliat">
     <title lang="tr">Games + Demos</title>
@@ -571,6 +563,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.armutlol">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.shrbrk">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -684,6 +680,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.armuttv">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
