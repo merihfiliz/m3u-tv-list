@@ -15,9 +15,6 @@
   <channel id="kick.uthenera">
     <display-name>Uthenera</display-name>
   </channel>
-  <channel id="kick.momoreiss">
-    <display-name>Momoreiss</display-name>
-  </channel>
   <channel id="kick.armutlol">
     <display-name>Armutlol</display-name>
   </channel>
@@ -56,6 +53,9 @@
   </channel>
   <channel id="kick.samsunpeek">
     <display-name>Samsunpeek</display-name>
+  </channel>
+  <channel id="kick.iamlegendko">
+    <display-name>Iamlegendko</display-name>
   </channel>
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
@@ -183,6 +183,9 @@
   <channel id="kick.hazretiyasuo">
     <display-name>Hazretiyasuo</display-name>
   </channel>
+  <channel id="kick.momoreiss">
+    <display-name>Momoreiss</display-name>
+  </channel>
   <channel id="kick.nuriben">
     <display-name>Nuriben</display-name>
   </channel>
@@ -279,9 +282,6 @@
   <channel id="kick.oscoliat">
     <display-name>Oscoliat</display-name>
   </channel>
-  <channel id="kick.iamlegendko">
-    <display-name>Iamlegendko</display-name>
-  </channel>
   <channel id="kick.lordtoro">
     <display-name>Lordtoro</display-name>
   </channel>
@@ -335,10 +335,6 @@
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">En iyi set diyolar✅BAŞLADI BİZİM MESAİ✅Uthenera ile sağ sol, akşam kuşağının en vazgeçilmez yayını✅ONLY POSITIVE VIBES✅</desc>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.momoreiss">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">ÖDÜLLÜ GTA VI YAYINI!</desc>
-  </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.armutlol">
     <title lang="tr">Rob Run</title>
     <desc lang="tr">ŞİŞİKLORD DAY 2 KLAN SAVAŞLARI</desc>
@@ -361,7 +357,7 @@
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Chatting</title>
-    <desc lang="tr">KULEDEN DÖNEN VAR! - SUBATHON | +191| !dc !ig</desc>
+    <desc lang="tr">KULEDEN DÖNEN VAR! - SUBATHON | +191 | !dc !ig</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.ariamona">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -390,6 +386,10 @@
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">makarayız abi❗Blerp ❗donate ❗abone</desc>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.iamlegendko">
+    <title lang="tr">Knight Online</title>
+    <desc lang="tr">SADECE FARMERMİ KESİYORSUN KANKA  !item !insta !meslek !np</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.zheeckk">
     <title lang="tr">Counter-Strike 2</title>
@@ -559,6 +559,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.momoreiss">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.nuriben">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -684,10 +688,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.iamlegendko">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
