@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.wtcn">
-    <display-name>Wtcn</display-name>
-  </channel>
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
@@ -26,6 +23,9 @@
   </channel>
   <channel id="kick.eray">
     <display-name>Eray</display-name>
+  </channel>
+  <channel id="kick.wtcn">
+    <display-name>Wtcn</display-name>
   </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
@@ -315,16 +315,12 @@
   <channel id="twitch.benmelodi">
     <display-name>Benmelodi</display-name>
   </channel>
-  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.wtcn">
-    <title lang="tr">Hunger</title>
-    <desc lang="tr">Hastasına yayın | !pindirim !okxtr !wraith</desc>
-  </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.miafitz">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 59+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.sizophren">
-    <title lang="tr">Hunger</title>
+    <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">AÇLIK</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.maxmarine">
@@ -348,6 +344,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.eray">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.wtcn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
