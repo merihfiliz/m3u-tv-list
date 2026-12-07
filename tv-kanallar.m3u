@@ -13,11 +13,11 @@ https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=8b65nnyxpdwm&a
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="BEYAZ.TV.HD.tr" tvg-name="Beyaz TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png" group-title="Favoriler",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-#EXTINF:-1 tvg-id="SİNEMA.1002.tr" tvg-name="Sinema 1" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/logo.png" group-title="Favoriler",Sinema 1
+#EXTINF:-1 tvg-id="SİNEMA.1002.tr" tvg-name="Sinema 1" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/SDM-ORJ.png" group-title="Favoriler",Sinema 1
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Cine5.tr" tvg-name="Cine 5" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/0/04/20121021184707%21Cine5_logosu.png" group-title="Favoriler",Cine 5
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BiKanal.tr" tvg-name="Bi Kanal" tvg-logo="https://www.bikanal.com/assets/img/logo.png" group-title="Favoriler",Bi Kanal
+#EXTINF:-1 tvg-id="BiKanal.tr" tvg-name="Bi Kanal" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Favoriler",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 #EXTINF:-1 tvg-id="FX.HD.tr" tvg-name="FX" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/fx-seeklogo.png" group-title="Favoriler",FX
 https://saran-live.ercdn.net/fx/index.m3u8
