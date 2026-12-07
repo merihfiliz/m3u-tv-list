@@ -21,14 +21,14 @@
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
   </channel>
+  <channel id="kick.funkefal">
+    <display-name>Funkefal</display-name>
+  </channel>
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
   </channel>
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
-  </channel>
-  <channel id="kick.iamlegendko">
-    <display-name>Iamlegendko</display-name>
   </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
@@ -258,9 +258,6 @@
   <channel id="kick.kairingg">
     <display-name>Kairingg</display-name>
   </channel>
-  <channel id="kick.funkefal">
-    <display-name>Funkefal</display-name>
-  </channel>
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
@@ -275,6 +272,9 @@
   </channel>
   <channel id="kick.oscoliat">
     <display-name>Oscoliat</display-name>
+  </channel>
+  <channel id="kick.iamlegendko">
+    <display-name>Iamlegendko</display-name>
   </channel>
   <channel id="kick.lordtoro">
     <display-name>Lordtoro</display-name>
@@ -321,7 +321,7 @@
   </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.levo">
     <title lang="tr">Knight Online</title>
-    <desc lang="tr">SAVAŞŞŞ ZAMANIII !Klasgame</desc>
+    <desc lang="tr">İSKENDER FARMI ATIYORUZ !Klasgame</desc>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.armutlol">
     <title lang="tr">Rob Run</title>
@@ -343,6 +343,10 @@
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">GTA VI DROPLAR AKTİF  | !sub !dc !donate !insta</desc>
   </programme>
+  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.funkefal">
+    <title lang="tr">Dota 2</title>
+    <desc lang="tr">Baban karisik que w/ @thetoxicparty @YasirAbi @Jahrein</desc>
+  </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Cause 3</title>
     <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
@@ -350,10 +354,6 @@
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.armuttv">
     <title lang="tr">Hunger</title>
     <desc lang="tr">Biraz HUNGER sonra ROBRUN =&gt; insta : ahmettanik</desc>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.iamlegendko">
-    <title lang="tr">Knight Online</title>
-    <desc lang="tr">ŞANLI ORACLE  !item !insta !meslek !np</desc>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -659,10 +659,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.funkefal">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.roostervp">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -680,6 +676,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.oscoliat">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="kick.iamlegendko">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
