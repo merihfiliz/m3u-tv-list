@@ -146,7 +146,7 @@ def epg_tasarruf_suz(hedef_idler):
 import hashlib
 import time
 
-# 1. YOUTUBE KANALLARI (Dinamik API Key + Cookies + SAPISIDHASH -> HLS M3U8)
+# 1. YOUTUBE KANALLARI (TVHTML5 Client + Cookies + SAPISIDHASH -> HLS M3U8)
 def youtube_hls_cek(yt_url):
     try:
         cookie_str = ""
@@ -198,8 +198,8 @@ def youtube_hls_cek(yt_url):
         api_url = f"https://www.youtube.com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
         
         client_ctx = {
-            "clientName": "WEB",
-            "clientVersion": "2.20261201.01.00",
+            "clientName": "TVHTML5",
+            "clientVersion": "7.20261201.19.00",
             "hl": "tr",
             "gl": "TR"
         }
@@ -214,8 +214,9 @@ def youtube_hls_cek(yt_url):
 
         api_headers = dict(base_headers)
         api_headers["Content-Type"] = "application/json"
-        api_headers["X-YouTube-Client-Name"] = "1"
-        api_headers["X-YouTube-Client-Version"] = "2.20261201.01.00"
+        api_headers["User-Agent"] = "Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 (KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36"
+        api_headers["X-YouTube-Client-Name"] = "7"
+        api_headers["X-YouTube-Client-Version"] = "7.20261201.19.00"
         if visitor_data:
             api_headers["X-Goog-Visitor-Id"] = visitor_data
 
