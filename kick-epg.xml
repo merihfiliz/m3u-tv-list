@@ -15,8 +15,8 @@
   <channel id="kick.armutlol">
     <display-name>Armutlol</display-name>
   </channel>
-  <channel id="kick.eldorinaa">
-    <display-name>Eldorinaa</display-name>
+  <channel id="kick.prensesperver">
+    <display-name>Prensesperver</display-name>
   </channel>
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
@@ -195,14 +195,14 @@
   <channel id="kick.erenaktan">
     <display-name>Erenaktan</display-name>
   </channel>
-  <channel id="kick.prensesperver">
-    <display-name>Prensesperver</display-name>
-  </channel>
   <channel id="kick.kaanzim">
     <display-name>Kaanzim</display-name>
   </channel>
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
+  </channel>
+  <channel id="kick.eldorinaa">
+    <display-name>Eldorinaa</display-name>
   </channel>
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
@@ -317,7 +317,7 @@
   </channel>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.miafitz">
     <title lang="tr">League of Legends</title>
-    <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 68+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
+    <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 70+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.grimnax">
     <title lang="tr">World of Warcraft: Forever</title>
@@ -335,9 +335,9 @@
     <title lang="tr">Rob Run</title>
     <desc lang="tr">ŞİŞİKLORD DAY 2 KLAN SAVAŞLARI</desc>
   </programme>
-  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.eldorinaa">
+  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.prensesperver">
     <title lang="tr">Just Chatting</title>
-    <desc lang="tr">SAA | !menü - !insta</desc>
+    <desc lang="tr">Müge Anlı arkası BIG5 günü NE DIYOSUN YAA | !wraith !bynogame</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.10000days">
     <title lang="tr">PUBG: Battlegrounds</title>
@@ -361,7 +361,7 @@
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.funkefal">
     <title lang="tr">Dota 2</title>
-    <desc lang="tr">Baban karisik que w/ @thetoxicparty @YasirAbi</desc>
+    <desc lang="tr">Baban karisik que</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Sleeping</title>
@@ -575,15 +575,15 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.prensesperver">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.kaanzim">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.khonus">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.eldorinaa">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
