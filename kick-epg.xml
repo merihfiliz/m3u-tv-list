@@ -6,9 +6,6 @@
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
   </channel>
-  <channel id="kick.zeon">
-    <display-name>Zeon</display-name>
-  </channel>
   <channel id="kick.tolunayoren">
     <display-name>Tolunayoren</display-name>
   </channel>
@@ -80,6 +77,9 @@
   </channel>
   <channel id="kick.kendinemuzisyen">
     <display-name>Kendinemuzisyen</display-name>
+  </channel>
+  <channel id="kick.zeon">
+    <display-name>Zeon</display-name>
   </channel>
   <channel id="kick.chips">
     <display-name>Chips</display-name>
@@ -323,10 +323,6 @@
     <title lang="tr">Grand Theft Auto VI (GTA)</title>
     <desc lang="tr">VICE CITY | 60 FPS | DLSS 5 !insta</desc>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.zeon">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">PREMIUM 1. GÜN WIPE 515 HAPİS YILI CREW ONLINE</desc>
-  </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.tolunayoren">
     <title lang="tr">EA Sports FC 27</title>
     <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
@@ -340,12 +336,12 @@
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.umurafann">
-    <title lang="tr">Find The Needle</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.nuriben">
     <title lang="tr">Knight Online</title>
-    <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame @Hype @noeldayi @SiyahTekelPosedi</desc>
+    <desc lang="tr">sporlar yapıldı mı @Hype @SiyahTekelPosedi | !wraith kod nuri !bynogame</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
@@ -420,6 +416,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.kendinemuzisyen">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.zeon">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
