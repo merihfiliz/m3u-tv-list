@@ -179,3 +179,5 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="BABYTV.tr" tvg-name="BabyTV Türkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Çocuk",BabyTV Türkiye
 https://saran-live.ercdn.net/babytv/index.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr" tvg-name="Koza TV (YouTube)" tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/koza-tv-tr.png" group-title="YouTube Canlı",Koza TV (YouTube)
+https://tr-tv.merihfiliz.workers.dev/yt?k=@kozatv01
