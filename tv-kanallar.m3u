@@ -103,7 +103,7 @@ https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
 #EXTINF:-1 tvg-id="ÜLKE.TV.HD.tr" tvg-name="Ülke TV" tvg-logo="https://i.imgur.com/wdWR7Qk.png" group-title="Haber",Ülke TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
-#EXTINF:-1 tvg-id="TİVİ.6.tr" tvg-name="TİVİ6" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="Haber",TİVİ6
+#EXTINF:-1 tvg-id="TİVİ.6.tr" tvg-name="TİVİ6" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/tivi-6.png" group-title="Haber",TİVİ6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT.SPOR.YILDIZ.tr" tvg-name="TRT Spor Yıldız" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Spor",TRT Spor Yıldız
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
