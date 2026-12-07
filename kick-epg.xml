@@ -27,9 +27,6 @@
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
-  <channel id="kick.galacimbom">
-    <display-name>Galacimbom</display-name>
-  </channel>
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
@@ -237,6 +234,9 @@
   <channel id="kick.berkcanoguslu">
     <display-name>Berkcanoguslu</display-name>
   </channel>
+  <channel id="kick.galacimbom">
+    <display-name>Galacimbom</display-name>
+  </channel>
   <channel id="kick.konsoloyun">
     <display-name>Konsoloyun</display-name>
   </channel>
@@ -350,10 +350,6 @@
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">SUBATHON 14. GÜN 349. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.galacimbom">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Galatasaray hedef 27</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.roostervp">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -628,6 +624,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.berkcanoguslu">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.galacimbom">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
