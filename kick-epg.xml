@@ -15,6 +15,9 @@
   <channel id="kick.prensesperver">
     <display-name>Prensesperver</display-name>
   </channel>
+  <channel id="kick.eldorinaa">
+    <display-name>Eldorinaa</display-name>
+  </channel>
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
@@ -201,9 +204,6 @@
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
   </channel>
-  <channel id="kick.eldorinaa">
-    <display-name>Eldorinaa</display-name>
-  </channel>
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
   </channel>
@@ -334,6 +334,10 @@
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.prensesperver">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Müge Anlı arkası BIG5 günü NE DIYOSUN YAA | !wraith !bynogame</desc>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.eldorinaa">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">SAA | !menü - !insta</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.10000days">
     <title lang="tr">PUBG: Battlegrounds</title>
@@ -580,10 +584,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.khonus">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="kick.eldorinaa">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
