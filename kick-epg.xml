@@ -36,9 +36,6 @@
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
   </channel>
-  <channel id="kick.zetsu">
-    <display-name>Zetsu</display-name>
-  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -204,6 +201,9 @@
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
   </channel>
+  <channel id="kick.zetsu">
+    <display-name>Zetsu</display-name>
+  </channel>
   <channel id="kick.zald">
     <display-name>Zald</display-name>
   </channel>
@@ -360,15 +360,11 @@
     <desc lang="tr">PREMIUMDA HİLELERE TTEN | !oyuncepte</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.khonus">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">Subay Daniel Cooper - Akademi #1 | EightbornV | !svkomutlar !insta !hawk</desc>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.zetsu">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
+    <title lang="tr">Rob Run</title>
+    <desc lang="tr">SUNUCUNUN BARONU !insta !hawk</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.maxmarine">
-    <title lang="tr">Safari-TV</title>
+    <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">BİTMİYOR! - SUBATHON | +171 | !dc !ig</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.egoistpati">
@@ -388,7 +384,7 @@
     <desc lang="tr">jesiyi kurtaramayacağız - Z:RP #27</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Battlefield 3</title>
+    <title lang="tr">Minecraft</title>
     <desc lang="tr">Subathon 3.0 | 28+ Saat | !modpack</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.hyukatft">
@@ -584,6 +580,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.sakultah">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.zetsu">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
