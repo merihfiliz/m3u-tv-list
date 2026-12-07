@@ -15,9 +15,6 @@
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
   </channel>
-  <channel id="kick.umurafann">
-    <display-name>Umurafann</display-name>
-  </channel>
   <channel id="kick.nuriben">
     <display-name>Nuriben</display-name>
   </channel>
@@ -164,6 +161,9 @@
   </channel>
   <channel id="kick.rogueroleplays2">
     <display-name>Rogueroleplays2</display-name>
+  </channel>
+  <channel id="kick.umurafann">
+    <display-name>Umurafann</display-name>
   </channel>
   <channel id="kick.hazretiyasuo">
     <display-name>Hazretiyasuo</display-name>
@@ -335,10 +335,6 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.umurafann">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">PARDON... MİRETTİ&#x27;NİZ VAR MI ??</desc>
-  </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.nuriben">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">sporlar yapıldı mı @Hype @SiyahTekelPosedi | !wraith kod nuri !bynogame</desc>
@@ -377,7 +373,7 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.muratabigf">
     <title lang="tr">EA Sports FC 26</title>
-    <desc lang="tr">Subathon 3.0 | 28+ Saat |</desc>
+    <desc lang="tr">Subathon 3.0 | 29+ Saat |</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -532,6 +528,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.rogueroleplays2">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.umurafann">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
