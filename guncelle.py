@@ -146,6 +146,7 @@ def epg_tasarruf_suz(hedef_idler):
 import hashlib
 import time
 
+# 1. YOUTUBE KANALLARI (Dinamik API Key + Cookies + SAPISIDHASH -> HLS M3U8)
 def youtube_hls_cek(yt_url):
     try:
         cookie_str = ""
@@ -166,14 +167,14 @@ def youtube_hls_cek(yt_url):
         base_headers = {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
-            "Origin": "https://www.youtube.com",
+            "Origin": "https://www(nokta)youtube(nokta)com",
             "Referer": yt_url
         }
         if cookie_str:
             base_headers["Cookie"] = cookie_str
         if sapisid:
             ts = str(int(time.time()))
-            digest = hashlib.sha1(f"{ts} {sapisid} https://www.youtube.com".encode("utf-8")).hexdigest()
+            digest = hashlib.sha1(f"{ts} {sapisid} https://www(nokta)youtube(nokta)com".encode("utf-8")).hexdigest()
             base_headers["Authorization"] = f"SAPISIDHASH {ts}_{digest}"
 
         req_page = urllib.request.Request(yt_url, headers=base_headers)
@@ -194,7 +195,7 @@ def youtube_hls_cek(yt_url):
         api_key = key_match.group(1) if key_match else ""
         visitor_data = vis_match.group(1) if vis_match else ""
 
-        api_url = f"https://www.youtube.com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
+        api_url = f"https://www(nokta)youtube(nokta)com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www(nokta)youtube(nokta)com/youtubei/v1/player?prettyPrint=false"
         
         client_ctx = {
             "clientName": "WEB",
@@ -231,6 +232,29 @@ def youtube_hls_cek(yt_url):
     except Exception as e:
         print(f"YouTube API Hatasi: {e}")
     return None
+
+if os.path.exists("youtube_kanallar.txt"):
+    with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
+        for line in f:
+            if "|" not in line or line.strip().startswith("#"):
+                continue
+            parcalar = [x.strip() for x in line.split("|")]
+            if len(parcalar) == 4:
+                gorunen_ad, logo_url, epg_id, url = parcalar
+                kisa_ad = epg_id.replace(".", "_").lower()
+            else:
+                kisa_ad, url = parcalar[0], parcalar[1]
+                gorunen_ad = kisa_ad
+                logo_url = ""
+                epg_id = ""
+            
+            aktif_yt = youtube_hls_cek(url) or OFFLINE_VIDEO
+            print(f"YouTube ({gorunen_ad}): {'BASARILI' if aktif_yt != OFFLINE_VIDEO else 'OFFLINE'}")
+            yazdir(kisa_ad, aktif_yt)
+            yt_m3u_satirlar.append(
+                f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
+                f'{aktif_yt}'
+            )
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
