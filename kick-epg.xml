@@ -15,9 +15,6 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.closer">
-    <display-name>Closer</display-name>
-  </channel>
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
   </channel>
@@ -131,6 +128,9 @@
   </channel>
   <channel id="kick.holyphoenix">
     <display-name>Holyphoenix</display-name>
+  </channel>
+  <channel id="kick.closer">
+    <display-name>Closer</display-name>
   </channel>
   <channel id="kick.armut">
     <display-name>Armut</display-name>
@@ -335,10 +335,6 @@
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 59+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.closer">
-    <title lang="tr">League of Legends</title>
-    <desc lang="tr">gece lolü</desc>
-  </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.barisg">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
@@ -384,8 +380,8 @@
     <desc lang="tr">jesiyi kurtaramayacağız - Z:RP #27</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Minecraft</title>
-    <desc lang="tr">Subathon 3.0 | 28+ Saat | !modpack</desc>
+    <title lang="tr">EA Sports FC 26</title>
+    <desc lang="tr">Subathon 3.0 | 28+ Saat |</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -488,6 +484,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.holyphoenix">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.closer">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
