@@ -143,16 +143,40 @@ def epg_tasarruf_suz(hedef_idler):
         gz_out.write(xml_bytes)
     print(f"Tasarruflu TV EPG olusturuldu! Eslesen kanal sayisi: {len(bulunan_kanallar)}")
 
-# 1. YOUTUBE KANALLARI (Dinamik API Key + VisitorData -> HLS M3U8)
+import hashlib
+import time
+
 def youtube_hls_cek(yt_url):
     try:
-        req_page = urllib.request.Request(
-            yt_url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8"
-            }
-        )
+        cookie_str = ""
+        sapisid = ""
+        if os.path.exists("cookies.txt"):
+            c_list = []
+            with open("cookies.txt", "r", encoding="utf-8", errors="ignore") as cf:
+                for cline in cf:
+                    if not cline.strip() or cline.startswith("#"):
+                        continue
+                    parts = cline.strip().split("\t")
+                    if len(parts) >= 7 and "youtube.com" in parts[0]:
+                        c_list.append(f"{parts[5]}={parts[6]}")
+                        if parts[5] in ("SAPISID", "__Secure-3PAPISID"):
+                            sapisid = parts[6]
+            cookie_str = "; ".join(c_list)
+
+        base_headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
+            "Origin": "https://www.youtube.com",
+            "Referer": yt_url
+        }
+        if cookie_str:
+            base_headers["Cookie"] = cookie_str
+        if sapisid:
+            ts = str(int(time.time()))
+            digest = hashlib.sha1(f"{ts} {sapisid} https://www.youtube.com".encode("utf-8")).hexdigest()
+            base_headers["Authorization"] = f"SAPISIDHASH {ts}_{digest}"
+
+        req_page = urllib.request.Request(yt_url, headers=base_headers)
         page_html = urllib.request.urlopen(req_page, timeout=15).read().decode("utf-8", errors="ignore")
         
         hls_match = re.search(r'"hlsManifestUrl"\s*:\s*"([^"]+)"', page_html)
@@ -173,12 +197,8 @@ def youtube_hls_cek(yt_url):
         api_url = f"https://www.youtube.com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
         
         client_ctx = {
-            "clientName": "IOS",
-            "clientVersion": "20.10.4",
-            "deviceMake": "Apple",
-            "deviceModel": "iPhone16,2",
-            "osName": "iPhone",
-            "osVersion": "18.3.2.22D82",
+            "clientName": "WEB",
+            "clientVersion": "2.20261201.01.00",
             "hl": "tr",
             "gl": "TR"
         }
@@ -191,16 +211,14 @@ def youtube_hls_cek(yt_url):
             "playbackContext": {"contentPlaybackContext": {"html5Preference": "HTML5_PREF_WANTS"}}
         }).encode("utf-8")
 
-        req_headers = {
-            "Content-Type": "application/json",
-            "User-Agent": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X)",
-            "X-YouTube-Client-Name": "5",
-            "X-YouTube-Client-Version": "20.10.4"
-        }
+        api_headers = dict(base_headers)
+        api_headers["Content-Type"] = "application/json"
+        api_headers["X-YouTube-Client-Name"] = "1"
+        api_headers["X-YouTube-Client-Version"] = "2.20261201.01.00"
         if visitor_data:
-            req_headers["X-Goog-Visitor-Id"] = visitor_data
+            api_headers["X-Goog-Visitor-Id"] = visitor_data
 
-        req_api = urllib.request.Request(api_url, data=payload, headers=req_headers)
+        req_api = urllib.request.Request(api_url, data=payload, headers=api_headers)
         api_res = json.loads(urllib.request.urlopen(req_api, timeout=15).read().decode("utf-8"))
         
         hls_url = api_res.get("streamingData", {}).get("hlsManifestUrl")
@@ -213,29 +231,6 @@ def youtube_hls_cek(yt_url):
     except Exception as e:
         print(f"YouTube API Hatasi: {e}")
     return None
-
-if os.path.exists("youtube_kanallar.txt"):
-    with open("youtube_kanallar.txt", "r", encoding="utf-8") as f:
-        for line in f:
-            if "|" not in line or line.strip().startswith("#"):
-                continue
-            parcalar = [x.strip() for x in line.split("|")]
-            if len(parcalar) == 4:
-                gorunen_ad, logo_url, epg_id, url = parcalar
-                kisa_ad = epg_id.replace(".", "_").lower()
-            else:
-                kisa_ad, url = parcalar[0], parcalar[1]
-                gorunen_ad = kisa_ad
-                logo_url = ""
-                epg_id = ""
-            
-            aktif_yt = youtube_hls_cek(url) or OFFLINE_VIDEO
-            print(f"YouTube ({gorunen_ad}): {'BASARILI' if aktif_yt != OFFLINE_VIDEO else 'OFFLINE'}")
-            yazdir(kisa_ad, aktif_yt)
-            yt_m3u_satirlar.append(
-                f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{gorunen_ad}" tvg-logo="{logo_url}" group-title="YouTube Canlı",{gorunen_ad}\n'
-                f'{aktif_yt}'
-            )
 
 # 2. KICK KANALLARI (Canli olanlar uste siralanir)
 kick_veriler = []
