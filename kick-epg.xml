@@ -27,9 +27,6 @@
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
-  <channel id="kick.egoistpati">
-    <display-name>Egoistpati</display-name>
-  </channel>
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
@@ -219,6 +216,9 @@
   <channel id="kick.wasabi">
     <display-name>Wasabi</display-name>
   </channel>
+  <channel id="kick.egoistpati">
+    <display-name>Egoistpati</display-name>
+  </channel>
   <channel id="kick.burakoyunda">
     <display-name>Burakoyunda</display-name>
   </channel>
@@ -351,10 +351,6 @@
     <title lang="tr">Teamfight Tactics</title>
     <desc lang="tr">BİTMİYOR! - SUBATHON | +171 | !dc !ig</desc>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.egoistpati">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">;))) - EightbornV - Nick Jefferson  #EightbornV</desc>
-  </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">SUBATHON 14. GÜN 349. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
@@ -368,8 +364,8 @@
     <desc lang="tr">jesiyi kurtaramayacağız - Z:RP #27</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.muratabigf">
-    <title lang="tr">EA Sports FC 26</title>
-    <desc lang="tr">Subathon 3.0 | 29+ Saat |</desc>
+    <title lang="tr">Minecraft</title>
+    <desc lang="tr">Subathon 3.0 | 29+ Saat | !modpack</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -604,6 +600,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.wasabi">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.egoistpati">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
