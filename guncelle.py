@@ -167,14 +167,14 @@ def youtube_hls_cek(yt_url):
         base_headers = {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
             "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
-            "Origin": "https://www(nokta)youtube(nokta)com",
+            "Origin": "https://www.youtube.com",
             "Referer": yt_url
         }
         if cookie_str:
             base_headers["Cookie"] = cookie_str
         if sapisid:
             ts = str(int(time.time()))
-            digest = hashlib.sha1(f"{ts} {sapisid} https://www(nokta)youtube(nokta)com".encode("utf-8")).hexdigest()
+            digest = hashlib.sha1(f"{ts} {sapisid} https://www.youtube.com".encode("utf-8")).hexdigest()
             base_headers["Authorization"] = f"SAPISIDHASH {ts}_{digest}"
 
         req_page = urllib.request.Request(yt_url, headers=base_headers)
@@ -195,7 +195,7 @@ def youtube_hls_cek(yt_url):
         api_key = key_match.group(1) if key_match else ""
         visitor_data = vis_match.group(1) if vis_match else ""
 
-        api_url = f"https://www(nokta)youtube(nokta)com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www(nokta)youtube(nokta)com/youtubei/v1/player?prettyPrint=false"
+        api_url = f"https://www.youtube.com/youtubei/v1/player?key={api_key}&prettyPrint=false" if api_key else "https://www.youtube.com/youtubei/v1/player?prettyPrint=false"
         
         client_ctx = {
             "clientName": "WEB",
