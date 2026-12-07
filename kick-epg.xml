@@ -3,6 +3,9 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
+  <channel id="kick.grimnax">
+    <display-name>Grimnax</display-name>
+  </channel>
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
@@ -101,9 +104,6 @@
   </channel>
   <channel id="kick.kemalcanparlak">
     <display-name>Kemalcanparlak</display-name>
-  </channel>
-  <channel id="kick.grimnax">
-    <display-name>Grimnax</display-name>
   </channel>
   <channel id="kick.eastergamers">
     <display-name>Eastergamers</display-name>
@@ -319,6 +319,10 @@
     <title lang="tr">League of Legends</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 68+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.grimnax">
+    <title lang="tr">World of Warcraft: Forever</title>
+    <desc lang="tr">wow biraz</desc>
+  </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.levo">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">İSKENDER FARMI ATIYORUZ !Klasgame</desc>
@@ -448,10 +452,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.kemalcanparlak">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.grimnax">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
