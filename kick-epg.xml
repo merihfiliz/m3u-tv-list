@@ -9,6 +9,9 @@
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
+  <channel id="kick.muratabigf">
+    <display-name>Muratabigf</display-name>
+  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -261,9 +264,6 @@
   <channel id="kick.efes">
     <display-name>Efes</display-name>
   </channel>
-  <channel id="kick.muratabigf">
-    <display-name>Muratabigf</display-name>
-  </channel>
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
   </channel>
@@ -326,6 +326,10 @@
   <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">SUBATHON 15. GÜN 350+ SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="kick.muratabigf">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Geri geldik</desc>
   </programme>
   <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -660,10 +664,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="kick.efes">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="kick.muratabigf">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
