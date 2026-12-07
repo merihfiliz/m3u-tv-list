@@ -6,6 +6,9 @@
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
+  <channel id="kick.10000days">
+    <display-name>10000days</display-name>
+  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -186,9 +189,6 @@
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
-  <channel id="kick.10000days">
-    <display-name>10000days</display-name>
-  </channel>
   <channel id="kick.sakultah">
     <display-name>Sakultah</display-name>
   </channel>
@@ -322,6 +322,10 @@
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.levo">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">SAVAŞŞŞ ZAMANIII !Klasgame</desc>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.10000days">
+    <title lang="tr">PUBG: Battlegrounds</title>
+    <desc lang="tr">İstanbul PUBG UNITED etkinliğindeyiz! &gt;&gt; !etkinlik | !destek | insta: 10000days</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Sleeping</title>
@@ -560,10 +564,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.eldorinaa">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.10000days">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
