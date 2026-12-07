@@ -15,6 +15,8 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 tvg-id="SİNEMA.1002.tr" tvg-name="Sinema 1" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/logo.png" group-title="Favoriler",Sinema 1
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Cine5.tr" tvg-name="Cine 5" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/archive/0/04/20121021184707%21Cine5_logosu.png" group-title="Favoriler",Cine 5
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FX.HD.tr" tvg-name="FX" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/fx-seeklogo.png" group-title="Favoriler",FX
 https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="FILMSCREEN.INTERNATIONAL.tr" tvg-name="Film Screen" tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/film-screen-1-qgrlrm8vb8gjhoo4j5h6ctontf0f0n1yff1uhjsrci.png" group-title="Favoriler",Film Screen
