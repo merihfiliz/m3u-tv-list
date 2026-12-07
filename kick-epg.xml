@@ -33,6 +33,9 @@
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
   </channel>
+  <channel id="kick.rooki3tv">
+    <display-name>Rooki3tv</display-name>
+  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -288,9 +291,6 @@
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
   </channel>
-  <channel id="kick.rooki3tv">
-    <display-name>Rooki3tv</display-name>
-  </channel>
   <channel id="twitch.aogofficial">
     <display-name>Aogofficial</display-name>
   </channel>
@@ -353,11 +353,15 @@
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Sleeping</title>
-    <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
+    <desc lang="tr">Hoca Dead | Subathon 3.0 | 40+ Saat</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.armuttv">
     <title lang="tr">Hunger</title>
     <desc lang="tr">Biraz HUNGER sonra ROBRUN =&gt; insta : ahmettanik</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.rooki3tv">
+    <title lang="tr">Counter-Strike 2</title>
+    <desc lang="tr">Dust2 Emniyet Müdürü - !ayarlar !nvidia !görüntü !cfg</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -696,10 +700,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.hyukatft">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.rooki3tv">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
