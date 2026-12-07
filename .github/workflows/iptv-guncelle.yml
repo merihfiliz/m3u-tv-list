@@ -59,4 +59,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh run list --workflow=youtube_guncelle.yml --limit 100 --json databaseId --jq '.[6:][].databaseId' | xargs -r -n1 gh run delete
+          gh run list --workflow=iptv-guncelle.yml --limit 100 --json databaseId --jq '.[6:][].databaseId' | xargs -r -n1 gh run delete
