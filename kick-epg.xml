@@ -6,14 +6,8 @@
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.barisg">
-    <display-name>Barisg</display-name>
-  </channel>
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
-  </channel>
-  <channel id="kick.superior">
-    <display-name>Superior</display-name>
   </channel>
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
@@ -135,6 +129,9 @@
   <channel id="kick.tunatavus">
     <display-name>Tunatavus</display-name>
   </channel>
+  <channel id="kick.barisg">
+    <display-name>Barisg</display-name>
+  </channel>
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
   </channel>
@@ -173,6 +170,9 @@
   </channel>
   <channel id="kick.lynxcerezlo">
     <display-name>Lynxcerezlo</display-name>
+  </channel>
+  <channel id="kick.superior">
+    <display-name>Superior</display-name>
   </channel>
   <channel id="kick.erenaktan">
     <display-name>Erenaktan</display-name>
@@ -323,17 +323,9 @@
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 59+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.barisg">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
-  </programme>
   <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
     <desc lang="tr">AÇLIK</desc>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.superior">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">PREMIUMDA HİLELERE TTEN | !oyuncepte</desc>
   </programme>
   <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.khonus">
     <title lang="tr">Rob Run</title>
@@ -495,6 +487,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.barisg">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.mezarci">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -544,6 +540,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.lynxcerezlo">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="kick.superior">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
