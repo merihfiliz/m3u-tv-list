@@ -63,9 +63,6 @@
   <channel id="kick.oscoliat">
     <display-name>Oscoliat</display-name>
   </channel>
-  <channel id="kick.lordtoro">
-    <display-name>Lordtoro</display-name>
-  </channel>
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
   </channel>
@@ -282,6 +279,9 @@
   <channel id="kick.iamlegendko">
     <display-name>Iamlegendko</display-name>
   </channel>
+  <channel id="kick.lordtoro">
+    <display-name>Lordtoro</display-name>
+  </channel>
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
   </channel>
@@ -398,10 +398,6 @@
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.oscoliat">
     <title lang="tr">Games + Demos</title>
     <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.lordtoro">
-    <title lang="tr">World of Warcraft: Forever</title>
-    <desc lang="tr">böhöyt | 3 ÖLÜM = 1 SUB GIFT | !düello !günlük !mağaza</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -688,6 +684,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.iamlegendko">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.lordtoro">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
