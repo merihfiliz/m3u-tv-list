@@ -21,9 +21,6 @@
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
   </channel>
-  <channel id="kick.hyukatft">
-    <display-name>Hyukatft</display-name>
-  </channel>
   <channel id="kick.jahrein">
     <display-name>Jahrein</display-name>
   </channel>
@@ -288,6 +285,9 @@
   <channel id="kick.edaizm">
     <display-name>Edaizm</display-name>
   </channel>
+  <channel id="kick.hyukatft">
+    <display-name>Hyukatft</display-name>
+  </channel>
   <channel id="kick.rooki3tv">
     <display-name>Rooki3tv</display-name>
   </channel>
@@ -342,10 +342,6 @@
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.muratabigf">
     <title lang="tr">EA Sports FC 26</title>
     <desc lang="tr">Subathon 3.0 | 30+ Saat</desc>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.hyukatft">
-    <title lang="tr">Teamfight Tactics</title>
-    <desc lang="tr">NEWERA BATMAN  ... !oyuncepte !hawk  !kulüp</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.jahrein">
     <title lang="tr">Çevrimdışı</title>
@@ -696,6 +692,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.edaizm">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.hyukatft">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
