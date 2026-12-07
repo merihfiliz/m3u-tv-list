@@ -51,17 +51,11 @@
   <channel id="kick.galacimbom">
     <display-name>Galacimbom</display-name>
   </channel>
-  <channel id="kick.berkanlol">
-    <display-name>Berkanlol</display-name>
-  </channel>
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
-  </channel>
-  <channel id="kick.oscoliat">
-    <display-name>Oscoliat</display-name>
   </channel>
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
@@ -255,6 +249,9 @@
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
   </channel>
+  <channel id="kick.berkanlol">
+    <display-name>Berkanlol</display-name>
+  </channel>
   <channel id="kick.cigdemt">
     <display-name>Cigdemt</display-name>
   </channel>
@@ -275,6 +272,9 @@
   </channel>
   <channel id="kick.samsunpeek">
     <display-name>Samsunpeek</display-name>
+  </channel>
+  <channel id="kick.oscoliat">
+    <display-name>Oscoliat</display-name>
   </channel>
   <channel id="kick.iamlegendko">
     <display-name>Iamlegendko</display-name>
@@ -377,15 +377,11 @@
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
-    <desc lang="tr">SUBATHON 14. GÜN 345. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
+    <desc lang="tr">SUBATHON 14. GÜN 349. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.galacimbom">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Galatasaray hedef 27</desc>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.berkanlol">
-    <title lang="tr">League of Legends</title>
-    <desc lang="tr">EUW CHALLENGER 3508 LP RANK 18 STUCK - HEP DENEDİN HEP YENİLDİN OLSUN YİNE DENE YİNE YENİL BU SEFER DAHA İYİ YENİL.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.roostervp">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
@@ -394,10 +390,6 @@
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.muratabigf">
     <title lang="tr">Battlefield 3</title>
     <desc lang="tr">Subathon 3.0 | 28+ Saat | !modpack</desc>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Games + Demos</title>
-    <desc lang="tr">PAZAR ŞEKERİİİİİ | !youtube !instagram !blerp</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.hyukatft">
     <title lang="tr">Teamfight Tactics</title>
@@ -655,6 +647,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.berkanlol">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.cigdemt">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -680,6 +676,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.samsunpeek">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="kick.oscoliat">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
