@@ -18,6 +18,9 @@
   <channel id="kick.muratabigf">
     <display-name>Muratabigf</display-name>
   </channel>
+  <channel id="kick.armuttv">
+    <display-name>Armuttv</display-name>
+  </channel>
   <channel id="kick.iamlegendko">
     <display-name>Iamlegendko</display-name>
   </channel>
@@ -267,9 +270,6 @@
   <channel id="kick.efes">
     <display-name>Efes</display-name>
   </channel>
-  <channel id="kick.armuttv">
-    <display-name>Armuttv</display-name>
-  </channel>
   <channel id="kick.samsunpeek">
     <display-name>Samsunpeek</display-name>
   </channel>
@@ -338,6 +338,10 @@
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.muratabigf">
     <title lang="tr">Just Cause 3</title>
     <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.armuttv">
+    <title lang="tr">Rob Run</title>
+    <desc lang="tr">Biraz HUNGER sonra ROBRUN =&gt; insta : ahmettanik</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.iamlegendko">
     <title lang="tr">Knight Online</title>
@@ -668,10 +672,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.efes">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.armuttv">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
