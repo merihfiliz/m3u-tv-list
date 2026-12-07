@@ -9,6 +9,9 @@
   <channel id="kick.armutlol">
     <display-name>Armutlol</display-name>
   </channel>
+  <channel id="kick.prensesperver">
+    <display-name>Prensesperver</display-name>
+  </channel>
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
@@ -183,9 +186,6 @@
   <channel id="kick.erenaktan">
     <display-name>Erenaktan</display-name>
   </channel>
-  <channel id="kick.prensesperver">
-    <display-name>Prensesperver</display-name>
-  </channel>
   <channel id="kick.kaanzim">
     <display-name>Kaanzim</display-name>
   </channel>
@@ -327,6 +327,10 @@
     <title lang="tr">Rob Run</title>
     <desc lang="tr">ŞİŞİKLORD DAY 2 KLAN SAVAŞLARI</desc>
   </programme>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.prensesperver">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Müge Anlı arkası BIG5 günü NE DIYOSUN YAA | !wraith !bynogame</desc>
+  </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.10000days">
     <title lang="tr">PUBG: Battlegrounds</title>
     <desc lang="tr">İstanbul PUBG UNITED etkinliğindeyiz! &gt;&gt; !etkinlik | !destek | insta: 10000days</desc>
@@ -348,7 +352,7 @@
     <desc lang="tr">Baban karisik que w/ @thetoxicparty @YasirAbi @Jahrein</desc>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Just Sleeping</title>
+    <title lang="tr">Just Cause 3</title>
     <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.armuttv">
@@ -556,10 +560,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.erenaktan">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="kick.prensesperver">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
