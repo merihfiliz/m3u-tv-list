@@ -30,6 +30,9 @@
   <channel id="kick.zald">
     <display-name>Zald</display-name>
   </channel>
+  <channel id="kick.xs707">
+    <display-name>Xs707</display-name>
+  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -225,9 +228,6 @@
   <channel id="kick.rhaned">
     <display-name>Rhaned</display-name>
   </channel>
-  <channel id="kick.xs707">
-    <display-name>Xs707</display-name>
-  </channel>
   <channel id="kick.wasabi">
     <display-name>Wasabi</display-name>
   </channel>
@@ -325,7 +325,7 @@
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.levo">
     <title lang="tr">Knight Online</title>
-    <desc lang="tr">İSKENDER FARMI ATIYORUZ !Klasgame</desc>
+    <desc lang="tr">MAGE İLE SAVAŞ ZAMANI !Klasgame</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.closer">
     <title lang="tr">League of Legends</title>
@@ -354,6 +354,10 @@
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.zald">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">saaa  @enissx  !insta !pinpirik !gg</desc>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.xs707">
+    <title lang="tr">Grand Theft Auto V (GTA)</title>
+    <desc lang="tr">Kronometre açıldı, bakalım ne kadar dayanacaksınız:)) | DaddyRP #8 || !sv !pvp</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Chatting</title>
@@ -612,10 +616,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.rhaned">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="kick.xs707">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
