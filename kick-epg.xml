@@ -6,6 +6,9 @@
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
+  <channel id="kick.armutlol">
+    <display-name>Armutlol</display-name>
+  </channel>
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
@@ -161,9 +164,6 @@
   </channel>
   <channel id="kick.zehragn">
     <display-name>Zehragn</display-name>
-  </channel>
-  <channel id="kick.armutlol">
-    <display-name>Armutlol</display-name>
   </channel>
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
@@ -323,6 +323,10 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">SAVAŞŞŞ ZAMANIII !Klasgame</desc>
   </programme>
+  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.armutlol">
+    <title lang="tr">Rob Run</title>
+    <desc lang="tr">ŞİŞİKLORD DAY 2 KLAN SAVAŞLARI</desc>
+  </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.10000days">
     <title lang="tr">PUBG: Battlegrounds</title>
     <desc lang="tr">İstanbul PUBG UNITED etkinliğindeyiz! &gt;&gt; !etkinlik | !destek | insta: 10000days</desc>
@@ -340,7 +344,7 @@
     <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.armuttv">
-    <title lang="tr">Rob Run</title>
+    <title lang="tr">Hunger</title>
     <desc lang="tr">Biraz HUNGER sonra ROBRUN =&gt; insta : ahmettanik</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.iamlegendko">
@@ -528,10 +532,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.zehragn">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="kick.armutlol">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
