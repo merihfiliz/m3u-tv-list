@@ -12,9 +12,6 @@
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
   </channel>
-  <channel id="kick.nuriben">
-    <display-name>Nuriben</display-name>
-  </channel>
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
   </channel>
@@ -167,6 +164,9 @@
   </channel>
   <channel id="kick.momoreiss">
     <display-name>Momoreiss</display-name>
+  </channel>
+  <channel id="kick.nuriben">
+    <display-name>Nuriben</display-name>
   </channel>
   <channel id="kick.zehragn">
     <display-name>Zehragn</display-name>
@@ -330,10 +330,6 @@
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.barisg">
     <title lang="tr">PUBG Mobile</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.nuriben">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">sporlar yapıldı mı | !wraith kod nuri !bynogame</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
@@ -536,6 +532,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.momoreiss">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.nuriben">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
