@@ -27,6 +27,9 @@
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
+  <channel id="kick.berkanlol">
+    <display-name>Berkanlol</display-name>
+  </channel>
   <channel id="kick.funkefal">
     <display-name>Funkefal</display-name>
   </channel>
@@ -255,9 +258,6 @@
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
   </channel>
-  <channel id="kick.berkanlol">
-    <display-name>Berkanlol</display-name>
-  </channel>
   <channel id="kick.cigdemt">
     <display-name>Cigdemt</display-name>
   </channel>
@@ -291,6 +291,9 @@
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
   </channel>
+  <channel id="twitch.benmelodi">
+    <display-name>Benmelodi</display-name>
+  </channel>
   <channel id="twitch.aogofficial">
     <display-name>Aogofficial</display-name>
   </channel>
@@ -311,9 +314,6 @@
   </channel>
   <channel id="twitch.turkogluu">
     <display-name>Turkogluu</display-name>
-  </channel>
-  <channel id="twitch.benmelodi">
-    <display-name>Benmelodi</display-name>
   </channel>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.miafitz">
     <title lang="tr">Just Chatting</title>
@@ -350,6 +350,10 @@
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">League of Legends</title>
     <desc lang="tr">SUBATHON 15. GÜN 363. SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.berkanlol">
+    <title lang="tr">IRL</title>
+    <desc lang="tr">EŞLİ 101 TRYHARD KATLAMALI SONRA LOL</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.funkefal">
     <title lang="tr">Dota 2</title>
@@ -655,10 +659,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.berkanlol">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.cigdemt">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -703,6 +703,10 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="twitch.benmelodi">
+    <title lang="tr">World of Warcraft</title>
+    <desc lang="tr">mage yani büyücü</desc>
+  </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="twitch.aogofficial">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -728,10 +732,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="twitch.turkogluu">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="twitch.benmelodi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
