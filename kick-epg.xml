@@ -24,9 +24,6 @@
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
   </channel>
-  <channel id="kick.candystack">
-    <display-name>Candystack</display-name>
-  </channel>
   <channel id="kick.funkefal">
     <display-name>Funkefal</display-name>
   </channel>
@@ -249,6 +246,9 @@
   <channel id="kick.fuataslanv6">
     <display-name>Fuataslanv6</display-name>
   </channel>
+  <channel id="kick.candystack">
+    <display-name>Candystack</display-name>
+  </channel>
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
   </channel>
@@ -347,16 +347,12 @@
     <title lang="tr">League of Legends</title>
     <desc lang="tr">SUBATHON 15. GÜN 361+ SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.candystack">
-    <title lang="tr">Grand Theft Auto VI (GTA)</title>
-    <desc lang="tr">GTA VI DROPLAR AKTİF  | !sub !dc !donate !insta</desc>
-  </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.funkefal">
     <title lang="tr">Age of Empires II: Definitive Edition</title>
     <desc lang="tr">Baban karisik que w/ @thetoxicparty @YasirAbi</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Just Sleeping</title>
     <desc lang="tr">Subathon 3.0 | 35+ Saat</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.armuttv">
@@ -644,6 +640,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.fuataslanv6">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.candystack">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
