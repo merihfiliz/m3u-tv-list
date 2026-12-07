@@ -9,9 +9,6 @@
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
   </channel>
-  <channel id="kick.khonus">
-    <display-name>Khonus</display-name>
-  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -180,6 +177,9 @@
   <channel id="kick.kaanzim">
     <display-name>Kaanzim</display-name>
   </channel>
+  <channel id="kick.khonus">
+    <display-name>Khonus</display-name>
+  </channel>
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
@@ -326,10 +326,6 @@
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.sizophren">
     <title lang="tr">Hunger</title>
     <desc lang="tr">AÇLIK</desc>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.khonus">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">SUNUCUNUN BARONU !insta !hawk</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.maxmarine">
     <title lang="tr">Teamfight Tactics</title>
@@ -552,6 +548,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.kaanzim">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="kick.khonus">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
