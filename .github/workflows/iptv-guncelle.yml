@@ -59,7 +59,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          for id in $(gh run list --workflow=iptv-guncelle.yml --status queued --json databaseId --jq '.[].databaseId'); do
-            gh api -X POST /repos/${{ github.repository }}/actions/runs/$id/force-cancel || true
-          done
           gh run list --workflow=iptv-guncelle.yml --status completed --limit 100 --json databaseId --jq '.[6:][].databaseId' | xargs -r -n1 gh run delete || true
