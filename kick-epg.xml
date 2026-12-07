@@ -3,9 +3,6 @@
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
-  <channel id="kick.tolunayoren">
-    <display-name>Tolunayoren</display-name>
-  </channel>
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
@@ -77,6 +74,9 @@
   </channel>
   <channel id="kick.cordiseps">
     <display-name>Cordiseps</display-name>
+  </channel>
+  <channel id="kick.tolunayoren">
+    <display-name>Tolunayoren</display-name>
   </channel>
   <channel id="kick.omeredic">
     <display-name>Omeredic</display-name>
@@ -319,16 +319,12 @@
     <title lang="tr">Hunger</title>
     <desc lang="tr">Hastasına yayın | !pindirim !okxtr !wraith</desc>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.tolunayoren">
-    <title lang="tr">EA Sports FC 27</title>
-    <desc lang="tr">GTA 6 FİNALLLLL !kazan</desc>
-  </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.miafitz">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">(´｡•᎑•`)っ💕SUBATHON💕 59+ SAAT. 1 SUB=12DK, 150TL=6DK, 100 KICKS=2DK. !klasgame</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.barisg">
-    <title lang="tr">PUBG Mobile</title>
+    <title lang="tr">Just Chatting</title>
     <desc lang="tr">SA SADECE TRYHARD ZİRVE PUBG VAKTİ!</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.sizophren">
@@ -356,7 +352,7 @@
     <desc lang="tr">jesiyi kurtaramayacağız - Z:RP #27</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Minecraft</title>
+    <title lang="tr">PUBG: Battlegrounds</title>
     <desc lang="tr">Subathon 3.0 | 29+ Saat | !modpack</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.hyukatft">
@@ -416,6 +412,10 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.cordiseps">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="kick.tolunayoren">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
