@@ -18,6 +18,9 @@
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
+  <channel id="kick.zald">
+    <display-name>Zald</display-name>
+  </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
@@ -32,6 +35,9 @@
   </channel>
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
+  </channel>
+  <channel id="kick.samsunpeek">
+    <display-name>Samsunpeek</display-name>
   </channel>
   <channel id="kick.rooki3tv">
     <display-name>Rooki3tv</display-name>
@@ -201,9 +207,6 @@
   <channel id="kick.zetsu">
     <display-name>Zetsu</display-name>
   </channel>
-  <channel id="kick.zald">
-    <display-name>Zald</display-name>
-  </channel>
   <channel id="kick.exee">
     <display-name>Exee</display-name>
   </channel>
@@ -269,9 +272,6 @@
   </channel>
   <channel id="kick.efes">
     <display-name>Efes</display-name>
-  </channel>
-  <channel id="kick.samsunpeek">
-    <display-name>Samsunpeek</display-name>
   </channel>
   <channel id="kick.oscoliat">
     <display-name>Oscoliat</display-name>
@@ -339,6 +339,10 @@
     <title lang="tr">PUBG: Battlegrounds</title>
     <desc lang="tr">İstanbul PUBG UNITED etkinliğindeyiz! &gt;&gt; !etkinlik | !destek | insta: 10000days</desc>
   </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.zald">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">saaa  !insta !pinpirik !gg</desc>
+  </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Sleeping</title>
     <desc lang="tr">UYANANA KADAR BEHZAT Ç - SUBATHON | +171 | !dc !ig</desc>
@@ -348,7 +352,7 @@
     <desc lang="tr">SUBATHON 15. GÜN 361+ SAAT | 1 ABONE: +20DK, 500KICKS: +20DK | !incehesap !pinpirik</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.funkefal">
-    <title lang="tr">Age of Empires II: Definitive Edition</title>
+    <title lang="tr">Dota 2</title>
     <desc lang="tr">Baban karisik que w/ @thetoxicparty @YasirAbi</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.muratabigf">
@@ -358,6 +362,10 @@
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.armuttv">
     <title lang="tr">Hunger</title>
     <desc lang="tr">Biraz HUNGER sonra ROBRUN =&gt; insta : ahmettanik</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.samsunpeek">
+    <title lang="tr">Counter-Strike 2</title>
+    <desc lang="tr">makarayız abi❗Blerp ❗donate ❗abone</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.rooki3tv">
     <title lang="tr">Counter-Strike 2</title>
@@ -583,10 +591,6 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.zald">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.exee">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
@@ -672,10 +676,6 @@
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.efes">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Yayıncı şu an yayında değil.</desc>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Yayıncı şu an yayında değil.</desc>
   </programme>
