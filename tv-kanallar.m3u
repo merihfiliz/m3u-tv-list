@@ -187,12 +187,13 @@ https://toonixhls.wns.live/hls/stream.m3u8
 
 # === YOUTUBE TEST ===
 
-#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="Türk Filmleri TV" tvg-logo="https://ibb.co" group-title="YouTube Test",Türk Filmleri TV
+#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="Türk Filmleri TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Turkey_film_clapperboard.svg/250px-Turkey_film_clapperboard.svg.png" group-title="YouTube Test",Türk Filmleri TV
 https://yt-proxy-yh8v.onrender.com/turkfilmleri/index.m3u8
-#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="Kurtlar Vadisi" tvg-logo="https://ibb.co" group-title="YouTube Test",Kurtlar Vadisi
+#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="Kurtlar Vadisi" tvg-logo="https://2.bp.blogspot.com/-kpqcRommM2U/UPATL8vfCZI/AAAAAAAAPUM/5gLOQgni2_4/s1600/banner_kurtlarvadisi.png" group-title="YouTube Test",Kurtlar Vadisi
 https://yt-proxy-yh8v.onrender.com/kurtlarvadisi/index.m3u8
-#EXTINF:-1 tvg-id="CakallarlaDans6.tr" tvg-name="Çakallarla Dans 6" tvg-logo="https://images.plex.tv/photo?size=large-1280&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fd%2F683a142553%2Fde69061b670940e4cafdb92ff4186c3d.png" group-title="YouTube Filmler",Çakallarla Dans 6
-https://yt-proxy-yh8v.onrender.com/cakallar6/index.m3u8
+#EXTINF:-1 tvg-id="NatureTimeTurkce.tr" tvg-name="NatureTime Türkçe" tvg-logo="https://static.ticimax.cloud/73997/Uploads/HeaderTasarim/Header4/6bc75cbb-406b-44a2-8996-6f34adac3e67.jpg" group-title="Belgesel",NatureTime Türkçe
+https://yt-proxy-yh8v.onrender.com/naturetime/index.m3u8
+
 
 
 
