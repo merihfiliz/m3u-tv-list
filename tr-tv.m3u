@@ -39,7 +39,7 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.tr" tvg-name="Eurosport 1 Türkiye" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/eurosport-hd-live-seeklogo.png" group-title="Popüler Kanallar",Eurosport 1 Türkiye
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-#EXTINF:-1 tvg-id="HTSpor.tr" tvg-name="HTSpor TV" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/ht-spor-white.png" group-title="Popüler Kanallar",HTSpor TV
+#EXTINF:-1 tvg-id="HTSpor.tr" tvg-name="HTSpor.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/ht-spor-white.png" group-title="Popüler Kanallar",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/TRT_1_HD_kurumsal_logo_2012-2021.png" group-title="Popüler Kanallar",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
@@ -133,8 +133,6 @@ https://d39azd0vpxfn6x.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 https://linear-1068.frequency.stream/mt/freelivesports/1068/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bric ve Satranç TV" tvg-logo="https://i.imgur.com/TXDV1ty.png" group-title="Spor",Bric ve Satranç TV
 http://139.162.182.79/live/test/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rw5Lc6X8/CBC-Sport-Logo.png" group-title="Spor",CBC Sport
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/2193/index.m3u8
 #EXTINF:-1 tvg-id="TayTV.tr" tvg-logo="https://i.postimg.cc/kgz4tNYj/images-removebg-preview-(2).png" group-title="Spor",TAY TV
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TJK TV" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Spor",TJK TV
@@ -224,92 +222,88 @@ https://live.euromediacenter.com/fashionworld/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/jlxsgnqw.png" group-title="Müzik",F Müzik
 https://stream41.radyotelekom.com.tr/stream/m3u8/1632c450b50fcb279d0b3cba7aa547f0/1632c450b50fcb279d0b3cba7aa547f0.m3u8
 #EXTINF:-1 tvg-id="kick.rammus53" tvg-name="🟢 Rammus53" tvg-logo="https://files.kick.com/images/user/1342416/profile_image/conversion/ad746ed8-d22e-49eb-9177-9afae6873373-fullsize.webp" group-title="Kick",🟢 Rammus53
-https://fa723fc1b171.usw22.playlist.live-video.net/v1/playlist/CoIGJIDxdt-J-eb-ZM0TonJbTJohEl9FV7fINvS3SpaN3UF0NRg-ZFniTE4egm8L4fXou-J5V-TwdvLxuTYy8xUCxOMeMY_RXG-l4VnmOrMUykMbeRJv9QZF-IxTBR0KdP-h4s07-SEEj1QEKUOMihiS5yGlmen5rLSdB6DKkQTxS5BuahcoKe5VyaighBb5fmjLqGXGgJ0aky5bod0Btmgkk4jhzyGl7Fg_K5hLo086oSlFF--fZM49umWkusvdrKtI3q71hVtulMUvOwT8ZcOM5WNV6nbJ2XxeNgany72ad7rf36CbrIDrr78NMraBb8m_DbxvCLAbyFDfZVxVVXTdQi0hJ6pBuORbmMZVN-PVQqc3P4yy0f96jhguoCVRKNsTzt50eKRMiUL08lno-P_cyx-llAYbWsppf7fHNSu1tFzkL4fqqcu2UjTjFMOvP9SesfH62kWBLNiH3ME8jFJJM_cp1L6JtbQV3jRLYVYVP3XUnlfMeH-KR9WrsrhKFKrbgdgvIH_s8ZMl1mJt_q7BEWB1Rb-30JEaD3vrhBGzLXXGT2-4ht0mthaG6bBfc6uIXBt_gUAjljeplC5-aHXvAKcVUKEyZ1OTHQ6mLMlpCA33nEOn2vgw_y51bBWKz8HfvyzbpkgrCj47SKDBJUSC1thDKmB69c9DJ7UIFfhFjAtKR0Ig6yzoeUJErpK4zmifQUmTrnG3sdzLbw0UeNpyAfYPcFIAGw2DMrWdZCLZjQ32QEzsuET7HlIEacbYrWqeWAsBQ7JtvsMC9cG5z-dzdjbFUycSk5pJgSNs3wSUzUpdAYWLAAtnnBM2wJpo6ImuHAP9EdSmRcJ8VPBFOWMr2Pw5qt-dpEnA2mg7kJGL2i1DuSMedDvI6JdVPKWEtyy_roDJsoSGdmB2cVIahYLIky3fmY3CJ4uFHSFqprLtCQ2QjqgLrV9w0ujOIwpJ8ctrwFcfZxUglOkCQ8g17PLTJBVHiOiPM509RDJgK4F61CT5HfUGYTo6DME2ezfofXYUhagaDGUTmW7jEo7kGHDE5yABKgl1cy13ZXN0LTIw3xA.m3u8
+https://fa723fc1b171.use22.playlist.live-video.net/v1/playlist/CoUGKvPhdQB0DZ4PrEtSiXXdQdzrQS0EoOHzLY03js1uH9N3FKuJC0g4WwZ2wnTgEmT_0S14cC3509i5XZ5W_cWy1dXMPTlO4hl-I8MuRd05JXW0BK40rBD4D48AbGKtIqaWoQZg9JwHwIQID0X4tEm8VTmvmxlV_k6Z9Plxd-vvs3e82NSq5Gif6GAwAD7StbReJhfZgXFV47SRX66AHNp3o8cbao7I6RvnxKWTVpVKZKcGql4RYV5pCRMWRkAYKJJdcZrZ_LReSg5HacvKHlcpQkwRAXrmzBsPkS7J-JtHHWjxTzMGN6SmAtgDPsdXKZ1w5fenrMjOgs2o8IKoskCQSszMzVH9-Xoe1KRVpY5k-ENDXvVlLiht96U1VQIl9NcgfDu643ddYl3Oo8hx35Q7PFg24DFraVi3Ad9ROLLcjhOoIlGpgk2rlpi9rioiX32IiatDDAgJfI__QgtXCjdFaEXeSgSY2HuKpubOW00alzf9jr-B_csfZXtCCNxvCW2fvUFw3d_UTIDVcakOF-d_Tt7L1Y5aqbnW1ibpVXbAqSM_6_tMVKB45tgRqNBniO3wm3k49l2HwWzvXRsw8aoqWboxw0qGA0ToLKvChPqBPScKxIk2XVNN_FE9qKtWwjyWHYXl3rVlspEhkCOhWNorxu8r2Wk8sTye9lmTDE_Rf3XXhq8MkKIMvxs9sk1cCjJ3zXMCOyqs6rF2DYJ2GQXC-S6E1B5Ats2HoVvTkASSNy506MLGyPId6QiXk2Yk3_0uGwy5AIT1ks91bp5uPM40OCgFK38VhzDoHp_sSjSTeamEezy83YFHbwmY35H_YYZr3CdpWwFA6oewu5dtVWeO4RKTge6qNfAkplnQoMES85USnG1clw9fGJcDG7nf3DNrQWzUInOtwg7DNpP7zycPN_SgRl_PIIdof0WEZ-2ExIaPsFGHUsljMviyFHSEPrRMPQw6ig3eVWvFvJMVBRHrJG6q2KV9mt71rHCtGrwzrwsslCyT_dIFwm536yNG15y4BkxBx-IaDGdAyCYV_lAQVf9ZzyABKgl1cy1lYXN0LTIw3hA.m3u8
 #EXTINF:-1 tvg-id="kick.zeon" tvg-name="🟢 Zeon" tvg-logo="https://files.kick.com/images/user/6029147/profile_image/conversion/72043cc5-9541-4fa7-9fa2-5066ff5fd31d-fullsize.webp" group-title="Kick",🟢 Zeon
-https://fa723fc1b171.usw21.playlist.live-video.net/v1/playlist/CocGb-3uYPNS0CRh5Dtu1LSMBJb6XfwTzlpc5b7kGJdlkW08L4p1-5LukFM4Y-FGD450s-KFICozIXQ1gcOtOC5uwHeiH_AXicLA1DuZG0LUGX6NrmfVAbuoEaF0qqoiDSmOLeP1WihxtlH6rRcSwAdBLhuLxMKKpLH1bSchCK2bmHYMMwZAl_HY-YuDcfsXkvxwpmdb8KQLnEkGuIr23PSgyitRUhA6g0G_ruMFjcc_X9ucX3dfESphAGjQXO7waVMItk7TWZGQ450CQCMT35gOkeaJ1a_st01YPeqkwJCh9pLNwJusU3FKisKaWYxDXgUWDlS-Ga86dop3jIGCCWi7dhZ50R3DH3fNU5NefH1boNYjb7mvYs1C2EwUiPCMN5lXdzoDtsv0BYdPHxdw1bZbmbmnYxqBmBmfrUW4CABfi1OxISsQR0VVTPhTIghOdehSAncbmceC6vD73Af8A3ibpVYQLzVT_8tRSIQL6TBxqCbMXOMBp71wCjH5azrx_6EK8rb9-Qo2CCE-bdB2knGOHglCLdiGdBjiIR4_BCQkUt2EKvDNtbhGXv1GX0p7k7tG3TJj3NX7qMliI8_08QTeDla27O14LZgo0llpJcgYXtH90xK_Y2Tw_sU5HLWzeYG7X-unoDnyEG4BNI02eLpiQOv27DGtUsQWqsBgIWG9h5o3FOaltXkPDWhpPfz0iVcyiACVDs95iAGapV0QF-s1yQtrG8ylFRwFIckngT3cdeBz2BpeoSaeGpwnj3dCj_i3WfU1aexCPVOimfTcHRKniGbi0A1Va356M9sv-5ALorTezhTqVnyOSd-Bo02glWR3qJj09l5lW5m2J-J8Q2P7O2OhiGErNu4HpuyOzbBTRJjLxT9gL4UKfJavRr2DB6j38veWJtlGyMQCsqfP2SVku4BMVsb_VsrlkReae6m8ae9i-GvJEZ_Glxdsf-cqehYKS_-J6zOZsWJKs9iYhw6GYALkOc1rC_Mh5W6QdXwGbxyl7oSAgesu1VSJPiH3eQ_5B4nFOFTjhhoM32iexSOv7oJwj7pKIAEqCXVzLXdlc3QtMjDfEA.m3u8
+https://fa723fc1b171.use21.playlist.live-video.net/v1/playlist/CocGg-OnabxJUC2VkyTRyD-C1aA0VMg6qbtF24oOhtrl4pN4r-ondEz9ECqhFP1Z3L7wSdv8jdGTUCBSyJXf3sPJY_9KCxNm1Rq7SbUm2Y9XyfyUeULXeWEwohANKK76Q5mUrXWmGtfIxqc8hcrwhL0uft4FxsKjqRd_INH8PdCJNVOKoCdbjXCqIWo8BL_g9MUailMp2-m1bkIMeJ-T8hSHX4JlPvQx9vRJU-NQL4rISYgXJfj1x4td4qyuI127QJPyIYOb3Q19KcKpOyfe0QJjj_vTwqIvCdA5BgefqHvNee_pmcE63FdfHoFBUxjqqKDcSNjLoM9tc1zN8-KxaYEYQJL3q5jzKpydV2vk0KIv3VDo7oYUJad6bYy_8_RdMFea_dO3MERN81HRRTxsdgFWzqDlal8NLFp_klj0RlnCZOLjHEaTovcZFEWqpsCMcaGos4bxV-gzV-duNhH0fBmnm88ExApFCcXtnFocQzcpF52688m-_fJuQmvoMJjC8qzgxf1JbdJyJXswHGk9OhDAe7IByNBJCXx1b6TrbowzhCgZT6kugdC8kR1JNQ_UhfhILC4SV83j1pb29T0A89gfRODiPuFTP_POMIwCM5J85U7DXoXc-mrlg9T4Nw-bpXI4i668Xa9Oxam0cjYupaGw2WOZT6rkuYF1z0EFhByXrIpS9dGQuhu0lCmfmjsBfYyPuHh-C1vLTVr2LQAg8wnYMuSsOo_Le1QAs3egIk9XMDosbobGvI4A2fsDGPQcULWVokrIJPjkhbCrH6LO_jNo6cA5MmZ4-ogAJgxyLsa3lDKPJcxelwV98PfOcoxFtJYC-MKyxxtoXqzGHeD-DSCcFEW9NJ2ThcRGHwoLIWtszFaJMA-b76K-ZQoX4N4ayqMIaoK7y4jFK3vHxaQfmvU2Buhge4NH_YuFaNNQwnzIFkRL0fKXXrJaFkkyYz_ua51Kgimj2Mme-pVZuNewSujT2V1oXeqBL7EsjSA7SCjV1cAocoqhochufYJl2Lwz6fibw3h7nraQOBoMbm82WvZAE2PN2476IAEqCXVzLWVhc3QtMjDeEA.m3u8
 #EXTINF:-1 tvg-id="kick.miafitz" tvg-name="🟢 Miafitz" tvg-logo="https://files.kick.com/images/user/26401243/profile_image/conversion/f63ae9cf-53da-48d8-b7f2-df634244caa8-fullsize.webp" group-title="Kick",🟢 Miafitz
-https://fa723fc1b171.usw21.playlist.live-video.net/v1/playlist/CocGYP-Kak7jh5OTbpMa-dTVLxn1fsIx900wFmNwspj0P4l8W9MmQV4U8PJVpHpJ7PqPp7k_YgvdVWvjAMwRN7s_eksBIKajR9CeYz7m_J1Pk3WTMe3MZ3uj_ADCc7Qagi3Z2MDLwMWSux3v6x1FxfRDz-6MsK3k5BBeQiBe1udKWE1GL62NXYwRkfhNadPsMSEd5_h7hCpBhizc6VvRveqCEoSTlFk-rMwTeYWVhd9zNf801QxHdgSvps3FJSq8rWpIDnBRoQcFPHdobrVhxG9fK9R-Krhqyo3_2L7MNoW-qFrrWswjizeMqqWcTfGueN1LqDRW_nmveQx3J4pUqx8JD7RXE9uQU3Qg0VJcYgE0Fe2qKng6-JDwuA_QX5bSPBZnE9wpnkTkGQo4SIDsipLYXZvMSH-9XzDxxGSbGduoO-NjlBE_NEIXyjwxqUWKvsrAdDnUecWkTrXTP7_FO4IPBqmp5RxaYfXvFwaYEpefBEPJcSFfSywyvVEkViTfPbg5dRi2SZ7QQNesqeBmMu_MxNOSM0Cq8-NDb656wrP1EIZ32vHPxj15ol5gLTPqxB4-Z0tQIOGlCsG7E7JkcIR8EGBwvDp7QzGwry7pfgZOw6EcXePgcC8oz5kEPNUmTku-imZ3rzc6R92BYaXcnhaVf1TKwJU4zDw9cE7C7C9A5Ml8clbBBQDI9pfgOA9cgfB19WPi9GYnERIV9WTOMYdVcoWlrKcfIlElNALHFeKlOxQEFg7QOD950u4qBWLaGQr-5NTgiYt-d-EYY71zxY74OhEGu-CLvhy57wmdzKhXa8anvO1wDsn8r8s339vY6z5j8VERFf1S9M7hqkkcSfgQEg_CJNCPqA2QF_CepxyjtojblKPjYhm7cuGzUipap0IJaF8lRvHzpRHIBlPRvzmvaHOy82F11yPLK-Nr9N_tfgcYnJzFyjrzbI7xmpCBY_yW6PMnBD0GBcdZZ-U4TT77KMHMWmUL71fh33CNsUbqc794MIq562EKm7KfgglQrY1pArzwdJWpJRoMLoQCrlVRdtVretATIAEqCXVzLXdlc3QtMjDfEA.m3u8
+https://fa723fc1b171.use22.playlist.live-video.net/v1/playlist/CoYG7SmmxMgTyPu6a30n8TFqOOuIh8qw-l2-bAzmw9mS4b_a2pF9wql2LinQvJN1sXDpzkcVCgjYQWswvM9bkOlprjPd-XmL28KG3FxFZpGPjhPK2yB5EoXhxI1Ck8zdkOayughpNeEnKCFbFAkzPX3lQlj9GFj8UYpoCOzqqNmo5Ww9tXYB2Bm3q8I1JGnRwcNAbpPC0zJEnXdwG5cFCsaQaOZJlsylnz_1qxT0J4T0SsEIBoATbBVC_T92KSHWXNRTqvPb1D1wQHfh42JI0VQXsp6uwtE3DEqbzAmTtHo9cOVg9iEDDQMDf0hEsu6ovmARN0j4hQsPM9_WxN6QEcn_-P7rGy09o2TwF-zd-erDD5xY_CTUojsUsM73u3aypDaR80vsHfj8gtUYWi8vHD_qv5NryXFY-SuHpuTVJ4OUgaqAnCkzgW3IE5dejn8m3GNY4LBbNfbxKrHSo2SYbbeaUVFbCZc2H_p00fNyZvbmQGdrRORJFmX4uaM--SUadMltgrNFWv0wO3_MIArNUmfP8r8crP_X6p4qILzJ48eFiqqRz3aZOcN6neDxaNpr5iq5moer2clg6J-NPEEhwt9feA6Y3whw_qJNo52HLrsqdRlIhBMjagpyI795IMoCleRzclwNR-NMYde7Q8WZqdApHNUS_bLo7vp1jJfzfsG1pmrX1L6VOBKBoheH9u2TtNHg4dOpHqsSgz5BmSgWd82Z8VRHuZdcGMn4xUAXuOA00ndC7L0wMTwBUNHYJ5BZPAEs0zIJ6s-_V2a0VoNl2q5GC9rEk9LGwftODDJxscn8IeT0lM2FqDZLqH5MxupvAq-ZedTED9PmVmVnBgaLtpS2N41RO8Vao3Cq0Fn9kYNYokP_cl0_tzrGGNImkCMTaGIFsnc2JFHBV4JJsNX8tl4E54Kewa-7KWrsFlzGZCoUE54PH2cbmKtYNGFv2hCYLiVobcuxe__n6gn_gV2wmU6QZpq2NfpkGKsCKF_-rilaw_nMMg5tqrYd_Y_ErRRhoNqMd2DUqiZjGgzPaHrAvw-RnfSF9RYgASoJdXMtZWFzdC0yMN4Q.m3u8
 #EXTINF:-1 tvg-id="kick.uthenera" tvg-name="🟢 Uthenera" tvg-logo="https://files.kick.com/images/user/7647446/profile_image/conversion/0b68d46c-9043-4b0e-9b3a-e13ec6b6e96b-fullsize.webp" group-title="Kick",🟢 Uthenera
-https://fa723fc1b171.usw22.playlist.live-video.net/v1/playlist/CocGRASp1GNowLWnD3F8HvwzThdg4UrD_xuPvzdeQeRfkdbPboRCDuqZwdw_SdUbtd_MgweOCEdG_8KETfd1mYYX_qIYqiUhUhDdg29-2k2OWG7vxexYUib1scNjH5XJ5KLE7VBO7jELT8ZaGUMd3jV6BA1mrZxUmT0LQ21AWdqwsAoH7yZjsFOJKGAInn_LIN4lvOrHS8e-X56vDTPvkkkB2qvlSk60ChojWbXFC1FcYGf52wQT0C-Ko8DAsKRRYcEjiE3iUBMM1S4Va2aeAFYiqBYvCt7iwE6SLxPnWsR2o2StBHiQS93QlEF53FuAf0jMQ29On1VrHvtB_I0JnCVrzlTufJpEVq2uodToscBDGOla_Wg793Tq-c_3OJ2D9O6mA66ohxlcV8-f6h6uRyHi61f217S3pweIdAJxPfwN-vEnEBaevI1mRIGn20NLi-AB6DflBCMvqwM9WcOBJzjvScgIsfk0a9SvTxnM381H_-MMUWmS2D1h7JFpPh35mVx30YpGd4RTab_xKSl_ZqCNXIUuFVFqxYGpEBqh15H-YExk0CCrTtAhYc0E4QiUXuwGvGmf0HB9allGZcA2UKT8WJSmYNAj0nXsYHiEpV-JjNNDJjj_3FtSkREpfqSPptkuN7-yvtFEHFkAM7x6TXTJWcH04o-VDJkwRjhha0OqojZ7aUAVkAUktjCNNCWJMAGtd47rmQXlrLOULgyA-_sUFSM2SY1RcPPTS8CLlD3xs6axAnvjuBkLDwmpOrahB75siD_Tv0zCtwM4HkZfkv02Cj5BXjHRS6tGh-aYaUtAXnsfVQAf9bGIE-zilGk602MqbH5DvM1_8ioUxxY_QeJTKnlVbFw07X1M8tT-DGUM0WHMoa3Fue6ECsH2DjW2b7xvd1HVYS8WpfFNEPjHkX1M-3mAKr-zfFqk8GGcUBBvxg3bvxzolq-cJgzaAN-zvm2Cr2bIpB3DvBZSJgOaOqBGlhU40TkzN3La13BC5SzzHxok7gXaVwGcsIAreb6Y09cP3b_lc7-dARoMqB26D7qjro9Q_4KRIAEqCXVzLXdlc3QtMjDfEA.m3u8
-#EXTINF:-1 tvg-id="kick.nuriben" tvg-name="🟢 Nuriben" tvg-logo="https://files.kick.com/images/user/13204303/profile_image/conversion/06dfd373-ff14-4038-8e9e-c7d4857d08d3-fullsize.webp" group-title="Kick",🟢 Nuriben
-https://fa723fc1b171.usw21.playlist.live-video.net/v1/playlist/CoUGeFMrHC_4f22HucvjVYABbw7OS_okDpXwhLkx34z5pkcrYPy4L0QCwHv0vjbRY3P6rBQSlJf0x138L3I-3yx_zAkO2SINaGgU95zOLq1sDPxL6WyWEOZAMjwLsmfOrOzl3zRFvkyG3PCjQfbHcj3CWpPr6ZPuBHNckP1AbY1XGFbPPX9f9UBicMvjJyzxJyCkxgJ3FGxx85Aq51-rKglU4KXohuMRbTTUi7ckbSDC5kR87wnIrHSlFOKC_oBgnUUgWBkEaaVB7NjzPTPSAYcuM6tMU7LTztFgDA6LYPrwPKGApOzpj495ik9EpUlce9vLvftmJP7zMRtHH8X-3b4mK1zcguPmHr-LP9dkJSStNY0BkeTMSvafXMAN55HrzPLaJ-lsmJSnbzHvDeQjSKDDMTkytK91NcYd8xp_HWBsq-r_aSNG3fzwCV-N0zTeKyI4S_6W3dGBbBXn0WhYYR9cBZh1PH6V-yTvy8Ugh2sh25r5X3-YikhcYOOr8rQR1sPI_Z9LCl_R_ZUrtuZ6rw5mvy7ieo0Rav6wJTRHyWLhe0jZcqeIrC5zw0GaChANwlS9v0w6MM2h-5C75oJ1uifVWX2TrzLOAF2Cmnz-F8fczwMY2JDptTY7y9WxceApGJWntGnhE48ir91zIT9mer-K7cWUiiwQQhiSVOeyICHnEiSH5DD3TvHrm8fmEA9HnfNjCC0-aDtk4pVIupZwKxL-BkAR7eMzj0t8bdvPX1ELezFxE_qK8Ckp9Huki7xPUuIheChIKR6bcM-uxwu5XOqYhlWYzEXv466Rl6BwMsO9sLI07QCKYPYf7API9UzpAJyKvboLESztj6B4O08CxhDv0q4X8NWUDZCXPkg-l8TCKl5Dy9aQ9OxVKispkaoO-82l3PTennoKL2S7tKk9jYnpQ3AreQJ9DYo6E9-FIJKlGWpxiVxFINANjoZjaB2E7ZKsKzB2aVYcfWRw6nq6fqstZ8yo7uie2nBNvI70mFZYXFPyCnqQtAIKWAtNKiGALglo3ahQV_EaDA7kYZgie5md_KKuVCABKgl1cy13ZXN0LTIw3xA.m3u8
-#EXTINF:-1 tvg-id="kick.sizophren" tvg-name="🟢 Sizophren" tvg-logo="https://files.kick.com/images/user/49097/profile_image/conversion/770b3d9a-3f45-4032-90af-0050606a6e31-fullsize.webp" group-title="Kick",🟢 Sizophren
-https://fa723fc1b171.usw24.playlist.live-video.net/v1/playlist/CocGsT_k7LJSwNxmJmGQffWRR-DKO5sJmk6Bi6JB9pEJpKmkMygJBDOoYpVEX3J8vk-s32ZMkCGPpRpfU7HaWdzawUx8UnDm6oBaHzBc_7TfvxFuKnAygKnDWiuD66pPZMgTKTixiImxAJvA_4vE8KGyIaOmV6QGIxDd-evvdTocYDxiraSxcsVLZSTr0x58_LlgoGU-XQpCKVNPoqtTwdi9BRYZIHFRPvCNkOIjII1Q2lRbPfjnKpTNjDWyPYnFR-xXV1Bbxhw3k0O7_ET59eNhstS_M4IKun3PCRM4AbSGAkKoeGcD7Si5EI7BZt0XNPXYnXCGDRTxHBuH5T_DqlUGvyE2fwHlZ5aK9ymZv35Wx2aVgqxZK75SLJRY1E-u4k-MH9PSE8b7rE0V56HLuqz82N75Wn2G_yIswg-JLehjiz4mC2TyKP__27zOzmF2EF5EqsLE2MQxygG4ZhtsN1t021-IU4oZHlypRv6ZMUeCcaygRVcPhiuz543aXUAgFFYH0DM8UbwkBLp4FBmlaPhA12k_WstnCaRg_Xm8rOS7AntFKfJpY9J9DNTynXniSyoJxbaFV4sSzlPPCRcg3cpCi7bKUD6l4-xnkzBzBPTdHqPbEhsurd6NjO26RfXp219_fH2vkSmYvRR3X7JD_mQn-hUfn2nw_8_b2wIpHLAR4hgJ8K95VjR2FG9dxHfZBsjvGnPh36yhJuM7ZFTQRuS_xgOQnLGF2VLdGvXxAqosRcx1HQ1JbQ_e8TiOaN53KbInA3HM_wscrn-B4POwwL--QQptgdhHZRlIAi_yNKdxznWY0bKmKF1YAxBgS8z2r8OttAfiyE4xhGiDFGPTekERU0Hk89-OuFGFEHNYIwpN-IHQr9lILsOwrEmIYsjSyg0fmYP1GlOPeDhnPUTtXWQWd0Sd97xeOe-aE0T1ZJVdWmGAAdXyfdsZ6QvaVgyq76Amr5QJA58LJ946MOAq3oBweAhq10Q66vmh9aMXQFmDZjo3_LhZo4TwuYi2NqOqwANB-Ha6h-Cs-hoMHwxbzmkGPWdnl5odIAEqCXVzLXdlc3QtMjDfEA.m3u8
+https://fa723fc1b171.use23.playlist.live-video.net/v1/playlist/CocGS9Wg-Owy2bQ7NYlPuns5ko4F9_J0oHh6z_1QmnRd5UG3gr1r8UkPxYtZNqkCh3SsZgNAaPKmMVqQ9LM5LBtwtGZT_8X_PQ08FclfHOmQ7SkZ1t8w4bmWTTYXFzG1ABt0mX9TYQ3R_tbCzpNjRKs1XgTTtZkn9dPsv14sjDqyKN8mVyOxsIJCfLVk4t2T3PN_IHFhhSeXmHJmbcz-0Jk1eXCQBTbGnQQR1ae26ZvauAzJ5se9JKeTF0VRiiLwttNNCIdAaV-AK4uGnssBj26cU6rOSDkOZk2tpu9iY7JmwGoVLO8BBRZw6kP109GvwbvHmEVPXYkHwCO4XDUZWnZkizS0yvKXBd9v2fWHmqyJVINCtvKFSqrLhIJSnIsQ94cwtkWJo7kt0Veu4ZfVAxY3VsZzuXidOrcBqF_lDPkJPP8aI1A4nMORsVLy0SfMeFiG2FBRoW_Ni3Gx1rhtRB7EIk70aPvLzYCO36iM0s-On6uQZrd6wyRhiEhKxz5x5QB63qt3ZkcmiHyuAo60jf7V78jso5VHy7xaWZw_Cs15yuHsEUeW7Lx6vIH8w5oYrF5qh29dM46JrTxHfV3v2Sb15ssJFuxdOH_a8XTNsh-__NgruxafLkXeGcR8Z-WppVo_imLCacGwkdLNrf_m8iaTavhlVAOeilsomOmpBAZ60HAoOENz3ARWQMIhN2XZIVkBBd12zumDYqiNpe43KaJdBqJF3R_ziOtEfOx3swXtPvxLQI36NwXH7EVpoU483s7AA12et2rXKswVQdFk8e2qo-us7ukDxXblaR8NDMhsA4Fgj9Q65PE6t71rt02BlE-UAYS0FMJZ9-7NT_Aqj2BLQuU5HHG0gOHIM3-DmGvOQi75eXvkN5B5Avkec8URHL30yuPhRm9WKaLIPEgUzIVdkJnhVjnFipk3tjENhmaB7bhnBxv4OoPZ1tVX_1W1OzjNSNeAYWoIxxkO340Ywzc9hGyXTF2RT4nGiEAllcpJmR8zKeR6TVbjKA_vEeZTeV6GalDJKmG2_RoMDAyRqbn81SPtd62pIAEqCXVzLWVhc3QtMjDeEA.m3u8
 #EXTINF:-1 tvg-id="kick.rraenee" tvg-name="🔴 Rraenee" tvg-logo="https://files.kick.com/images/user/27259381/profile_image/conversion/b2f4bde9-a1e6-48d4-934d-d9d7c6e39a09-fullsize.webp" group-title="Kick",🔴 Rraenee
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.wtcn" tvg-name="🔴 Wtcn" tvg-logo="https://files.kick.com/images/user/1045493/profile_image/conversion/0fb7819f-5927-4353-aa50-da918b6f6aae-fullsize.webp" group-title="Kick",🔴 Wtcn
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.hype" tvg-name="🔴 Hype" tvg-logo="https://files.kick.com/images/user/25790533/profile_image/conversion/251e66c6-1070-4dad-bfbe-e130653c8930-fullsize.webp" group-title="Kick",🔴 Hype
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.jahrein" tvg-name="🔴 Jahrein" tvg-logo="https://files.kick.com/images/user/26616760/profile_image/conversion/97866306-2c85-4e3b-8c36-d96188451489-fullsize.webp" group-title="Kick",🔴 Jahrein
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.kendinemuzisyen" tvg-name="🔴 Kendinemuzisyen" tvg-logo="https://files.kick.com/images/user/26667654/profile_image/conversion/d7a52101-a275-460f-833b-dcbb34334e49-fullsize.webp" group-title="Kick",🔴 Kendinemuzisyen
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.purplebixi" tvg-name="🔴 Purplebixi" tvg-logo="https://files.kick.com/images/user/26899007/profile_image/conversion/3d14206c-bdff-422a-9900-a386466dbb45-fullsize.webp" group-title="Kick",🔴 Purplebixi
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.elwind" tvg-name="🔴 Elwind" tvg-logo="https://files.kick.com/images/user/26542636/profile_image/conversion/85f46b9d-217c-47f2-8b37-0a6228a19fe6-fullsize.webp" group-title="Kick",🔴 Elwind
+#EXTINF:-1 tvg-id="kick.hype" tvg-name="🔴 Hype" tvg-logo="https://files.kick.com/images/user/25790533/profile_image/conversion/251e66c6-1070-4dad-bfbe-e130653c8930-fullsize.webp" group-title="Kick",🔴 Hype
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.ebonivon" tvg-name="🔴 Ebonivon" tvg-logo="https://files.kick.com/images/user/27120330/profile_image/conversion/a627ec1c-e650-4dbf-b294-812b07884b2f-fullsize.webp" group-title="Kick",🔴 Ebonivon
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.elwind" tvg-name="🔴 Elwind" tvg-logo="https://files.kick.com/images/user/26542636/profile_image/conversion/85f46b9d-217c-47f2-8b37-0a6228a19fe6-fullsize.webp" group-title="Kick",🔴 Elwind
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.eray" tvg-name="🔴 Eray" tvg-logo="https://files.kick.com/images/user/11096104/profile_image/conversion/a2df9fbe-2a1d-4fe9-a7a6-e8689b9e947c-fullsize.webp" group-title="Kick",🔴 Eray
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.kendinemuzisyen" tvg-name="🔴 Kendinemuzisyen" tvg-logo="https://files.kick.com/images/user/26667654/profile_image/conversion/d7a52101-a275-460f-833b-dcbb34334e49-fullsize.webp" group-title="Kick",🔴 Kendinemuzisyen
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.mithrain" tvg-name="🔴 Mithrain" tvg-logo="https://files.kick.com/images/user/32423480/profile_image/conversion/a16d9953-93be-45bf-b12a-b002c890f7bc-fullsize.webp" group-title="Kick",🔴 Mithrain
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.nemesis" tvg-name="🔴 Nemesis" tvg-logo="https://files.kick.com/images/user/15970244/profile_image/conversion/ec3c9ca9-9cac-4c29-9a4f-5af1d0e2770b-fullsize.webp" group-title="Kick",🔴 Nemesis
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.limon" tvg-name="🔴 Limon" tvg-logo="https://files.kick.com/images/user/62873/profile_image/conversion/40b55ce9-c98f-4056-880d-1f172cd95ce7-fullsize.webp" group-title="Kick",🔴 Limon
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.chips" tvg-name="🔴 Chips" tvg-logo="https://files.kick.com/images/user/26899668/profile_image/conversion/67913825-fa0a-4c7b-9d25-586a36e80a8e-fullsize.webp" group-title="Kick",🔴 Chips
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.cordiseps" tvg-name="🔴 Cordiseps" tvg-logo="https://files.kick.com/images/user/28526594/profile_image/conversion/a3c622b7-c82d-4578-9263-d571e2f06dd0-fullsize.webp" group-title="Kick",🔴 Cordiseps
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.tolunayoren" tvg-name="🔴 Tolunayoren" tvg-logo="https://files.kick.com/images/user/366405/profile_image/conversion/c029092f-fc3f-44c3-b099-970a419a6355-fullsize.webp" group-title="Kick",🔴 Tolunayoren
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.pqueen" tvg-name="🔴 Pqueen" tvg-logo="https://files.kick.com/images/user/27486435/profile_image/conversion/b9d0705c-c9cc-4dec-999f-53d3ee0014b1-fullsize.webp" group-title="Kick",🔴 Pqueen
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.annadeniz" tvg-name="🔴 Annadeniz" tvg-logo="https://files.kick.com/images/user/29001476/profile_image/conversion/cc23a8e6-377e-467f-afac-418b110fb214-fullsize.webp" group-title="Kick",🔴 Annadeniz
+#EXTINF:-1 tvg-id="kick.cordiseps" tvg-name="🔴 Cordiseps" tvg-logo="https://files.kick.com/images/user/28526594/profile_image/conversion/a3c622b7-c82d-4578-9263-d571e2f06dd0-fullsize.webp" group-title="Kick",🔴 Cordiseps
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.omeredic" tvg-name="🔴 Omeredic" tvg-logo="https://files.kick.com/images/user/26059842/profile_image/conversion/00d05869-a77d-46de-9cd1-ca8f071de41f-fullsize.webp" group-title="Kick",🔴 Omeredic
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.mirac" tvg-name="🔴 Mirac" tvg-logo="https://files.kick.com/images/user/424858/profile_image/conversion/86a3bfba-05f0-43c2-a36d-9dd3fda4645f-fullsize.webp" group-title="Kick",🔴 Mirac
+#EXTINF:-1 tvg-id="kick.nemesis" tvg-name="🔴 Nemesis" tvg-logo="https://files.kick.com/images/user/15970244/profile_image/conversion/ec3c9ca9-9cac-4c29-9a4f-5af1d0e2770b-fullsize.webp" group-title="Kick",🔴 Nemesis
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.kemalcanparlak" tvg-name="🔴 Kemalcanparlak" tvg-logo="https://kick.com" group-title="Kick",🔴 Kemalcanparlak
+#EXTINF:-1 tvg-id="kick.pqueen" tvg-name="🔴 Pqueen" tvg-logo="https://files.kick.com/images/user/27486435/profile_image/conversion/b9d0705c-c9cc-4dec-999f-53d3ee0014b1-fullsize.webp" group-title="Kick",🔴 Pqueen
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.limon" tvg-name="🔴 Limon" tvg-logo="https://files.kick.com/images/user/62873/profile_image/conversion/40b55ce9-c98f-4056-880d-1f172cd95ce7-fullsize.webp" group-title="Kick",🔴 Limon
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.annadeniz" tvg-name="🔴 Annadeniz" tvg-logo="https://files.kick.com/images/user/29001476/profile_image/conversion/cc23a8e6-377e-467f-afac-418b110fb214-fullsize.webp" group-title="Kick",🔴 Annadeniz
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.atadogann" tvg-name="🔴 Atadogann" tvg-logo="https://files.kick.com/images/user/26675357/profile_image/conversion/47b8c993-5549-47c3-b3ac-64f116bad53f-fullsize.webp" group-title="Kick",🔴 Atadogann
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.grimnax" tvg-name="🔴 Grimnax" tvg-logo="https://files.kick.com/images/user/1661824/profile_image/conversion/ddf64987-8906-48ed-8977-1c3d7074111f-fullsize.webp" group-title="Kick",🔴 Grimnax
+#EXTINF:-1 tvg-id="kick.mirac" tvg-name="🔴 Mirac" tvg-logo="https://files.kick.com/images/user/424858/profile_image/conversion/86a3bfba-05f0-43c2-a36d-9dd3fda4645f-fullsize.webp" group-title="Kick",🔴 Mirac
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.naruto" tvg-name="🔴 Naruto" tvg-logo="https://files.kick.com/images/user/1572589/profile_image/conversion/4e40b5f7-1ef2-4332-8c61-fe83bb69bb5e-fullsize.webp" group-title="Kick",🔴 Naruto
+#EXTINF:-1 tvg-id="kick.grimnax" tvg-name="🔴 Grimnax" tvg-logo="https://files.kick.com/images/user/1661824/profile_image/conversion/ddf64987-8906-48ed-8977-1c3d7074111f-fullsize.webp" group-title="Kick",🔴 Grimnax
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.tenekekafalar" tvg-name="🔴 Tenekekafalar" tvg-logo="https://files.kick.com/images/user/26100610/profile_image/conversion/default2-fullsize.webp" group-title="Kick",🔴 Tenekekafalar
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.levo" tvg-name="🔴 Levo" tvg-logo="https://files.kick.com/images/user/26205229/profile_image/conversion/05fb5896-54b8-4626-9efe-5fac7e33800b-fullsize.webp" group-title="Kick",🔴 Levo
+#EXTINF:-1 tvg-id="kick.kemalcanparlak" tvg-name="🔴 Kemalcanparlak" tvg-logo="https://kick.com" group-title="Kick",🔴 Kemalcanparlak
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.eastergamers" tvg-name="🔴 Eastergamers" tvg-logo="https://kick.com" group-title="Kick",🔴 Eastergamers
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.closer" tvg-name="🔴 Closer" tvg-logo="https://files.kick.com/images/user/5618991/profile_image/conversion/85763ad7-1ab1-4974-9410-4dc18ededee0-fullsize.webp" group-title="Kick",🔴 Closer
+#EXTINF:-1 tvg-id="kick.levo" tvg-name="🔴 Levo" tvg-logo="https://files.kick.com/images/user/26205229/profile_image/conversion/05fb5896-54b8-4626-9efe-5fac7e33800b-fullsize.webp" group-title="Kick",🔴 Levo
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.naruto" tvg-name="🔴 Naruto" tvg-logo="https://files.kick.com/images/user/1572589/profile_image/conversion/4e40b5f7-1ef2-4332-8c61-fe83bb69bb5e-fullsize.webp" group-title="Kick",🔴 Naruto
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.holyphoenix" tvg-name="🔴 Holyphoenix" tvg-logo="https://files.kick.com/images/user/26132278/profile_image/conversion/677aa663-7d3f-4dad-b894-3ba87da0ce1c-fullsize.webp" group-title="Kick",🔴 Holyphoenix
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.armut" tvg-name="🔴 Armut" tvg-logo="https://files.kick.com/images/user/1132121/profile_image/conversion/944c61d1-2281-4ea4-bcad-2c7adf2265ca-fullsize.webp" group-title="Kick",🔴 Armut
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.closer" tvg-name="🔴 Closer" tvg-logo="https://files.kick.com/images/user/5618991/profile_image/conversion/85763ad7-1ab1-4974-9410-4dc18ededee0-fullsize.webp" group-title="Kick",🔴 Closer
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.thaldrin" tvg-name="🔴 Thaldrin" tvg-logo="https://files.kick.com/images/user/33599906/profile_image/conversion/352d3e64-1564-4cb7-bbb0-cd266ca8d86c-fullsize.webp" group-title="Kick",🔴 Thaldrin
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.unlost" tvg-name="🔴 Unlost" tvg-logo="https://files.kick.com/images/user/44974706/profile_image/conversion/366a4737-5046-4de3-a0e8-7361850a2ff1-fullsize.webp" group-title="Kick",🔴 Unlost
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.berkriptepe" tvg-name="🔴 Berkriptepe" tvg-logo="https://files.kick.com/images/user/26075614/profile_image/conversion/59fb7462-5dbb-4fa1-a406-d019867a7274-fullsize.webp" group-title="Kick",🔴 Berkriptepe
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.nyx" tvg-name="🔴 Nyx" tvg-logo="https://kick.com" group-title="Kick",🔴 Nyx
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.tunatavus" tvg-name="🔴 Tunatavus" tvg-logo="https://files.kick.com/images/user/64822983/profile_image/conversion/c07ac848-5abd-4907-b44f-285bbab2f411-fullsize.webp" group-title="Kick",🔴 Tunatavus
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.berkriptepe" tvg-name="🔴 Berkriptepe" tvg-logo="https://files.kick.com/images/user/26075614/profile_image/conversion/59fb7462-5dbb-4fa1-a406-d019867a7274-fullsize.webp" group-title="Kick",🔴 Berkriptepe
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.unlost" tvg-name="🔴 Unlost" tvg-logo="https://files.kick.com/images/user/44974706/profile_image/conversion/366a4737-5046-4de3-a0e8-7361850a2ff1-fullsize.webp" group-title="Kick",🔴 Unlost
+#EXTINF:-1 tvg-id="kick.mezarci" tvg-name="🔴 Mezarci" tvg-logo="https://files.kick.com/images/user/2982658/profile_image/conversion/44c1e5c9-a058-47d0-a2f5-8e5af6b1ba93-fullsize.webp" group-title="Kick",🔴 Mezarci
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.barisg" tvg-name="🔴 Barisg" tvg-logo="https://files.kick.com/images/user/50964154/profile_image/conversion/c48b5bc2-c928-4755-b3b8-ed5648f12e80-fullsize.webp" group-title="Kick",🔴 Barisg
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.ilkerfirat" tvg-name="🔴 Ilkerfirat" tvg-logo="https://files.kick.com/images/user/32605357/profile_image/conversion/416bd1ac-1079-476e-b8a7-f13813eb7c0b-fullsize.webp" group-title="Kick",🔴 Ilkerfirat
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.cansupadre" tvg-name="🔴 Cansupadre" tvg-logo="https://files.kick.com/images/user/28192748/profile_image/conversion/aac7ee01-87df-41e0-9d0c-a4f4c94987c6-fullsize.webp" group-title="Kick",🔴 Cansupadre
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.mezarci" tvg-name="🔴 Mezarci" tvg-logo="https://files.kick.com/images/user/2982658/profile_image/conversion/44c1e5c9-a058-47d0-a2f5-8e5af6b1ba93-fullsize.webp" group-title="Kick",🔴 Mezarci
+#EXTINF:-1 tvg-id="kick.ilkerfirat" tvg-name="🔴 Ilkerfirat" tvg-logo="https://files.kick.com/images/user/32605357/profile_image/conversion/416bd1ac-1079-476e-b8a7-f13813eb7c0b-fullsize.webp" group-title="Kick",🔴 Ilkerfirat
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.rogueroleplays2" tvg-name="🔴 Rogueroleplays2" tvg-logo="https://files.kick.com/images/user/29880571/profile_image/conversion/5edad666-421a-4320-9517-5979372ceca2-fullsize.webp" group-title="Kick",🔴 Rogueroleplays2
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
@@ -317,97 +311,101 @@ https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.hazretiyasuo" tvg-name="🔴 Hazretiyasuo" tvg-logo="https://files.kick.com/images/user/26432779/profile_image/conversion/c5b523f3-85bc-4846-b02c-3baae57b68ee-fullsize.webp" group-title="Kick",🔴 Hazretiyasuo
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.zehragn" tvg-name="🔴 Zehragn" tvg-logo="https://files.kick.com/images/user/26703040/profile_image/conversion/cb639fec-7c8b-4d8f-b6c3-6d915483462d-fullsize.webp" group-title="Kick",🔴 Zehragn
+#EXTINF:-1 tvg-id="kick.armutlol" tvg-name="🔴 Armutlol" tvg-logo="https://files.kick.com/images/user/28874980/profile_image/conversion/600701ea-252b-4698-aedd-28b1ecf09fa3-fullsize.webp" group-title="Kick",🔴 Armutlol
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.momoreiss" tvg-name="🔴 Momoreiss" tvg-logo="https://files.kick.com/images/user/24716341/profile_image/conversion/172d57f3-a9bb-4319-a2b0-b7c4cd3b6d4f-fullsize.webp" group-title="Kick",🔴 Momoreiss
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.shrbrk" tvg-name="🔴 Shrbrk" tvg-logo="https://files.kick.com/images/user/11419340/profile_image/conversion/1bf05c3c-d8b1-46a2-ad36-8221b7eb8cfd-fullsize.webp" group-title="Kick",🔴 Shrbrk
+#EXTINF:-1 tvg-id="kick.nuriben" tvg-name="🔴 Nuriben" tvg-logo="https://files.kick.com/images/user/13204303/profile_image/conversion/06dfd373-ff14-4038-8e9e-c7d4857d08d3-fullsize.webp" group-title="Kick",🔴 Nuriben
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.lynxcerezlo" tvg-name="🔴 Lynxcerezlo" tvg-logo="https://kick.com" group-title="Kick",🔴 Lynxcerezlo
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.armutlol" tvg-name="🔴 Armutlol" tvg-logo="https://files.kick.com/images/user/28874980/profile_image/conversion/600701ea-252b-4698-aedd-28b1ecf09fa3-fullsize.webp" group-title="Kick",🔴 Armutlol
+#EXTINF:-1 tvg-id="kick.shrbrk" tvg-name="🔴 Shrbrk" tvg-logo="https://files.kick.com/images/user/11419340/profile_image/conversion/1bf05c3c-d8b1-46a2-ad36-8221b7eb8cfd-fullsize.webp" group-title="Kick",🔴 Shrbrk
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.prensesperver" tvg-name="🔴 Prensesperver" tvg-logo="https://files.kick.com/images/user/8266121/profile_image/conversion/944725a3-5fbb-4a7f-8bd8-a003942007ce-fullsize.webp" group-title="Kick",🔴 Prensesperver
+#EXTINF:-1 tvg-id="kick.sizophren" tvg-name="🔴 Sizophren" tvg-logo="https://files.kick.com/images/user/49097/profile_image/conversion/770b3d9a-3f45-4032-90af-0050606a6e31-fullsize.webp" group-title="Kick",🔴 Sizophren
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.zehragn" tvg-name="🔴 Zehragn" tvg-logo="https://files.kick.com/images/user/26703040/profile_image/conversion/cb639fec-7c8b-4d8f-b6c3-6d915483462d-fullsize.webp" group-title="Kick",🔴 Zehragn
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.superior" tvg-name="🔴 Superior" tvg-logo="https://files.kick.com/images/user/26266127/profile_image/conversion/0acba207-7cb8-4fde-9613-f1725c98565f-fullsize.webp" group-title="Kick",🔴 Superior
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.kaanzim" tvg-name="🔴 Kaanzim" tvg-logo="https://files.kick.com/images/user/29187781/profile_image/conversion/b195e843-59d9-4d29-9320-31e28ba16eaa-fullsize.webp" group-title="Kick",🔴 Kaanzim
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.erenaktan" tvg-name="🔴 Erenaktan" tvg-logo="https://files.kick.com/images/user/27289022/profile_image/conversion/f1a80a6a-1173-400a-b417-e522aacca017-fullsize.webp" group-title="Kick",🔴 Erenaktan
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.eldorinaa" tvg-name="🔴 Eldorinaa" tvg-logo="https://files.kick.com/images/user/26350306/profile_image/conversion/da8786d8-be07-490d-ae38-9bce7c1c94d3-fullsize.webp" group-title="Kick",🔴 Eldorinaa
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.khonus" tvg-name="🔴 Khonus" tvg-logo="https://files.kick.com/images/user/29196808/profile_image/conversion/b83b5299-5127-4805-ab6c-1b15079a3b45-fullsize.webp" group-title="Kick",🔴 Khonus
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.zetsu" tvg-name="🔴 Zetsu" tvg-logo="https://files.kick.com/images/user/26382164/profile_image/conversion/b3b2e5ce-acf1-45c0-99e1-ff928092d06f-fullsize.webp" group-title="Kick",🔴 Zetsu
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.10000days" tvg-name="🔴 10000days" tvg-logo="https://files.kick.com/images/user/28434889/profile_image/conversion/dd1ff777-d0a5-4e7c-87f3-88e543d81fc0-fullsize.webp" group-title="Kick",🔴 10000days
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.sakultah" tvg-name="🔴 Sakultah" tvg-logo="https://files.kick.com/images/user/8787946/profile_image/conversion/e72f33d0-9fa4-4b4b-ba09-a61e9c7eb5d9-fullsize.webp" group-title="Kick",🔴 Sakultah
+#EXTINF:-1 tvg-id="kick.khonus" tvg-name="🔴 Khonus" tvg-logo="https://files.kick.com/images/user/29196808/profile_image/conversion/b83b5299-5127-4805-ab6c-1b15079a3b45-fullsize.webp" group-title="Kick",🔴 Khonus
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.kaanzim" tvg-name="🔴 Kaanzim" tvg-logo="https://files.kick.com/images/user/29187781/profile_image/conversion/b195e843-59d9-4d29-9320-31e28ba16eaa-fullsize.webp" group-title="Kick",🔴 Kaanzim
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.zetsu" tvg-name="🔴 Zetsu" tvg-logo="https://files.kick.com/images/user/26382164/profile_image/conversion/b3b2e5ce-acf1-45c0-99e1-ff928092d06f-fullsize.webp" group-title="Kick",🔴 Zetsu
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.prensesperver" tvg-name="🔴 Prensesperver" tvg-logo="https://files.kick.com/images/user/8266121/profile_image/conversion/944725a3-5fbb-4a7f-8bd8-a003942007ce-fullsize.webp" group-title="Kick",🔴 Prensesperver
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.eldorinaa" tvg-name="🔴 Eldorinaa" tvg-logo="https://files.kick.com/images/user/26350306/profile_image/conversion/da8786d8-be07-490d-ae38-9bce7c1c94d3-fullsize.webp" group-title="Kick",🔴 Eldorinaa
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.zald" tvg-name="🔴 Zald" tvg-logo="https://files.kick.com/images/user/1359211/profile_image/conversion/5eceb7a6-d0bf-4371-85fa-99ae950c3d9d-fullsize.webp" group-title="Kick",🔴 Zald
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.sakultah" tvg-name="🔴 Sakultah" tvg-logo="https://files.kick.com/images/user/8787946/profile_image/conversion/e72f33d0-9fa4-4b4b-ba09-a61e9c7eb5d9-fullsize.webp" group-title="Kick",🔴 Sakultah
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.exee" tvg-name="🔴 Exee" tvg-logo="https://files.kick.com/images/user/3561056/profile_image/conversion/42a56190-57de-4e4d-a75a-b5f7e74427e3-fullsize.webp" group-title="Kick",🔴 Exee
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.rhaned" tvg-name="🔴 Rhaned" tvg-logo="https://files.kick.com/images/user/29060053/profile_image/conversion/07e06c6e-b56c-44b8-aebc-b46ac52ff1c4-fullsize.webp" group-title="Kick",🔴 Rhaned
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.egoistpati" tvg-name="🔴 Egoistpati" tvg-logo="https://files.kick.com/images/user/31079107/profile_image/conversion/2ca5f6f9-4340-4e19-b08f-5e8dd37f24b7-fullsize.webp" group-title="Kick",🔴 Egoistpati
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.xs707" tvg-name="🔴 Xs707" tvg-logo="https://files.kick.com/images/user/23489857/profile_image/conversion/2eea17ad-2122-4838-88ea-9dd9060ef6b5-fullsize.webp" group-title="Kick",🔴 Xs707
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.wasabi" tvg-name="🔴 Wasabi" tvg-logo="https://files.kick.com/images/user/38973071/profile_image/conversion/ecc426cf-706c-4c16-80b0-e8e682ac37cc-fullsize.webp" group-title="Kick",🔴 Wasabi
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.maxmarine" tvg-name="🔴 Maxmarine" tvg-logo="https://files.kick.com/images/user/30704889/profile_image/conversion/5fd12928-f997-416e-a367-67152094e51c-fullsize.webp" group-title="Kick",🔴 Maxmarine
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.atakanbaha" tvg-name="🔴 Atakanbaha" tvg-logo="https://files.kick.com/images/user/6823325/profile_image/conversion/ffe580c4-fbd0-47b5-af5a-e256c228a089-fullsize.webp" group-title="Kick",🔴 Atakanbaha
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.arthasfyre" tvg-name="🔴 Arthasfyre" tvg-logo="https://files.kick.com/images/user/28295297/profile_image/conversion/bfb94f5e-54a2-4efa-95a1-ec34a0cb5b95-fullsize.webp" group-title="Kick",🔴 Arthasfyre
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.ariamona" tvg-name="🔴 Ariamona" tvg-logo="https://files.kick.com/images/user/1347932/profile_image/conversion/82ca39b1-121f-4d02-b0a9-b77373493ace-fullsize.webp" group-title="Kick",🔴 Ariamona
+#EXTINF:-1 tvg-id="kick.wasabi" tvg-name="🔴 Wasabi" tvg-logo="https://files.kick.com/images/user/38973071/profile_image/conversion/ecc426cf-706c-4c16-80b0-e8e682ac37cc-fullsize.webp" group-title="Kick",🔴 Wasabi
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.burakoyunda" tvg-name="🔴 Burakoyunda" tvg-logo="https://files.kick.com/images/user/88734297/profile_image/conversion/fbf4f4ed-f5d8-43c5-9521-4fffda69ca8e-fullsize.webp" group-title="Kick",🔴 Burakoyunda
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.egoistpati" tvg-name="🔴 Egoistpati" tvg-logo="https://files.kick.com/images/user/31079107/profile_image/conversion/2ca5f6f9-4340-4e19-b08f-5e8dd37f24b7-fullsize.webp" group-title="Kick",🔴 Egoistpati
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.ariamona" tvg-name="🔴 Ariamona" tvg-logo="https://files.kick.com/images/user/1347932/profile_image/conversion/82ca39b1-121f-4d02-b0a9-b77373493ace-fullsize.webp" group-title="Kick",🔴 Ariamona
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.maxmarine" tvg-name="🔴 Maxmarine" tvg-logo="https://files.kick.com/images/user/30704889/profile_image/conversion/5fd12928-f997-416e-a367-67152094e51c-fullsize.webp" group-title="Kick",🔴 Maxmarine
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.tedy" tvg-name="🔴 Tedy" tvg-logo="https://files.kick.com/images/user/1043781/profile_image/conversion/a84c11ac-8006-496a-8a70-8a1e86fabb11-fullsize.webp" group-title="Kick",🔴 Tedy
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.atakanbaha" tvg-name="🔴 Atakanbaha" tvg-logo="https://files.kick.com/images/user/6823325/profile_image/conversion/ffe580c4-fbd0-47b5-af5a-e256c228a089-fullsize.webp" group-title="Kick",🔴 Atakanbaha
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.galacimbom" tvg-name="🔴 Galacimbom" tvg-logo="https://files.kick.com/images/user/1671205/profile_image/conversion/d36ed1cb-84ec-45f8-bb74-0502c5481e9a-fullsize.webp" group-title="Kick",🔴 Galacimbom
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.zedxsmurf" tvg-name="🔴 Zedxsmurf" tvg-logo="https://files.kick.com/images/user/27514689/profile_image/conversion/f1706617-14e4-4bc4-91f5-e47eb545c5ff-fullsize.webp" group-title="Kick",🔴 Zedxsmurf
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.berkcanoguslu" tvg-name="🔴 Berkcanoguslu" tvg-logo="https://files.kick.com/images/user/26109197/profile_image/conversion/9e5c788f-3931-4510-8505-7285584dada2-fullsize.webp" group-title="Kick",🔴 Berkcanoguslu
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.galacimbom" tvg-name="🔴 Galacimbom" tvg-logo="https://files.kick.com/images/user/1671205/profile_image/conversion/d36ed1cb-84ec-45f8-bb74-0502c5481e9a-fullsize.webp" group-title="Kick",🔴 Galacimbom
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.konsoloyun" tvg-name="🔴 Konsoloyun" tvg-logo="https://files.kick.com/images/user/26143425/profile_image/conversion/d4774aa3-5266-4d7e-b33b-34e151e24997-fullsize.webp" group-title="Kick",🔴 Konsoloyun
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.blush" tvg-name="🔴 Blush" tvg-logo="https://files.kick.com/images/user/8943167/profile_image/conversion/a680fe59-2c69-4e2e-92de-329bcf2569d1-fullsize.webp" group-title="Kick",🔴 Blush
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.berkanlol" tvg-name="🔴 Berkanlol" tvg-logo="https://files.kick.com/images/user/28168554/profile_image/conversion/a7a6f158-dbdc-46fe-aa53-fbd760c96272-fullsize.webp" group-title="Kick",🔴 Berkanlol
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.candystack" tvg-name="🔴 Candystack" tvg-logo="https://files.kick.com/images/user/26932341/profile_image/conversion/e89e96f6-27c9-49bc-b50b-6af8431f3fa5-fullsize.webp" group-title="Kick",🔴 Candystack
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.cigdemt" tvg-name="🔴 Cigdemt" tvg-logo="https://files.kick.com/images/user/28262618/profile_image/conversion/f0144291-2662-469a-acb8-56eff1b6c8f2-fullsize.webp" group-title="Kick",🔴 Cigdemt
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.fuataslanv6" tvg-name="🔴 Fuataslanv6" tvg-logo="https://files.kick.com/images/user/1001808824/profile_image/conversion/bbc96594-7b3c-4cd1-8dc8-17651b3b8ef2-fullsize.webp" group-title="Kick",🔴 Fuataslanv6
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.kairingg" tvg-name="🔴 Kairingg" tvg-logo="https://files.kick.com/images/user/62124822/profile_image/conversion/f549f272-5ce2-4013-97be-501a09b7f812-fullsize.webp" group-title="Kick",🔴 Kairingg
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.funkefal" tvg-name="🔴 Funkefal" tvg-logo="https://files.kick.com/images/user/26485398/profile_image/conversion/69f9d020-b4c9-40c5-8105-eb639561678b-fullsize.webp" group-title="Kick",🔴 Funkefal
+#EXTINF:-1 tvg-id="kick.blush" tvg-name="🔴 Blush" tvg-logo="https://files.kick.com/images/user/8943167/profile_image/conversion/a680fe59-2c69-4e2e-92de-329bcf2569d1-fullsize.webp" group-title="Kick",🔴 Blush
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.muratabigf" tvg-name="🔴 Muratabigf" tvg-logo="https://files.kick.com/images/user/42885917/profile_image/conversion/51f7280b-ba08-4a11-8c3e-5157980208a3-fullsize.webp" group-title="Kick",🔴 Muratabigf
+#EXTINF:-1 tvg-id="kick.candystack" tvg-name="🔴 Candystack" tvg-logo="https://files.kick.com/images/user/26932341/profile_image/conversion/e89e96f6-27c9-49bc-b50b-6af8431f3fa5-fullsize.webp" group-title="Kick",🔴 Candystack
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.konsoloyun" tvg-name="🔴 Konsoloyun" tvg-logo="https://files.kick.com/images/user/26143425/profile_image/conversion/d4774aa3-5266-4d7e-b33b-34e151e24997-fullsize.webp" group-title="Kick",🔴 Konsoloyun
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.cigdemt" tvg-name="🔴 Cigdemt" tvg-logo="https://files.kick.com/images/user/28262618/profile_image/conversion/f0144291-2662-469a-acb8-56eff1b6c8f2-fullsize.webp" group-title="Kick",🔴 Cigdemt
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.funkefal" tvg-name="🔴 Funkefal" tvg-logo="https://files.kick.com/images/user/26485398/profile_image/conversion/69f9d020-b4c9-40c5-8105-eb639561678b-fullsize.webp" group-title="Kick",🔴 Funkefal
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.roostervp" tvg-name="🔴 Roostervp" tvg-logo="https://files.kick.com/images/user/1418276/profile_image/conversion/8dcd39f8-0335-47f4-9268-65d76700f81f-fullsize.webp" group-title="Kick",🔴 Roostervp
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.imortaluz" tvg-name="🔴 Imortaluz" tvg-logo="https://files.kick.com/images/user/29338658/profile_image/conversion/ed0c977c-82f3-44f9-8031-eff7cceacd65-fullsize.webp" group-title="Kick",🔴 Imortaluz
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.efes" tvg-name="🔴 Efes" tvg-logo="https://files.kick.com/images/user/1385631/profile_image/conversion/3d89c1f4-11d0-444b-925f-25c2ea50c7f8-fullsize.webp" group-title="Kick",🔴 Efes
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.muratabigf" tvg-name="🔴 Muratabigf" tvg-logo="https://files.kick.com/images/user/42885917/profile_image/conversion/51f7280b-ba08-4a11-8c3e-5157980208a3-fullsize.webp" group-title="Kick",🔴 Muratabigf
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="kick.imortaluz" tvg-name="🔴 Imortaluz" tvg-logo="https://files.kick.com/images/user/29338658/profile_image/conversion/ed0c977c-82f3-44f9-8031-eff7cceacd65-fullsize.webp" group-title="Kick",🔴 Imortaluz
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.oscoliat" tvg-name="🔴 Oscoliat" tvg-logo="https://files.kick.com/images/user/32699739/profile_image/conversion/f65f683a-c505-4dc1-96e3-3a6dc79c7c73-fullsize.webp" group-title="Kick",🔴 Oscoliat
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.armuttv" tvg-name="🔴 Armuttv" tvg-logo="https://files.kick.com/images/user/27627833/profile_image/conversion/8fe7ff7e-17ba-4102-8a1a-63d6f0181de1-fullsize.webp" group-title="Kick",🔴 Armuttv
+#EXTINF:-1 tvg-id="kick.iamlegendko" tvg-name="🔴 Iamlegendko" tvg-logo="https://files.kick.com/images/user/25006681/profile_image/conversion/794646c3-d2ea-4c6f-99e7-adef3452687b-fullsize.webp" group-title="Kick",🔴 Iamlegendko
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.samsunpeek" tvg-name="🔴 Samsunpeek" tvg-logo="https://files.kick.com/images/user/8435795/profile_image/conversion/8d789196-b78f-4e66-9c8f-a77fa9d0951c-fullsize.webp" group-title="Kick",🔴 Samsunpeek
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.lordtoro" tvg-name="🔴 Lordtoro" tvg-logo="https://files.kick.com/images/user/6003445/profile_image/conversion/d1260849-914b-425a-8ed3-cb24531f3b14-fullsize.webp" group-title="Kick",🔴 Lordtoro
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="kick.iamlegendko" tvg-name="🔴 Iamlegendko" tvg-logo="https://files.kick.com/images/user/25006681/profile_image/conversion/794646c3-d2ea-4c6f-99e7-adef3452687b-fullsize.webp" group-title="Kick",🔴 Iamlegendko
+#EXTINF:-1 tvg-id="kick.armuttv" tvg-name="🔴 Armuttv" tvg-logo="https://files.kick.com/images/user/27627833/profile_image/conversion/8fe7ff7e-17ba-4102-8a1a-63d6f0181de1-fullsize.webp" group-title="Kick",🔴 Armuttv
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.zheeckk" tvg-name="🔴 Zheeckk" tvg-logo="https://files.kick.com/images/user/122783144/profile_image/conversion/065e09db-0c64-46ff-9db9-9265b6e9b111-fullsize.webp" group-title="Kick",🔴 Zheeckk
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
@@ -417,19 +415,19 @@ https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="kick.hyukatft" tvg-name="🔴 Hyukatft" tvg-logo="https://files.kick.com/images/user/48235495/profile_image/conversion/fcb113c9-e08b-4595-8b53-05ab82ecf7cb-fullsize.webp" group-title="Kick",🔴 Hyukatft
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="twitch.celtasmucoria" tvg-name="🔴 Celtasmucoria" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/aa68b28b-ce70-4073-a840-c54eb33bcd48-profile_image-300x300.png" group-title="Twitch",🔴 Celtasmucoria
+#EXTINF:-1 tvg-id="twitch.mukmir" tvg-name="🔴 Mukmir" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a4e50288-3020-431d-a11b-45ee2d11ccec-profile_image-300x300.png" group-title="Twitch",🔴 Mukmir
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="twitch.mdisec" tvg-name="🔴 Mdisec" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/8de924e7-a7fb-4743-be83-05e5cf8ccedd-profile_image-300x300.png" group-title="Twitch",🔴 Mdisec
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="twitch.blackdesert_tr" tvg-name="🔴 Blackdesert_tr" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bdb5d12e-89f9-485f-b12e-611c2ebf09c6-profile_image-300x300.png" group-title="Twitch",🔴 Blackdesert_tr
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="twitch.aogofficial" tvg-name="🔴 Aogofficial" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4808103b-a952-470d-b472-ec8da45a20f1-profile_image-300x300.png" group-title="Twitch",🔴 Aogofficial
+#EXTINF:-1 tvg-id="twitch.celtasmucoria" tvg-name="🔴 Celtasmucoria" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/aa68b28b-ce70-4073-a840-c54eb33bcd48-profile_image-300x300.png" group-title="Twitch",🔴 Celtasmucoria
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="twitch.xjogu" tvg-name="🔴 Xjogu" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/xjogu-profile_image-cf5121953c301bc8-300x300.jpeg" group-title="Twitch",🔴 Xjogu
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="twitch.mukmir" tvg-name="🔴 Mukmir" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/a4e50288-3020-431d-a11b-45ee2d11ccec-profile_image-300x300.png" group-title="Twitch",🔴 Mukmir
-https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
-#EXTINF:-1 tvg-id="twitch.benmelodi" tvg-name="🔴 Benmelodi" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bb3549a8-9de7-4944-9508-b2e41b19f173-profile_image-300x300.png" group-title="Twitch",🔴 Benmelodi
+#EXTINF:-1 tvg-id="twitch.aogofficial" tvg-name="🔴 Aogofficial" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/4808103b-a952-470d-b472-ec8da45a20f1-profile_image-300x300.png" group-title="Twitch",🔴 Aogofficial
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
 #EXTINF:-1 tvg-id="twitch.turkogluu" tvg-name="🔴 Turkogluu" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/748e527f-5171-4498-9a98-50827639e58b-profile_image-300x300.png" group-title="Twitch",🔴 Turkogluu
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="twitch.blackdesert_tr" tvg-name="🔴 Blackdesert_tr" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bdb5d12e-89f9-485f-b12e-611c2ebf09c6-profile_image-300x300.png" group-title="Twitch",🔴 Blackdesert_tr
+https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
+#EXTINF:-1 tvg-id="twitch.benmelodi" tvg-name="🔴 Benmelodi" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/bb3549a8-9de7-4944-9508-b2e41b19f173-profile_image-300x300.png" group-title="Twitch",🔴 Benmelodi
 https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8
