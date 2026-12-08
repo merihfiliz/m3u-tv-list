@@ -186,6 +186,13 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 https://toonixhls.wns.live/hls/stream.m3u8
 
 
+
+# === YOUTUBE TEST ===
+
+#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="Türk Filmleri TV" tvg-logo="https://ibb.co" group-title="YouTube Test",Türk Filmleri TV
+https://yt-proxy-yh8v.onrender.com/turkfilmleri/index.m3u8
+
+
 # === MÜZİK ===
 # === KRAL GRUBU ===
 #EXTINF:-1 tvg-id="KralPop.tr" tvg-name="KralPop.tr" tvg-logo="https://i.ibb.co/vk0bKz0/kral-pop.png" group-title="Müzik",Kral Pop
