@@ -67,7 +67,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="TabiiTV.tr" tvg-name="Tabii TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2a/Trt-tabii-logo.png" group-title="Popüler Kanallar",Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000
-#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon Türkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon Türkiye
+#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon Türkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 
 
@@ -87,7 +87,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-id="Tv100.tr" tvg-name="Tv100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png" group-title="Haber",TV100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
-#EXTINF:-1 tvg-id="CNBCE.tr" tvg-name="CNBCE.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/CNBC-e_2024_white.png" group-title="Popüler Kanallar",CNBC-E
+#EXTINF:-1 tvg-id="CNBCE.tr" tvg-name="CNBCE.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/CNBC-e_2024_white.png" group-title="Haber",CNBC-E
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRTHaber.tr" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Haber",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
@@ -151,7 +151,7 @@ https://tjktv-live.tjk.org/tjktv.m3u8
 
 
 # === BELGESEL ===
-#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRTBelgesel.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Popüler Kanallar",TRT Belgesel
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRTBelgesel.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Belgesel",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-name="TGRTBelgesel.tr" tvg-logo="https://www.tgrtbelgesel.com.tr/wp-content/uploads/2021/08/TGRT_Belgesel_Logo.png" group-title="Belgesel",TGRT Belgesel
 http://185.70.97.8:8096/bysid/51204
@@ -168,9 +168,9 @@ https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
 # === ÇOCUK ===
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRTCocuk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Çocuk",TRT Çocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="CartoonNetwork.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/cartoonnetwork.png" group-title="Popüler Kanallar",Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="CartoonNetwork.tr" tvg-logo="https://referralmars.com/wp-content/uploads/2026/12/cartoonnetwork.png" group-title="Çocuk",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon
+#EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Çocuk",Spacetoon
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="MinikaGO.tr" tvg-name="MinikaGO.tr" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Çocuk",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
@@ -196,9 +196,6 @@ https://yt-proxy-yh8v.onrender.com/kemalsunal/index.m3u8
 https://yt-proxy-yh8v.onrender.com/kurtlarvadisi/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSArsiv.tr" tvg-name="📡 beIN SPORTS Arşiv" tvg-logo="https://www.footylogos.com/brands/assets/bein-sports-logo-stacked-footylogos.png" group-title="YouTube",📡 beIN SPORTS Arşiv TV
 https://yt-proxy-yh8v.onrender.com/beinsportsarsiv/index.m3u8
-#EXTINF:-1 tvg-id="CakallarlaDans6.tr" tvg-name="🍿 Çakallarla Dans 6 (IMDb: 5.2)" tvg-logo="https://images.plex.tv/photo?size=large-1280&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fd%2F683a142553%2Fde69061b670940e4cafdb92ff4186c3d.png" group-title="YouTube",🍿 Çakallarla Dans 6 (IMDb: 5.2)
-https://yt-proxy-yh8v.onrender.com/cakallar6/index.m3u8
-
 
 
 # === MÜZİK ===
