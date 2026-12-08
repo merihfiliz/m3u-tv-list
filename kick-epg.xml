@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.ebonivon">
-    <display-name>Ebonivon</display-name>
+  <channel id="kick.jahrein">
+    <display-name>Jahrein</display-name>
+  </channel>
+  <channel id="kick.purplebixi">
+    <display-name>Purplebixi</display-name>
   </channel>
   <channel id="kick.rraenee">
     <display-name>Rraenee</display-name>
@@ -9,8 +12,8 @@
   <channel id="kick.eray">
     <display-name>Eray</display-name>
   </channel>
-  <channel id="kick.purplebixi">
-    <display-name>Purplebixi</display-name>
+  <channel id="kick.ebonivon">
+    <display-name>Ebonivon</display-name>
   </channel>
   <channel id="kick.nemesis">
     <display-name>Nemesis</display-name>
@@ -24,50 +27,59 @@
   <channel id="kick.levo">
     <display-name>Levo</display-name>
   </channel>
+  <channel id="kick.closer">
+    <display-name>Closer</display-name>
+  </channel>
   <channel id="kick.cansupadre">
     <display-name>Cansupadre</display-name>
   </channel>
   <channel id="kick.ilkerfirat">
     <display-name>Ilkerfirat</display-name>
   </channel>
-  <channel id="kick.armutlol">
-    <display-name>Armutlol</display-name>
+  <channel id="kick.hazretiyasuo">
+    <display-name>Hazretiyasuo</display-name>
   </channel>
-  <channel id="kick.shrbrk">
-    <display-name>Shrbrk</display-name>
+  <channel id="kick.10000days">
+    <display-name>10000days</display-name>
   </channel>
   <channel id="kick.prensesperver">
     <display-name>Prensesperver</display-name>
   </channel>
-  <channel id="kick.kaanzim">
-    <display-name>Kaanzim</display-name>
+  <channel id="kick.burakoyunda">
+    <display-name>Burakoyunda</display-name>
   </channel>
-  <channel id="kick.wasabi">
-    <display-name>Wasabi</display-name>
+  <channel id="kick.konsoloyun">
+    <display-name>Konsoloyun</display-name>
   </channel>
-  <channel id="kick.rammus53">
-    <display-name>Rammus53</display-name>
+  <channel id="kick.blush">
+    <display-name>Blush</display-name>
+  </channel>
+  <channel id="kick.funkefal">
+    <display-name>Funkefal</display-name>
+  </channel>
+  <channel id="kick.armuttv">
+    <display-name>Armuttv</display-name>
+  </channel>
+  <channel id="kick.lordtoro">
+    <display-name>Lordtoro</display-name>
   </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
-  <channel id="kick.kendinemuzisyen">
-    <display-name>Kendinemuzisyen</display-name>
+  <channel id="kick.elwind">
+    <display-name>Elwind</display-name>
   </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
   </channel>
-  <channel id="kick.elwind">
-    <display-name>Elwind</display-name>
+  <channel id="kick.rammus53">
+    <display-name>Rammus53</display-name>
   </channel>
-  <channel id="kick.jahrein">
-    <display-name>Jahrein</display-name>
+  <channel id="kick.kendinemuzisyen">
+    <display-name>Kendinemuzisyen</display-name>
   </channel>
   <channel id="kick.mithrain">
     <display-name>Mithrain</display-name>
-  </channel>
-  <channel id="kick.chips">
-    <display-name>Chips</display-name>
   </channel>
   <channel id="kick.zeon">
     <display-name>Zeon</display-name>
@@ -75,50 +87,53 @@
   <channel id="kick.cordiseps">
     <display-name>Cordiseps</display-name>
   </channel>
-  <channel id="kick.tolunayoren">
-    <display-name>Tolunayoren</display-name>
+  <channel id="kick.chips">
+    <display-name>Chips</display-name>
   </channel>
   <channel id="kick.omeredic">
     <display-name>Omeredic</display-name>
   </channel>
-  <channel id="kick.limon">
-    <display-name>Limon</display-name>
+  <channel id="kick.tolunayoren">
+    <display-name>Tolunayoren</display-name>
   </channel>
   <channel id="kick.pqueen">
     <display-name>Pqueen</display-name>
   </channel>
+  <channel id="kick.limon">
+    <display-name>Limon</display-name>
+  </channel>
   <channel id="kick.annadeniz">
     <display-name>Annadeniz</display-name>
-  </channel>
-  <channel id="kick.kemalcanparlak">
-    <display-name>Kemalcanparlak</display-name>
-  </channel>
-  <channel id="kick.mirac">
-    <display-name>Mirac</display-name>
   </channel>
   <channel id="kick.atadogann">
     <display-name>Atadogann</display-name>
   </channel>
-  <channel id="kick.closer">
-    <display-name>Closer</display-name>
-  </channel>
-  <channel id="kick.eastergamers">
-    <display-name>Eastergamers</display-name>
+  <channel id="kick.mirac">
+    <display-name>Mirac</display-name>
   </channel>
   <channel id="kick.tenekekafalar">
     <display-name>Tenekekafalar</display-name>
   </channel>
+  <channel id="kick.kemalcanparlak">
+    <display-name>Kemalcanparlak</display-name>
+  </channel>
+  <channel id="kick.eastergamers">
+    <display-name>Eastergamers</display-name>
+  </channel>
   <channel id="kick.naruto">
     <display-name>Naruto</display-name>
-  </channel>
-  <channel id="kick.armut">
-    <display-name>Armut</display-name>
   </channel>
   <channel id="kick.holyphoenix">
     <display-name>Holyphoenix</display-name>
   </channel>
+  <channel id="kick.armut">
+    <display-name>Armut</display-name>
+  </channel>
   <channel id="kick.thaldrin">
     <display-name>Thaldrin</display-name>
+  </channel>
+  <channel id="kick.tunatavus">
+    <display-name>Tunatavus</display-name>
   </channel>
   <channel id="kick.unlost">
     <display-name>Unlost</display-name>
@@ -132,71 +147,71 @@
   <channel id="kick.mezarci">
     <display-name>Mezarci</display-name>
   </channel>
-  <channel id="kick.tunatavus">
-    <display-name>Tunatavus</display-name>
-  </channel>
   <channel id="kick.barisg">
     <display-name>Barisg</display-name>
-  </channel>
-  <channel id="kick.uthenera">
-    <display-name>Uthenera</display-name>
-  </channel>
-  <channel id="kick.umurafann">
-    <display-name>Umurafann</display-name>
-  </channel>
-  <channel id="kick.hazretiyasuo">
-    <display-name>Hazretiyasuo</display-name>
   </channel>
   <channel id="kick.rogueroleplays2">
     <display-name>Rogueroleplays2</display-name>
   </channel>
-  <channel id="kick.momoreiss">
-    <display-name>Momoreiss</display-name>
+  <channel id="kick.umurafann">
+    <display-name>Umurafann</display-name>
   </channel>
-  <channel id="kick.nuriben">
-    <display-name>Nuriben</display-name>
-  </channel>
-  <channel id="kick.sizophren">
-    <display-name>Sizophren</display-name>
+  <channel id="kick.uthenera">
+    <display-name>Uthenera</display-name>
   </channel>
   <channel id="kick.zehragn">
     <display-name>Zehragn</display-name>
   </channel>
+  <channel id="kick.nuriben">
+    <display-name>Nuriben</display-name>
+  </channel>
+  <channel id="kick.momoreiss">
+    <display-name>Momoreiss</display-name>
+  </channel>
+  <channel id="kick.armutlol">
+    <display-name>Armutlol</display-name>
+  </channel>
+  <channel id="kick.sizophren">
+    <display-name>Sizophren</display-name>
+  </channel>
   <channel id="kick.lynxcerezlo">
     <display-name>Lynxcerezlo</display-name>
+  </channel>
+  <channel id="kick.shrbrk">
+    <display-name>Shrbrk</display-name>
   </channel>
   <channel id="kick.erenaktan">
     <display-name>Erenaktan</display-name>
   </channel>
-  <channel id="kick.eldorinaa">
-    <display-name>Eldorinaa</display-name>
-  </channel>
   <channel id="kick.superior">
     <display-name>Superior</display-name>
   </channel>
-  <channel id="kick.10000days">
-    <display-name>10000days</display-name>
+  <channel id="kick.kaanzim">
+    <display-name>Kaanzim</display-name>
   </channel>
   <channel id="kick.khonus">
     <display-name>Khonus</display-name>
   </channel>
-  <channel id="kick.sakultah">
-    <display-name>Sakultah</display-name>
-  </channel>
-  <channel id="kick.zetsu">
-    <display-name>Zetsu</display-name>
+  <channel id="kick.zald">
+    <display-name>Zald</display-name>
   </channel>
   <channel id="kick.exee">
     <display-name>Exee</display-name>
   </channel>
+  <channel id="kick.sakultah">
+    <display-name>Sakultah</display-name>
+  </channel>
+  <channel id="kick.wasabi">
+    <display-name>Wasabi</display-name>
+  </channel>
+  <channel id="kick.zetsu">
+    <display-name>Zetsu</display-name>
+  </channel>
   <channel id="kick.xs707">
     <display-name>Xs707</display-name>
   </channel>
-  <channel id="kick.zald">
-    <display-name>Zald</display-name>
-  </channel>
-  <channel id="kick.burakoyunda">
-    <display-name>Burakoyunda</display-name>
+  <channel id="kick.eldorinaa">
+    <display-name>Eldorinaa</display-name>
   </channel>
   <channel id="kick.rhaned">
     <display-name>Rhaned</display-name>
@@ -207,8 +222,8 @@
   <channel id="kick.egoistpati">
     <display-name>Egoistpati</display-name>
   </channel>
-  <channel id="kick.arthasfyre">
-    <display-name>Arthasfyre</display-name>
+  <channel id="kick.berkcanoguslu">
+    <display-name>Berkcanoguslu</display-name>
   </channel>
   <channel id="kick.ariamona">
     <display-name>Ariamona</display-name>
@@ -216,32 +231,32 @@
   <channel id="kick.tedy">
     <display-name>Tedy</display-name>
   </channel>
-  <channel id="kick.atakanbaha">
-    <display-name>Atakanbaha</display-name>
-  </channel>
-  <channel id="kick.berkcanoguslu">
-    <display-name>Berkcanoguslu</display-name>
-  </channel>
-  <channel id="kick.zedxsmurf">
-    <display-name>Zedxsmurf</display-name>
+  <channel id="kick.arthasfyre">
+    <display-name>Arthasfyre</display-name>
   </channel>
   <channel id="kick.galacimbom">
     <display-name>Galacimbom</display-name>
   </channel>
-  <channel id="kick.konsoloyun">
-    <display-name>Konsoloyun</display-name>
+  <channel id="kick.atakanbaha">
+    <display-name>Atakanbaha</display-name>
   </channel>
-  <channel id="kick.blush">
-    <display-name>Blush</display-name>
+  <channel id="kick.zedxsmurf">
+    <display-name>Zedxsmurf</display-name>
   </channel>
   <channel id="kick.fuataslanv6">
     <display-name>Fuataslanv6</display-name>
   </channel>
-  <channel id="kick.candystack">
-    <display-name>Candystack</display-name>
+  <channel id="kick.berkanlol">
+    <display-name>Berkanlol</display-name>
   </channel>
   <channel id="kick.cigdemt">
     <display-name>Cigdemt</display-name>
+  </channel>
+  <channel id="kick.candystack">
+    <display-name>Candystack</display-name>
+  </channel>
+  <channel id="kick.imortaluz">
+    <display-name>Imortaluz</display-name>
   </channel>
   <channel id="kick.kairingg">
     <display-name>Kairingg</display-name>
@@ -249,53 +264,38 @@
   <channel id="kick.roostervp">
     <display-name>Roostervp</display-name>
   </channel>
-  <channel id="kick.funkefal">
-    <display-name>Funkefal</display-name>
-  </channel>
-  <channel id="kick.berkanlol">
-    <display-name>Berkanlol</display-name>
+  <channel id="kick.muratabigf">
+    <display-name>Muratabigf</display-name>
   </channel>
   <channel id="kick.efes">
     <display-name>Efes</display-name>
   </channel>
-  <channel id="kick.armuttv">
-    <display-name>Armuttv</display-name>
-  </channel>
-  <channel id="kick.imortaluz">
-    <display-name>Imortaluz</display-name>
-  </channel>
-  <channel id="kick.muratabigf">
-    <display-name>Muratabigf</display-name>
-  </channel>
   <channel id="kick.samsunpeek">
     <display-name>Samsunpeek</display-name>
-  </channel>
-  <channel id="kick.lordtoro">
-    <display-name>Lordtoro</display-name>
-  </channel>
-  <channel id="kick.edaizm">
-    <display-name>Edaizm</display-name>
-  </channel>
-  <channel id="kick.oscoliat">
-    <display-name>Oscoliat</display-name>
-  </channel>
-  <channel id="kick.iamlegendko">
-    <display-name>Iamlegendko</display-name>
   </channel>
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
   </channel>
-  <channel id="kick.hyukatft">
-    <display-name>Hyukatft</display-name>
+  <channel id="kick.iamlegendko">
+    <display-name>Iamlegendko</display-name>
+  </channel>
+  <channel id="kick.oscoliat">
+    <display-name>Oscoliat</display-name>
+  </channel>
+  <channel id="kick.edaizm">
+    <display-name>Edaizm</display-name>
   </channel>
   <channel id="kick.rooki3tv">
     <display-name>Rooki3tv</display-name>
   </channel>
+  <channel id="kick.hyukatft">
+    <display-name>Hyukatft</display-name>
+  </channel>
   <channel id="twitch.aogofficial">
     <display-name>Aogofficial</display-name>
   </channel>
-  <channel id="twitch.blackdesert_tr">
-    <display-name>Blackdesert_tr</display-name>
+  <channel id="twitch.mukmir">
+    <display-name>Mukmir</display-name>
   </channel>
   <channel id="twitch.celtasmucoria">
     <display-name>Celtasmucoria</display-name>
@@ -312,12 +312,16 @@
   <channel id="twitch.mdisec">
     <display-name>Mdisec</display-name>
   </channel>
-  <channel id="twitch.mukmir">
-    <display-name>Mukmir</display-name>
+  <channel id="twitch.blackdesert_tr">
+    <display-name>Blackdesert_tr</display-name>
   </channel>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.ebonivon">
-    <title lang="tr">Garry&#x27;s Mod</title>
-    <desc lang="tr">Yayın açıp kapatan adam</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.jahrein">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">ayılırım bayılmaya bayılırım da ayılmaya | !5000 !bushido !pindirim</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.purplebixi">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">Bekir Bozdağ Öldü - Erdoğan ve Özel&#x27;in Konuşmaları | GÜNDEM - HABERLER !wraith</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rraenee">
     <title lang="tr">Games + Demos</title>
@@ -327,12 +331,12 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">MAÇA KADAR YAYMACA !wraith</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.purplebixi">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">Bekir Bozdağ Öldü - Erdoğan ve Özel&#x27;in Konuşmaları | GÜNDEM - HABERLER !wraith</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.ebonivon">
+    <title lang="tr">Garry&#x27;s Mod</title>
+    <desc lang="tr">Yayın açıp kapatan adam</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.nemesis">
-    <title lang="tr">Just Chatting</title>
+    <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">Madlyn Marcia De La Cruz - EightbornV !insta !youtube</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.miafitz">
@@ -347,6 +351,10 @@
     <title lang="tr">Knight Online</title>
     <desc lang="tr">LEVO LUNA OKÇU PK FARM DEVAMM !Klasgame</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.closer">
+    <title lang="tr">League of Legends</title>
+    <desc lang="tr">solo Q - !pinpirik</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.cansupadre">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Çiçek açamıyorsan yanlış toprakta olabilirsin
@@ -356,57 +364,65 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">EFSANE TROLLER | !blerp !mayapin</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armutlol">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">FRESH WIPE SOLO AVRUPA DÜNYA ŞAMPİYONU !pinpirik</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.hazretiyasuo">
+    <title lang="tr">League of Legends</title>
+    <desc lang="tr">GÜNAYDIN. (EVET GÜNAYDIN) | !bağış !cm</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.shrbrk">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">SEHBURMAG ► Ya Sonra Serisi (5 Bölüm) ► Demitv ► Mügenna (Dişçi D.) | !bağış !donate !abone !insta !menü</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.10000days">
+    <title lang="tr">PUBG: Battlegrounds</title>
+    <desc lang="tr">İstanbul PUBG UNITED etkinliğindeyiz! &gt;&gt; !etkinlik | !destek | insta: 10000days</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.prensesperver">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">aksam takilmacasi. | !wraith !bynogame</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kaanzim">
-    <title lang="tr">Minecraft</title>
-    <desc lang="tr">5M BOUNTY İLE LİMONMC  !blerp</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.burakoyunda">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">BUZ GİBİ HAVADA SICACIK YAYIN</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.wasabi">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">KICK&#x27;IN EN GÜZEL KIZI</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.konsoloyun">
+    <title lang="tr">IRL</title>
+    <desc lang="tr">Beylikdüzü IRL çay ve Lahmacun Keyfi [NPC Esnaf🔴]</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rammus53">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/rammus53&#x27;, &#x27;720p60,720p,480p</desc>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.blush">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ Salı Blushı geldii𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 | !wraith</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.funkefal">
+    <title lang="tr">Dota 2</title>
+    <desc lang="tr">Babacut-  karisik que</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armuttv">
+    <title lang="tr">Hunger</title>
+    <desc lang="tr">Bugün de HUNGER =&gt; insta : ahmettanik</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.lordtoro">
+    <title lang="tr">Fortnite</title>
+    <desc lang="tr">Dışarı çıktım çimlere dokundum | 3 ÖLÜM = 1 SUB GIFT | !düello !günlük !mağaza</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.wtcn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/wtcn&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kendinemuzisyen">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.elwind">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/kendinemuzisyen&#x27;, &#x27;720p60,72</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/elwind&#x27;, &#x27;720p60,720p,480p,b</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.hype">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/hype&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.elwind">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rammus53">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/elwind&#x27;, &#x27;720p60,720p,480p,b</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/rammus53&#x27;, &#x27;720p60,720p,480p</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.jahrein">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kendinemuzisyen">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/jahrein&#x27;, &#x27;720p60,720p,480p,</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/kendinemuzisyen&#x27;, &#x27;720p60,72</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.mithrain">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/mithrain&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.chips">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/chips&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zeon">
     <title lang="tr">Çevrimdışı</title>
@@ -416,65 +432,69 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/cordiseps&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.tolunayoren">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.chips">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tolunayoren&#x27;, &#x27;720p60,720p,4</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/chips&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.omeredic">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/omeredic&#x27;, &#x27;720p60,720p,480p</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.limon">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.tolunayoren">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/limon&#x27;, &#x27;720p60,720p,480p,be</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tolunayoren&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.pqueen">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/pqueen&#x27;, &#x27;720p60,720p,480p,b</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.limon">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/limon&#x27;, &#x27;720p60,720p,480p,be</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.annadeniz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/annadeniz&#x27;, &#x27;720p60,720p,480</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kemalcanparlak">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/kemalcanparlak&#x27;, &#x27;720p60,720</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.mirac">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/mirac&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.atadogann">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/atadogann&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.closer">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.mirac">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/closer&#x27;, &#x27;720p60,720p,480p,b</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.eastergamers">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/eastergamers&#x27;, &#x27;720p60,720p,</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/mirac&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.tenekekafalar">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tenekekafalar&#x27;, &#x27;720p60,720p</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kemalcanparlak">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/kemalcanparlak&#x27;, &#x27;720p60,720</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.eastergamers">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/eastergamers&#x27;, &#x27;720p60,720p,</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.naruto">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/naruto&#x27;, &#x27;720p60,720p,480p,b</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armut">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/armut&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.holyphoenix">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/holyphoenix&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armut">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/armut&#x27;, &#x27;720p60,720p,480p,be</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.thaldrin">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/thaldrin&#x27;, &#x27;720p60,720p,480p</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.tunatavus">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tunatavus&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.unlost">
     <title lang="tr">Çevrimdışı</title>
@@ -492,93 +512,93 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/mezarci&#x27;, &#x27;720p60,720p,480p,</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.tunatavus">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tunatavus&#x27;, &#x27;720p60,720p,480</desc>
-  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.barisg">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/barisg&#x27;, &#x27;720p60,720p,480p,b</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.uthenera">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/uthenera&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.umurafann">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/umurafann&#x27;, &#x27;720p60,720p,480</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.hazretiyasuo">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/hazretiyasuo&#x27;, &#x27;720p60,720p,</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rogueroleplays2">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/rogueroleplays2&#x27;, &#x27;720p60,72</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.momoreiss">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.umurafann">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/momoreiss&#x27;, &#x27;720p60,720p,480</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/umurafann&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.nuriben">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.uthenera">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/nuriben&#x27;, &#x27;720p60,720p,480p,</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.sizophren">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/sizophren&#x27;, &#x27;720p60,720p,480</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/uthenera&#x27;, &#x27;720p60,720p,480p</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zehragn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zehragn&#x27;, &#x27;720p60,720p,480p,</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.nuriben">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/nuriben&#x27;, &#x27;720p60,720p,480p,</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.momoreiss">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/momoreiss&#x27;, &#x27;720p60,720p,480</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armutlol">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/armutlol&#x27;, &#x27;720p60,720p,480p</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.sizophren">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/sizophren&#x27;, &#x27;720p60,720p,480</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.lynxcerezlo">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/lynxcerezlo&#x27;, &#x27;720p60,720p,4</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.shrbrk">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/shrbrk&#x27;, &#x27;720p60,720p,480p,b</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.erenaktan">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/erenaktan&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.eldorinaa">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/eldorinaa&#x27;, &#x27;720p60,720p,480</desc>
-  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.superior">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/superior&#x27;, &#x27;720p60,720p,480p</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.10000days">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kaanzim">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/10000days&#x27;, &#x27;720p60,720p,480</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/kaanzim&#x27;, &#x27;720p60,720p,480p,</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.khonus">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/khonus&#x27;, &#x27;720p60,720p,480p,b</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.sakultah">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zald">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/sakultah&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zetsu">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zetsu&#x27;, &#x27;720p60,720p,480p,be</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zald&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.exee">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/exee&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.sakultah">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/sakultah&#x27;, &#x27;720p60,720p,480p</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.wasabi">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/wasabi&#x27;, &#x27;720p60,720p,480p,b</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zetsu">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zetsu&#x27;, &#x27;720p60,720p,480p,be</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.xs707">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/xs707&#x27;, &#x27;720p60,720p,480p,be</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zald">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.eldorinaa">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zald&#x27;, &#x27;720p60,720p,480p,bes</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.burakoyunda">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/burakoyunda&#x27;, &#x27;720p60,720p,4</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/eldorinaa&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rhaned">
     <title lang="tr">Çevrimdışı</title>
@@ -592,9 +612,9 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/egoistpati&#x27;, &#x27;720p60,720p,48</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.arthasfyre">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.berkcanoguslu">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/arthasfyre&#x27;, &#x27;720p60,720p,48</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/berkcanoguslu&#x27;, &#x27;720p60,720p</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.ariamona">
     <title lang="tr">Çevrimdışı</title>
@@ -604,41 +624,41 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/tedy&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.atakanbaha">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.arthasfyre">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/atakanbaha&#x27;, &#x27;720p60,720p,48</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.berkcanoguslu">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/berkcanoguslu&#x27;, &#x27;720p60,720p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zedxsmurf">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zedxsmurf&#x27;, &#x27;720p60,720p,480</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/arthasfyre&#x27;, &#x27;720p60,720p,48</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.galacimbom">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/galacimbom&#x27;, &#x27;720p60,720p,48</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.konsoloyun">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.atakanbaha">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/konsoloyun&#x27;, &#x27;720p60,720p,48</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/atakanbaha&#x27;, &#x27;720p60,720p,48</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.blush">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zedxsmurf">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/blush&#x27;, &#x27;720p60,720p,480p,be</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zedxsmurf&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.fuataslanv6">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/fuataslanv6&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.candystack">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.berkanlol">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/candystack&#x27;, &#x27;720p60,720p,48</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/berkanlol&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.cigdemt">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/cigdemt&#x27;, &#x27;720p60,720p,480p,</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.candystack">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/candystack&#x27;, &#x27;720p60,720p,48</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.imortaluz">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/imortaluz&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.kairingg">
     <title lang="tr">Çevrimdışı</title>
@@ -648,69 +668,49 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/roostervp&#x27;, &#x27;720p60,720p,480</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.funkefal">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.muratabigf">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/funkefal&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.berkanlol">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/berkanlol&#x27;, &#x27;720p60,720p,480</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/muratabigf&#x27;, &#x27;720p60,720p,48</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.efes">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/efes&#x27;, &#x27;720p60,720p,480p,bes</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.armuttv">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/armuttv&#x27;, &#x27;720p60,720p,480p,</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.imortaluz">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/imortaluz&#x27;, &#x27;720p60,720p,480</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/muratabigf&#x27;, &#x27;720p60,720p,48</desc>
-  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/samsunpeek&#x27;, &#x27;720p60,720p,48</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.lordtoro">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/lordtoro&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.edaizm">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/edaizm&#x27;, &#x27;720p60,720p,480p,b</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.oscoliat">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/oscoliat&#x27;, &#x27;720p60,720p,480p</desc>
-  </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.iamlegendko">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/iamlegendko&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.zheeckk">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/zheeckk&#x27;, &#x27;720p60,720p,480p,</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.hyukatft">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.iamlegendko">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/hyukatft&#x27;, &#x27;720p60,720p,480p</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/iamlegendko&#x27;, &#x27;720p60,720p,4</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.oscoliat">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/oscoliat&#x27;, &#x27;720p60,720p,480p</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.edaizm">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/edaizm&#x27;, &#x27;720p60,720p,480p,b</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.rooki3tv">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/rooki3tv&#x27;, &#x27;720p60,720p,480p</desc>
   </programme>
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="kick.hyukatft">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://kick.com/hyukatft&#x27;, &#x27;720p60,720p,480p</desc>
+  </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.aogofficial">
     <title lang="tr">Knight Online</title>
     <desc lang="tr">ORACLE ELİT PRIEST !yt !kabasakal !alpy !bağış !gbsat</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.blackdesert_tr">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.mukmir">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://www.twitch.tv/blackdesert_tr&#x27;, &#x27;720p6</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://www.twitch.tv/mukmir&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.celtasmucoria">
     <title lang="tr">Çevrimdışı</title>
@@ -732,8 +732,8 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://www.twitch.tv/mdisec&#x27;, &#x27;720p60,720p,4</desc>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.mukmir">
+  <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="twitch.blackdesert_tr">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://www.twitch.tv/mukmir&#x27;, &#x27;720p60,720p,4</desc>
+    <desc lang="tr">Bağlantı hatası: Command &#x27;[&#x27;streamlink&#x27;, &#x27;--json&#x27;, &#x27;https://www.twitch.tv/blackdesert_tr&#x27;, &#x27;720p6</desc>
   </programme>
 </tv>
