@@ -188,13 +188,13 @@ https://toonixhls.wns.live/hls/stream.m3u8
 
 # === YOUTUBE ===
 
-#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="📡 Türk Filmleri TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Turkey_film_clapperboard.svg/250px-Turkey_film_clapperboard.svg.png" group-title="YouTube",📡 Türk Filmleri TV
+#EXTINF:-1 tvg-id="TurkFilmleriTV.tr" tvg-name="📡 Türk Filmleri TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Turkey_film_clapperboard.svg/250px-Turkey_film_clapperboard.svg.png" group-title="YouTube (Test)",📡 Türk Filmleri TV
 https://yt-proxy-yh8v.onrender.com/turkfilmleri/index.m3u8
-#EXTINF:-1 tvg-id="KemalSunal.tr" tvg-name="📡 Kemal Sunal TV" tvg-logo="https://resim.tavsiyeforumu.com/images/icon.png" group-title="YouTube",📡 Kemal Sunal TV
+#EXTINF:-1 tvg-id="KemalSunal.tr" tvg-name="📡 Kemal Sunal TV" tvg-logo="https://resim.tavsiyeforumu.com/images/icon.png" group-title="YouTube (Test)",📡 Kemal Sunal TV
 https://yt-proxy-yh8v.onrender.com/kemalsunal/index.m3u8
-#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="📡 Kurtlar Vadisi TV" tvg-logo="https://2.bp.blogspot.com/-kpqcRommM2U/UPATL8vfCZI/AAAAAAAAPUM/5gLOQgni2_4/s1600/banner_kurtlarvadisi.png" group-title="YouTube",📡 Kurtlar Vadisi TV
+#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="📡 Kurtlar Vadisi TV" tvg-logo="https://2.bp.blogspot.com/-kpqcRommM2U/UPATL8vfCZI/AAAAAAAAPUM/5gLOQgni2_4/s1600/banner_kurtlarvadisi.png" group-title="YouTube (Test)",📡 Kurtlar Vadisi TV
 https://yt-proxy-yh8v.onrender.com/kurtlarvadisi/index.m3u8
-#EXTINF:-1 tvg-id="beINSPORTSArsiv.tr" tvg-name="📡 beIN SPORTS Arşiv" tvg-logo="https://www.footylogos.com/brands/assets/bein-sports-logo-stacked-footylogos.png" group-title="YouTube",📡 beIN SPORTS Arşiv TV
+#EXTINF:-1 tvg-id="beINSPORTSArsiv.tr" tvg-name="📡 beIN SPORTS Arşiv" tvg-logo="https://www.footylogos.com/brands/assets/bein-sports-logo-stacked-footylogos.png" group-title="YouTube (Test)",📡 beIN SPORTS Arşiv TV
 https://yt-proxy-yh8v.onrender.com/beinsportsarsiv/index.m3u8
 
 
