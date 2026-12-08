@@ -193,6 +193,8 @@ https://yt-proxy-yh8v.onrender.com/turkfilmleri/index.m3u8
 https://yt-proxy-yh8v.onrender.com/kemalsunal/index.m3u8
 #EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="Kurtlar Vadisi" tvg-logo="https://2.bp.blogspot.com/-kpqcRommM2U/UPATL8vfCZI/AAAAAAAAPUM/5gLOQgni2_4/s1600/banner_kurtlarvadisi.png" group-title="YouTube Test",Kurtlar Vadisi TV
 https://yt-proxy-yh8v.onrender.com/kurtlarvadisi/index.m3u8
+#EXTINF:-1 tvg-id="CakallarlaDans6.tr" tvg-name="Çakallarla Dans 6" tvg-logo="https://ibb.co" group-title="YouTube Filmler",Çakallarla Dans 6
+https://yt-proxy-yh8v.onrender.com/cakallar6/index.m3u8
 #EXTINF:-1 tvg-id="NatureTimeTurkce.tr" tvg-name="NatureTime Türkçe" tvg-logo="https://static.ticimax.cloud/73997/Uploads/HeaderTasarim/Header4/6bc75cbb-406b-44a2-8996-6f34adac3e67.jpg" group-title="YouTube Test",NatureTime TV
 https://yt-proxy-yh8v.onrender.com/naturetime/index.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSArsiv.tr" tvg-name="beIN SPORTS Arşiv" tvg-logo="https://www.footylogos.com/brands/assets/bein-sports-logo-stacked-footylogos.png" group-title="Spor",beIN SPORTS Arşiv
