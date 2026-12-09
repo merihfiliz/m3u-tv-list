@@ -17,14 +17,14 @@ except Exception as e:
     kick_api = None
 
 os.makedirs("streams", exist_ok=True)
-REPO_RAW = "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main"
+REPO_RAW = "https://raw(.)githubusercontent(.)com/merihfiliz/m3u-tv-list/main"
 OFFLINE_VIDEO = f"{REPO_RAW}/streams/offline.m3u8"
-DEFAULT_LOGO = "https://kick.com"
+DEFAULT_LOGO = "https://kick(.)com"
 
 EPG_KAYNAKLAR = [
-    "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz",
-    "https://www.open-epg.com/files/turkey.xml"
+    "https://epgshare01(.)online/epgshare01/epg_ripper_TR1.xml.gz",
+    "https://epgshare01(.)online/epgshare01/epg_ripper_TR3.xml.gz",
+    "https://www(.)open-epg(.)com/files/turkey.xml"
 ]
 
 avatars = {}
