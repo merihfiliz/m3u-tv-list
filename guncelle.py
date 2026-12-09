@@ -106,6 +106,8 @@ def streamlink_yayin_ve_epg_cek(url, deneme=3):
                 return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
 
             meta = data.get("metadata") or {}
+            if "jahrein" in url or "effyyiim" in url:
+                print("DEBUG META:", meta)
             oyun = meta.get("category") or meta.get("game") or "Canlı Yayın"
             baslik = meta.get("title") or "Canlı Yayın"
             return stream_url, str(oyun), str(baslik)
