@@ -94,6 +94,8 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
             )
             data = json.loads(raw)
             if "error" in data or not data.get("url"):
+                if "effyyiim" in url:
+                    print(f"DEBUG effyyiim JSON hatası: {data.get('error', 'url yok')}")
                 return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
             stream_url = data["url"].strip()
             if not stream_url.startswith("http"):
@@ -105,9 +107,13 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
             return stream_url, str(oyun), str(baslik)
         except subprocess.TimeoutExpired:
             son_hata = f"zaman aşımı (deneme {i+1})"
+            if "effyyiim" in url:
+                print(f"DEBUG effyyiim: {son_hata}")
             continue
         except Exception as e:
-            son_hata = str(e)[:80]
+            son_hata = str(e)[:120]
+            if "effyyiim" in url:
+                print(f"DEBUG effyyiim hata (deneme {i+1}): {son_hata}")
             continue
     return None, "Çevrimdışı", f"Bağlantı hatası: {son_hata or 'bilinmeyen'}"
 
