@@ -83,32 +83,34 @@ def avatar_bul(slug, platform="kick", ch_obj=None):
 
 
 def kick_api_yayin_ve_epg_cek(slug, deneme=2):
-    """KickAPI (CloudScraper) ile doğrudan playback_url + EPG bilgisi çek."""
+    """KickAPI içindeki CloudScraper ile doğrudan API v2 JSON verisinden playback_url çek."""
     if not kick_api:
         return None, "Çevrimdışı", "KickAPI yüklü değil.", None
 
+    api_url = f"https://kick.com/api/v2/channels/{slug}"
     son_hata = None
     for i in range(deneme):
         try:
-            ch = kick_api.channel(slug)
-            if not ch:
+            resp = kick_api.scraper.get(api_url, timeout=15)
+            if resp.status_code != 200:
+                son_hata = f"HTTP {resp.status_code}"
                 time.sleep(0.8)
                 continue
 
-            stream = getattr(ch, "livestream", None)
-            playback = getattr(ch, "playback_url", None)
+            data = resp.json()
+            stream = data.get("livestream")
+            playback = data.get("playback_url")
 
-            if stream and getattr(stream, "is_live", False) and playback and str(playback).startswith("http"):
+            if stream and stream.get("is_live") and playback and str(playback).startswith("http"):
                 oyun = "Canlı Yayın"
-                cats = getattr(stream, "categories", None)
-                if cats and isinstance(cats, list) and len(cats) > 0:
-                    ilk = cats[0]
-                    oyun = ilk.get("name") if isinstance(ilk, dict) else getattr(ilk, "name", "Canlı Yayın")
+                cats = stream.get("categories") or []
+                if cats and isinstance(cats, list):
+                    oyun = cats[0].get("name") or "Canlı Yayın"
 
-                baslik = getattr(stream, "session_title", None) or "Canlı Yayın"
-                return str(playback).strip(), str(oyun), str(baslik), ch
+                baslik = stream.get("session_title") or "Canlı Yayın"
+                return str(playback).strip(), str(oyun), str(baslik), None
 
-            return None, "Çevrimdışı", "Yayıncı şu an yayında değil.", ch
+            return None, "Çevrimdışı", "Yayıncı şu an yayında değil.", None
         except Exception as e:
             son_hata = str(e)[:80]
             time.sleep(1.0)
