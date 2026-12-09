@@ -1,4 +1,6 @@
 import os
+import time
+import random
 import subprocess
 import json
 import re
@@ -80,9 +82,8 @@ def avatar_bul(slug, platform="kick"):
         return DEFAULT_LOGO
     return "https://static-cdn.jtvnw.net/jtv_user_pictures/twitch-profile_image-8a8c5be2e3b64a9a-300x300.png"
 
-
-def streamlink_yayin_ve_epg_cek(url, deneme=2):
-    """Streamlink ile yayın URL'si + EPG bilgisi çek. 2 deneme + 30 sn timeout."""
+def streamlink_yayin_ve_epg_cek(url, deneme=3):
+    """Streamlink ile yayın URL'si + EPG bilgisi çek. 429 rate-limit korumalı."""
     son_hata = None
     for i in range(deneme):
         try:
@@ -94,8 +95,11 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
             )
             data = json.loads(raw)
             if "error" in data or not data.get("url"):
-                if "effyyiim" in url:
-                    print(f"DEBUG effyyiim JSON hatası: {data.get('error', 'url yok')}")
+                hata_mesaji = str(data.get("error", ""))
+                if "429" in hata_mesaji or "Too Many Requests" in hata_mesaji:
+                    son_hata = "429 Rate Limit"
+                    time.sleep(2.5 + random.uniform(0.5, 1.5))
+                    continue
                 return None, "Çevrimdışı", "Yayıncı şu an yayında değil."
             stream_url = data["url"].strip()
             if not stream_url.startswith("http"):
@@ -106,23 +110,21 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
             baslik = meta.get("title") or "Canlı Yayın"
             return stream_url, str(oyun), str(baslik)
         except subprocess.CalledProcessError as e:
+            cikti = str(e.output or "")
+            if "429" in cikti or "Too Many Requests" in cikti:
+                son_hata = "429 Rate Limit"
+                time.sleep(2.5 + random.uniform(0.5, 1.5))
+                continue
             son_hata = f"exit {e.returncode}"
-            if "effyyiim" in url:
-                print(f"DEBUG effyyiim çıktısı (deneme {i+1}): {e.output}")
+            time.sleep(1.0)
             continue
         except subprocess.TimeoutExpired:
             son_hata = f"zaman aşımı (deneme {i+1})"
-            if "effyyiim" in url:
-                print(f"DEBUG effyyiim: {son_hata}")
             continue
         except Exception as e:
             son_hata = str(e)[:120]
-            if "effyyiim" in url:
-                print(f"DEBUG effyyiim hata (deneme {i+1}): {son_hata}")
             continue
     return None, "Çevrimdışı", f"Bağlantı hatası: {son_hata or 'bilinmeyen'}"
-
-
 
 def epg_tasarruf_suz(hedef_idler):
     yeni_root = ET.Element("tv", {"generator-info-name": "merihfiliz-tv-epg"})
@@ -208,9 +210,10 @@ def platform_tara(platform, dosya_yolu):
         print(f"⚠️ {dosya_yolu} boş veya yok, atlanıyor.")
         return []
 
-    print(f"🔍 {platform}: {len(kanallar)} kanal taranıyor (10 paralel)...")
+    worker_sayisi = 4 if platform == "kick" else 8
+    print(f"🔍 {platform}: {len(kanallar)} kanal taranıyor ({worker_sayisi} paralel)...")
     sonuclar = []
-    with ThreadPoolExecutor(max_workers=10) as ex:
+    with ThreadPoolExecutor(max_workers=worker_sayisi) as ex:
         futures = {
             ex.submit(kanal_tara, platform, url.rstrip("/").split("/")[-1].lower(), url): (url)
             for _, url in kanallar
