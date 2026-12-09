@@ -1,6 +1,6 @@
 # 📺 Ücretsiz Türkçe Canlı TV, Kick & Twitch Yayıncıları IPTV M3U Listesi (2026 Güncel)
 
-Bu açık kaynaklı depo; **Türkiye ulusal TV kanalları, haber, spor, sinema, belgesel, müzik ve çocuk kanallarının** yanı sıra **YouTube canlı yayınlarını**, **87 popüler Türk Kick yayıncısını** ve **8 Türk Twitch yayıncısını** tek bir oynatma listesinde birleştiren, **10 dakikada bir otomatik güncellenen ücretsiz IPTV M3U ve EPG** sistemidir.
+Bu açık kaynaklı depo; **Türkiye ulusal TV kanalları, haber, spor, sinema, belgesel, müzik ve çocuk kanallarının** yanı sıra **YouTube canlı yayınlarını**, **106 popüler Türk Kick yayıncısını** ve **8 Türk Twitch yayıncısını** tek bir oynatma listesinde birleştiren, **10 dakikada bir otomatik güncellenen ücretsiz IPTV M3U ve EPG** sistemidir.
 
 > 🤖 **Tam Otonom & Kesintisiz Sistem (Her 10 Dakikada Bir Güncel):** GitHub Actions ve otomatik zamanlayıcı altyapısı sayesinde YouTube, Kick ve Twitch yayın akışları **her 10 dakikada bir** taranır. O an canlı yayında olan yayıncılar **`🟢` ikonuyla kategorinin en üstüne** sıralanırken, çevrimdışı olanlar **`🔴` ikonuyla** alta alınır ve siyah ekran yerine özel **1 saatlik kesintisiz Stream Offline** yayını devreye girer.
 
@@ -62,7 +62,7 @@ Canlı yayın açan yayıncıları ve güncel yayın akışını kaçırmamak i�
 | Kategori | Kanallar & Yayıncılar |
 | :--- | :--- |
 | ⭐ **Favoriler & Ulusal TV** | TRT 1, ATV, Kanal D, Show TV, Star TV, NOW TV, TV8, TV8.5, Beyaz TV, Teve2, 360 TV, TLC, DMAX, CNBC-e, Tabii TV, FX, Film Screen, Sinema 1, Cine 1 TV, Life TV, WPT Prime, Poker Night |
-| 🟢 **Kick Türkiye (87 Yayıncı)** | Jahrein, RRaenee, Eray, wtcN, Mithrain, Zeon, Tolunay Ören, Miafitz, Hype, Ebonivon, Rammus53, PurpleBixi, Elwind, Kendine Müzisyen, Closer *ve 72 popüler Türk yayıncı daha...* |
+| 🟢 **Kick Türkiye (106 Yayıncı)** | Jahrein, RRaenee, Eray, wtcN, Mithrain, Zeon, Tolunay Ören, Miafitz, Hype, Ebonivon, Rammus53, PurpleBixi, Elwind, Kendine Müzisyen, Closer *ve 72 popüler Türk yayıncı daha...* |
 | 🟣 **Twitch Türkiye (8 Yayıncı)** | AOGofficial, xJogu, Mukmir, MDISEC, blackdesert_tr, CeLtasMUCORIA, turkogluu, BenMelodi |
 | ▶️ **YouTube Canlı Yayınlar** | Koza TV |
 | 📰 **Haber Kanalları** | NTV, CNN Türk, Habertürk TV, A Haber, TRT Haber, Sözcü TV, Halk TV, TGRT Haber, Ülke TV, 24 TV, TV100, Bloomberg HT, Ekotürk, DHA, İlke TV, Kanal 3, TİVİ6 |
