@@ -213,7 +213,7 @@ def platform_tara(platform, dosya_yolu):
     sonuclar.sort(key=lambda x: x["canli"], reverse=True)
     canli_say = sum(1 for s in sonuclar if s["canli"])
     print(f"✅ {platform}: {canli_say}/{len(sonuclar)} kanal canlı")
-return sonuclar
+    return sonuclar
 
 
 def m3u_satiri_ve_epg_ekle(veri, m3u_satirlar, epg_kanallar, epg_programlar, platform_adi):
