@@ -1,4 +1,5 @@
 import os
+import time
 import subprocess
 import json
 import re
@@ -47,16 +48,16 @@ start_str = saat_basi.strftime("%Y%m%d%H%M%S +0000")
 stop_str = (saat_basi + timedelta(hours=2)).strftime("%Y%m%d%H%M%S +0000")
 
 
-def avatar_bul(slug, platform="kick"):
+def avatar_bul(slug, platform="kick", ch_obj=None):
     cache_key = f"{platform}_{slug}"
     if cache_key in avatars and avatars[cache_key].startswith("http"):
         return avatars[cache_key]
     if slug in avatars and avatars[slug].startswith("http") and platform == "kick":
         return avatars[slug]
 
-    if platform == "kick" and kick_api:
+    if platform == "kick":
         try:
-            ch = kick_api.channel(slug)
+            ch = ch_obj if ch_obj else (kick_api.channel(slug) if kick_api else None)
             if ch and getattr(ch, "avatar", None) and str(ch.avatar).startswith("http"):
                 avatars[cache_key] = str(ch.avatar)
                 return avatars[cache_key]
@@ -81,8 +82,43 @@ def avatar_bul(slug, platform="kick"):
     return "https://static-cdn.jtvnw.net/jtv_user_pictures/twitch-profile_image-8a8c5be2e3b64a9a-300x300.png"
 
 
+def kick_api_yayin_ve_epg_cek(slug, deneme=2):
+    """KickAPI (CloudScraper) ile doğrudan playback_url + EPG bilgisi çek."""
+    if not kick_api:
+        return None, "Çevrimdışı", "KickAPI yüklü değil.", None
+
+    son_hata = None
+    for i in range(deneme):
+        try:
+            ch = kick_api.channel(slug)
+            if not ch:
+                time.sleep(0.8)
+                continue
+
+            stream = getattr(ch, "livestream", None)
+            playback = getattr(ch, "playback_url", None)
+
+            if stream and getattr(stream, "is_live", False) and playback and str(playback).startswith("http"):
+                oyun = "Canlı Yayın"
+                cats = getattr(stream, "categories", None)
+                if cats and isinstance(cats, list) and len(cats) > 0:
+                    ilk = cats[0]
+                    oyun = ilk.get("name") if isinstance(ilk, dict) else getattr(ilk, "name", "Canlı Yayın")
+
+                baslik = getattr(stream, "session_title", None) or "Canlı Yayın"
+                return str(playback).strip(), str(oyun), str(baslik), ch
+
+            return None, "Çevrimdışı", "Yayıncı şu an yayında değil.", ch
+        except Exception as e:
+            son_hata = str(e)[:80]
+            time.sleep(1.0)
+            continue
+
+    return None, "Çevrimdışı", f"Bağlantı hatası: {son_hata or 'bilinmeyen'}", None
+
+
 def streamlink_yayin_ve_epg_cek(url, deneme=2):
-    """Streamlink ile yayın URL'si + EPG bilgisi çek. 2 deneme + 30 sn timeout."""
+    """Twitch için Streamlink ile yayın URL'si + EPG bilgisi çek."""
     son_hata = None
     for i in range(deneme):
         try:
@@ -172,8 +208,14 @@ def kanal_tara(platform, slug, url):
     """Tek bir kanalı tara (ThreadPool içinde çağrılır)."""
     tvg_id = f"{platform}.{slug}"
     temel_ad = slug.capitalize()
-    logo_url = avatar_bul(slug, platform)
-    stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
+
+    if platform == "kick":
+        stream_url, oyun, baslik, ch_obj = kick_api_yayin_ve_epg_cek(slug)
+        logo_url = avatar_bul(slug, platform, ch_obj=ch_obj)
+    else:
+        logo_url = avatar_bul(slug, platform)
+        stream_url, oyun, baslik = streamlink_yayin_ve_epg_cek(url)
+
     canli_mi = bool(stream_url)
     aktif_link = stream_url if canli_mi else OFFLINE_VIDEO
     gorunen_ad = f"🟢 {temel_ad}" if canli_mi else f"🔴 {temel_ad}"
@@ -196,9 +238,10 @@ def platform_tara(platform, dosya_yolu):
         print(f"⚠️ {dosya_yolu} boş veya yok, atlanıyor.")
         return []
 
-    print(f"🔍 {platform}: {len(kanallar)} kanal taranıyor (10 paralel)...")
+    worker_sayisi = 4 if platform == "kick" else 6
+    print(f"🔍 {platform}: {len(kanallar)} kanal taranıyor ({worker_sayisi} paralel)...")
     sonuclar = []
-    with ThreadPoolExecutor(max_workers=10) as ex:
+    with ThreadPoolExecutor(max_workers=worker_sayisi) as ex:
         futures = {
             ex.submit(kanal_tara, platform, url.rstrip("/").split("/")[-1].lower(), url): (url)
             for _, url in kanallar
@@ -214,8 +257,6 @@ def platform_tara(platform, dosya_yolu):
     canli_say = sum(1 for s in sonuclar if s["canli"])
     print(f"✅ {platform}: {canli_say}/{len(sonuclar)} kanal canlı")
     return sonuclar
-
-
 def m3u_satiri_ve_epg_ekle(veri, m3u_satirlar, epg_kanallar, epg_programlar, platform_adi):
     """Bir kanal verisini M3U ve EPG listelerine ekle."""
     for k in veri:
