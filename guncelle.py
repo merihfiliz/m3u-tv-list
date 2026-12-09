@@ -90,7 +90,7 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
                 ["streamlink", "--json", url, "720p60,720p,480p,best"],
                 text=True,
                 timeout=30,
-                stderr=subprocess.DEVNULL
+                stderr=subprocess.STDOUT
             )
             data = json.loads(raw)
             if "error" in data or not data.get("url"):
@@ -105,6 +105,11 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
             oyun = meta.get("category") or meta.get("game") or "Canlı Yayın"
             baslik = meta.get("title") or "Canlı Yayın"
             return stream_url, str(oyun), str(baslik)
+        except subprocess.CalledProcessError as e:
+            son_hata = f"exit {e.returncode}"
+            if "effyyiim" in url:
+                print(f"DEBUG effyyiim çıktısı (deneme {i+1}): {e.output}")
+            continue
         except subprocess.TimeoutExpired:
             son_hata = f"zaman aşımı (deneme {i+1})"
             if "effyyiim" in url:
@@ -116,6 +121,7 @@ def streamlink_yayin_ve_epg_cek(url, deneme=2):
                 print(f"DEBUG effyyiim hata (deneme {i+1}): {son_hata}")
             continue
     return None, "Çevrimdışı", f"Bağlantı hatası: {son_hata or 'bilinmeyen'}"
+
 
 
 def epg_tasarruf_suz(hedef_idler):
