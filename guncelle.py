@@ -88,7 +88,7 @@ def streamlink_yayin_ve_epg_cek(url, deneme=3):
     for i in range(deneme):
         try:
             raw = subprocess.check_output(
-                ["streamlink", "--json", url, "1080p60,1080p,720p60,720p,480p,best"]
+                ["streamlink", "--json", url, "1080p60,1080p,720p60,720p,480p,best"],
                 text=True,
                 timeout=30,
                 stderr=subprocess.STDOUT
