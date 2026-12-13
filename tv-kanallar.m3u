@@ -25,9 +25,9 @@ https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8
 https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="FilmScreenInternational.tr" tvg-name="FilmScreenInternational.tr" tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/film-screen-1-qgrlrm8vb8gjhoo4j5h6ctontf0f0n1yff1uhjsrci.png" group-title="Popüler Kanallar",Film Screen
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png" group-title="SİNEMA/DİZİ KANALLARI",DİGİNET CİNENA
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png" group-title="Popüler Kanallar",DİGİNET CİNENA
 https://217.117.29.109/diginet/hls/diginet-cinema-tv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="SİNEMA/DİZİ KANALLARI",FİX TV
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="Popüler Kanallar",FİX TV
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Life TV" tvg-logo="https://i.ibb.co/9hCVNks/life-tv.png" group-title="Popüler Kanallar",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
@@ -71,9 +71,9 @@ http://176.65.153.40:6002/play/a01g/index.m3u8
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000
 #EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon Türkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="SİNEMA/DİZİ KANALLARI",MYWAY TV
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="Popüler Kanallar",MYWAY TV
 http://45.88.139.140/d/live/out.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kb7vlutw.png" group-title="SİNEMA/DİZİ KANALLARI",MYWAY TV 2
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/kb7vlutw.png" group-title="Popüler Kanallar",MYWAY TV 2
 http://45.88.139.156/d/live/out.m3u8
 
 
