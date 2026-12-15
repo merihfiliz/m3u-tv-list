@@ -67,6 +67,8 @@ http://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 tvg-id="EkolTV.tr" tvg-name="Ekol TV" tvg-logo="https://i.ibb.co/Ln92Dj2/Ekoltv.png" group-title="Popüler Kanallar",EKOL TV
 http://176.65.153.40:6002/play/a01g/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ekol TV HD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/ekoltv.png" group-title="Popüler Kanallar",Ekol TV HD
+http://1063.105878546.xyz:80/edfEtYk3rDy2/TrYrCHZd7k7H/553904
 #EXTINF:-1 tvg-id="TabiiTV.tr" tvg-name="Tabii TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2a/Trt-tabii-logo.png" group-title="Popüler Kanallar",Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000
 #EXTINF:-1 tvg-id="Spacetoon.tr" tvg-name="Spacetoon Türkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Popüler Kanallar",Spacetoon
