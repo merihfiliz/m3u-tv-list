@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="merihfiliz-kick-epg">
-  <channel id="kick.rraenee">
-    <display-name>Rraenee</display-name>
+  <channel id="kick.jahrein">
+    <display-name>Jahrein</display-name>
   </channel>
   <channel id="kick.wtcn">
     <display-name>Wtcn</display-name>
   </channel>
-  <channel id="kick.jahrein">
-    <display-name>Jahrein</display-name>
-  </channel>
   <channel id="kick.eray">
     <display-name>Eray</display-name>
+  </channel>
+  <channel id="kick.rraenee">
+    <display-name>Rraenee</display-name>
   </channel>
   <channel id="kick.rammus53">
     <display-name>Rammus53</display-name>
@@ -36,11 +36,11 @@
   <channel id="kick.ilkerfirat">
     <display-name>Ilkerfirat</display-name>
   </channel>
-  <channel id="kick.armutlol">
-    <display-name>Armutlol</display-name>
-  </channel>
   <channel id="kick.sizophren">
     <display-name>Sizophren</display-name>
+  </channel>
+  <channel id="kick.armutlol">
+    <display-name>Armutlol</display-name>
   </channel>
   <channel id="kick.superior">
     <display-name>Superior</display-name>
@@ -51,9 +51,6 @@
   <channel id="kick.erenaktan">
     <display-name>Erenaktan</display-name>
   </channel>
-  <channel id="kick.kaanzim">
-    <display-name>Kaanzim</display-name>
-  </channel>
   <channel id="kick.eldorinaa">
     <display-name>Eldorinaa</display-name>
   </channel>
@@ -63,17 +60,20 @@
   <channel id="kick.10000days">
     <display-name>10000days</display-name>
   </channel>
+  <channel id="kick.zetsu">
+    <display-name>Zetsu</display-name>
+  </channel>
   <channel id="kick.xs707">
     <display-name>Xs707</display-name>
-  </channel>
-  <channel id="kick.wasabi">
-    <display-name>Wasabi</display-name>
   </channel>
   <channel id="kick.maxmarine">
     <display-name>Maxmarine</display-name>
   </channel>
   <channel id="kick.egoistpati">
     <display-name>Egoistpati</display-name>
+  </channel>
+  <channel id="kick.wasabi">
+    <display-name>Wasabi</display-name>
   </channel>
   <channel id="kick.atakanbaha">
     <display-name>Atakanbaha</display-name>
@@ -84,20 +84,20 @@
   <channel id="kick.berkanlol">
     <display-name>Berkanlol</display-name>
   </channel>
-  <channel id="kick.funkefal">
-    <display-name>Funkefal</display-name>
-  </channel>
   <channel id="kick.cigdemt">
     <display-name>Cigdemt</display-name>
+  </channel>
+  <channel id="kick.funkefal">
+    <display-name>Funkefal</display-name>
   </channel>
   <channel id="kick.kairingg">
     <display-name>Kairingg</display-name>
   </channel>
-  <channel id="kick.muratabigf">
-    <display-name>Muratabigf</display-name>
-  </channel>
   <channel id="kick.armuttv">
     <display-name>Armuttv</display-name>
+  </channel>
+  <channel id="kick.muratabigf">
+    <display-name>Muratabigf</display-name>
   </channel>
   <channel id="kick.efes">
     <display-name>Efes</display-name>
@@ -108,11 +108,11 @@
   <channel id="kick.effyyiim">
     <display-name>Effyyiim</display-name>
   </channel>
-  <channel id="kick.husamviyuviyu">
-    <display-name>Husamviyuviyu</display-name>
-  </channel>
   <channel id="kick.kaflx">
     <display-name>Kaflx</display-name>
+  </channel>
+  <channel id="kick.husamviyuviyu">
+    <display-name>Husamviyuviyu</display-name>
   </channel>
   <channel id="kick.hype">
     <display-name>Hype</display-name>
@@ -144,20 +144,20 @@
   <channel id="kick.limon">
     <display-name>Limon</display-name>
   </channel>
-  <channel id="kick.annadeniz">
-    <display-name>Annadeniz</display-name>
-  </channel>
   <channel id="kick.pqueen">
     <display-name>Pqueen</display-name>
+  </channel>
+  <channel id="kick.annadeniz">
+    <display-name>Annadeniz</display-name>
   </channel>
   <channel id="kick.miafitz">
     <display-name>Miafitz</display-name>
   </channel>
-  <channel id="kick.atadogann">
-    <display-name>Atadogann</display-name>
-  </channel>
   <channel id="kick.mirac">
     <display-name>Mirac</display-name>
+  </channel>
+  <channel id="kick.atadogann">
+    <display-name>Atadogann</display-name>
   </channel>
   <channel id="kick.kemalcanparlak">
     <display-name>Kemalcanparlak</display-name>
@@ -177,11 +177,11 @@
   <channel id="kick.holyphoenix">
     <display-name>Holyphoenix</display-name>
   </channel>
-  <channel id="kick.thaldrin">
-    <display-name>Thaldrin</display-name>
-  </channel>
   <channel id="kick.armut">
     <display-name>Armut</display-name>
+  </channel>
+  <channel id="kick.thaldrin">
+    <display-name>Thaldrin</display-name>
   </channel>
   <channel id="kick.nyx">
     <display-name>Nyx</display-name>
@@ -222,20 +222,20 @@
   <channel id="kick.zehragn">
     <display-name>Zehragn</display-name>
   </channel>
-  <channel id="kick.prensesperver">
-    <display-name>Prensesperver</display-name>
-  </channel>
   <channel id="kick.shrbrk">
     <display-name>Shrbrk</display-name>
   </channel>
   <channel id="kick.lynxcerezlo">
     <display-name>Lynxcerezlo</display-name>
   </channel>
+  <channel id="kick.prensesperver">
+    <display-name>Prensesperver</display-name>
+  </channel>
+  <channel id="kick.kaanzim">
+    <display-name>Kaanzim</display-name>
+  </channel>
   <channel id="kick.zald">
     <display-name>Zald</display-name>
-  </channel>
-  <channel id="kick.zetsu">
-    <display-name>Zetsu</display-name>
   </channel>
   <channel id="kick.exee">
     <display-name>Exee</display-name>
@@ -243,8 +243,8 @@
   <channel id="kick.rhaned">
     <display-name>Rhaned</display-name>
   </channel>
-  <channel id="kick.ariamona">
-    <display-name>Ariamona</display-name>
+  <channel id="kick.tedy">
+    <display-name>Tedy</display-name>
   </channel>
   <channel id="kick.burakoyunda">
     <display-name>Burakoyunda</display-name>
@@ -252,11 +252,14 @@
   <channel id="kick.arthasfyre">
     <display-name>Arthasfyre</display-name>
   </channel>
+  <channel id="kick.ariamona">
+    <display-name>Ariamona</display-name>
+  </channel>
+  <channel id="kick.konsoloyun">
+    <display-name>Konsoloyun</display-name>
+  </channel>
   <channel id="kick.berkcanoguslu">
     <display-name>Berkcanoguslu</display-name>
-  </channel>
-  <channel id="kick.tedy">
-    <display-name>Tedy</display-name>
   </channel>
   <channel id="kick.zedxsmurf">
     <display-name>Zedxsmurf</display-name>
@@ -264,20 +267,17 @@
   <channel id="kick.galacimbom">
     <display-name>Galacimbom</display-name>
   </channel>
-  <channel id="kick.konsoloyun">
-    <display-name>Konsoloyun</display-name>
-  </channel>
-  <channel id="kick.fuataslanv6">
-    <display-name>Fuataslanv6</display-name>
+  <channel id="kick.roostervp">
+    <display-name>Roostervp</display-name>
   </channel>
   <channel id="kick.candystack">
     <display-name>Candystack</display-name>
   </channel>
+  <channel id="kick.fuataslanv6">
+    <display-name>Fuataslanv6</display-name>
+  </channel>
   <channel id="kick.imortaluz">
     <display-name>Imortaluz</display-name>
-  </channel>
-  <channel id="kick.roostervp">
-    <display-name>Roostervp</display-name>
   </channel>
   <channel id="kick.samsunpeek">
     <display-name>Samsunpeek</display-name>
@@ -294,17 +294,14 @@
   <channel id="kick.zheeckk">
     <display-name>Zheeckk</display-name>
   </channel>
-  <channel id="kick.rooki3tv">
-    <display-name>Rooki3tv</display-name>
-  </channel>
   <channel id="kick.hyukatft">
     <display-name>Hyukatft</display-name>
   </channel>
+  <channel id="kick.rooki3tv">
+    <display-name>Rooki3tv</display-name>
+  </channel>
   <channel id="kick.blackrose">
     <display-name>Blackrose</display-name>
-  </channel>
-  <channel id="kick.danucd">
-    <display-name>Danucd</display-name>
   </channel>
   <channel id="kick.riv9">
     <display-name>Riv9</display-name>
@@ -315,14 +312,17 @@
   <channel id="kick.aukurnaz">
     <display-name>Aukurnaz</display-name>
   </channel>
-  <channel id="kick.konsolussu">
-    <display-name>Konsolussu</display-name>
+  <channel id="kick.danucd">
+    <display-name>Danucd</display-name>
   </channel>
   <channel id="kick.fifahocam">
     <display-name>Fifahocam</display-name>
   </channel>
   <channel id="kick.doktorfut">
     <display-name>Doktorfut</display-name>
+  </channel>
+  <channel id="kick.konsolussu">
+    <display-name>Konsolussu</display-name>
   </channel>
   <channel id="kick.ging">
     <display-name>Ging</display-name>
@@ -339,29 +339,29 @@
   <channel id="twitch.vinesauce">
     <display-name>Vinesauce</display-name>
   </channel>
-  <channel id="twitch.mdisec">
-    <display-name>Mdisec</display-name>
-  </channel>
-  <channel id="twitch.turkogluu">
-    <display-name>Turkogluu</display-name>
+  <channel id="twitch.benmelodi">
+    <display-name>Benmelodi</display-name>
   </channel>
   <channel id="twitch.celtasmucoria">
     <display-name>Celtasmucoria</display-name>
   </channel>
-  <channel id="twitch.benmelodi">
-    <display-name>Benmelodi</display-name>
-  </channel>
-  <channel id="twitch.xjogu">
-    <display-name>Xjogu</display-name>
+  <channel id="twitch.turkogluu">
+    <display-name>Turkogluu</display-name>
   </channel>
   <channel id="twitch.blackdesert_tr">
     <display-name>Blackdesert_tr</display-name>
   </channel>
-  <channel id="twitch.rollipollipotamus">
-    <display-name>Rollipollipotamus</display-name>
+  <channel id="twitch.xjogu">
+    <display-name>Xjogu</display-name>
+  </channel>
+  <channel id="twitch.mdisec">
+    <display-name>Mdisec</display-name>
   </channel>
   <channel id="twitch.xqc">
     <display-name>Xqc</display-name>
+  </channel>
+  <channel id="twitch.rollipollipotamus">
+    <display-name>Rollipollipotamus</display-name>
   </channel>
   <channel id="twitch.caseoh_">
     <display-name>Caseoh_</display-name>
@@ -372,11 +372,11 @@
   <channel id="twitch.facada">
     <display-name>Facada</display-name>
   </channel>
-  <channel id="twitch.clix">
-    <display-name>Clix</display-name>
-  </channel>
   <channel id="twitch.pikabooirl">
     <display-name>Pikabooirl</display-name>
+  </channel>
+  <channel id="twitch.clix">
+    <display-name>Clix</display-name>
   </channel>
   <channel id="twitch.summit1g">
     <display-name>Summit1g</display-name>
@@ -387,21 +387,21 @@
   <channel id="twitch.rdcgaming">
     <display-name>Rdcgaming</display-name>
   </channel>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.rraenee">
-    <title lang="tr">Grand Theft Auto V (GTA)</title>
-    <desc lang="tr">GELLL GARNALL</desc>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.jahrein">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">boktan yayınları sal buraya gel | !5000 !bushido !pindirim</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.wtcn">
     <title lang="tr">Counter-Strike 2</title>
     <desc lang="tr">kafayı gömer oyun oynarız lan | !pindirim !wraith</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.jahrein">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">boktan yayınları sal buraya gel | !5000 !bushido !pindirim</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.eray">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">sa !wraith !bynogame</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.rraenee">
+    <title lang="tr">Grand Theft Auto V (GTA)</title>
+    <desc lang="tr">GELLL GARNALL</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.rammus53">
     <title lang="tr">Speed Dates</title>
@@ -435,13 +435,13 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">AKIYORUZ | !blerp !mayapin</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.armutlol">
-    <title lang="tr">Rob Run</title>
-    <desc lang="tr">FRESH WIPE TRIO+SISIKLORD !pinpirik</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.sizophren">
     <title lang="tr">Rob Run</title>
     <desc lang="tr">wipe devam etmiceksek</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.armutlol">
+    <title lang="tr">Rob Run</title>
+    <desc lang="tr">FRESH WIPE TRIO+SISIKLORD !pinpirik</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.superior">
     <title lang="tr">Rob Run</title>
@@ -455,10 +455,6 @@
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">KORKU GECESİ💀Korku Hikayeleri ve Oyun</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.kaanzim">
-    <title lang="tr">Minecraft</title>
-    <desc lang="tr">BURASI BASE GEZME İŞİ  !blerp</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.eldorinaa">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">Waffle&#x27;ı bırakıyorum gün 2 | !menü - !insta</desc>
@@ -471,13 +467,13 @@
     <title lang="tr">DayZ</title>
     <desc lang="tr">Chill dayz | !destek | insta:10000days</desc>
   </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zetsu">
+    <title lang="tr">Black Desert Online</title>
+    <desc lang="tr">🔥UCUBE NEŞESİ🔥SINIRSIZ ENERJİ🔥!pindirim</desc>
+  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.xs707">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">ben offstream lose alırsamda söylerim | HEX | DaddyRP | !sv !pvp</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.wasabi">
-    <title lang="tr">VALORANT</title>
-    <desc lang="tr">KICK&#x27;IN EN GÜZEL KIZI</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.maxmarine">
     <title lang="tr">Just Chatting</title>
@@ -486,6 +482,10 @@
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.egoistpati">
     <title lang="tr">Grand Theft Auto V (GTA)</title>
     <desc lang="tr">GIYBET sonrası rol - EightbornV - Nick Jefferson  #EightbornV</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.wasabi">
+    <title lang="tr">VALORANT</title>
+    <desc lang="tr">KICK&#x27;IN EN GÜZEL KIZI</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.atakanbaha">
     <title lang="tr">VALORANT</title>
@@ -499,25 +499,25 @@
     <title lang="tr">League of Legends</title>
     <desc lang="tr">EUW CHALLENGER 3359 LP RANK 23 -  3.HESABI CHALLENGERA KASIYORUZ- BALONLAR FEDERASYONU BAŞKANI</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.funkefal">
-    <title lang="tr">Dota 2</title>
-    <desc lang="tr">Babancut que road to top 100. Stoicism &amp; Further Beyond mindset. Mental education for free.</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.cigdemt">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">eee gel  ♥ !wraith</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.funkefal">
+    <title lang="tr">Dota 2</title>
+    <desc lang="tr">Babancut que road to top 100. Stoicism &amp; Further Beyond mindset. Mental education for free.</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.kairingg">
     <title lang="tr">VALORANT</title>
     <desc lang="tr">BİZE ZARAR VEREMEZLER BİZ ZATEN ZARARDAYIZ #mavi !wraith !xprime !pindirim !pcific</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.muratabigf">
-    <title lang="tr">Misa Online</title>
-    <desc lang="tr">Çilethon | Subathon 3.0 | 431+ Saat</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.armuttv">
     <title lang="tr">Hunger</title>
     <desc lang="tr">78 LvL EVA =&gt; insta : ahmettanik</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.muratabigf">
+    <title lang="tr">Misa Online</title>
+    <desc lang="tr">Çilethon | Subathon 3.0 | 431+ Saat</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.efes">
     <title lang="tr">Garry&#x27;s Mod</title>
@@ -531,13 +531,13 @@
     <title lang="tr">Bloodborne</title>
     <desc lang="tr">SONUNDA BLOODBORNE OYNUYORUM!|  !youtube !insta</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.husamviyuviyu">
-    <title lang="tr">Just Chatting</title>
-    <desc lang="tr">AŞKA</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.kaflx">
     <title lang="tr">Just Chatting</title>
     <desc lang="tr">konuşamam sadece https://gulcheng.com | 𝔂𝓪𝔃ı𝔂𝓸𝓻...</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.husamviyuviyu">
+    <title lang="tr">Just Chatting</title>
+    <desc lang="tr">AŞKA</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.hype">
     <title lang="tr">Çevrimdışı</title>
@@ -579,11 +579,11 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.annadeniz">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.pqueen">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.pqueen">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.annadeniz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -591,11 +591,11 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.atadogann">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.mirac">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.mirac">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.atadogann">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -623,11 +623,11 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.thaldrin">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.armut">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.armut">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.thaldrin">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -673,17 +673,13 @@
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.momoreiss">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.nuriben">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zehragn">
-    <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.prensesperver">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zehragn">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -695,11 +691,15 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zald">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.prensesperver">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zetsu">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.kaanzim">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.zald">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
@@ -709,9 +709,9 @@
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.rhaned">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.ariamona">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.tedy">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -723,11 +723,15 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.berkcanoguslu">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.ariamona">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.tedy">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.konsoloyun">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.berkcanoguslu">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -739,11 +743,7 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.konsoloyun">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.fuataslanv6">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.roostervp">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -751,13 +751,13 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.fuataslanv6">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
+  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.imortaluz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.roostervp">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.samsunpeek">
     <title lang="tr">Çevrimdışı</title>
@@ -779,21 +779,17 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.hyukatft">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.rooki3tv">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.hyukatft">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
-  </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.blackrose">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.danucd">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.riv9">
     <title lang="tr">Çevrimdışı</title>
@@ -801,13 +797,13 @@
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.dektron">
     <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.aukurnaz">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.konsolussu">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.danucd">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -818,6 +814,10 @@
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.doktorfut">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.konsolussu">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: 429 Rate Limit</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="kick.ging">
     <title lang="tr">Çevrimdışı</title>
@@ -839,11 +839,7 @@
     <title lang="tr">Talk Shows &amp; Podcasts</title>
     <desc lang="tr">Christmas Magazine Madness, GTA VI</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.mdisec">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.turkogluu">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.benmelodi">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -851,11 +847,7 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.benmelodi">
-    <title lang="tr">Çevrimdışı</title>
-    <desc lang="tr">Bağlantı hatası: exit 1</desc>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.xjogu">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.turkogluu">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -863,11 +855,19 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.rollipollipotamus">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.xjogu">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.mdisec">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.xqc">
+    <title lang="tr">Çevrimdışı</title>
+    <desc lang="tr">Bağlantı hatası: exit 1</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.rollipollipotamus">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
@@ -883,11 +883,11 @@
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.clix">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.pikabooirl">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.pikabooirl">
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="twitch.clix">
     <title lang="tr">Çevrimdışı</title>
     <desc lang="tr">Bağlantı hatası: exit 1</desc>
   </programme>
